@@ -1,0 +1,69 @@
+// jpackage org.allbinary.graphics
+// jclass OpenGLBitmap extends PlatformBitmapBase
+// jfield OpenGLBitmap bitmap
+new OpenGLBitmap__sinit = 0;
+public OpenGLBitmap__clinit() {
+    if ((OpenGLBitmap__sinit != 0)) {
+        return 0;
+    }
+    OpenGLBitmap__sinit = 1;
+    PlatformBitmapBase__clinit();
+    return 0;
+    return 0;
+}
+public OpenGLBitmap__initFields(this) {
+    return 0;
+    return 0;
+}
+public OpenGLBitmap__init_1(this, p_bitmap) {
+    new l_bitmap;
+    l_bitmap = p_bitmap;
+    PlatformBitmapBase__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    OpenGLBitmap__initFields(this);
+    OpenGLBitmap__uset_bitmap(this, l_bitmap);
+    return 0;
+    return 0;
+}
+public OpenGLBitmap__new_1(p_bitmap) {
+    new this;
+    OpenGLBitmap__clinit();
+    this = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap);
+    OpenGLBitmap__init_1(this, p_bitmap);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public OpenGLBitmap__m_getPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height) {
+    new l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height;
+    l_pixels = p_pixels;
+    l_offset = p_offset;
+    l_stride = p_stride;
+    l_x = p_x;
+    l_y = p_y;
+    l_width = p_width;
+    l_height = p_height;
+    return 0;
+    return 0;
+}
+public OpenGLBitmap__m_setPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height) {
+    new l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height;
+    l_pixels = p_pixels;
+    l_offset = p_offset;
+    l_stride = p_stride;
+    l_x = p_x;
+    l_y = p_y;
+    l_width = p_width;
+    l_height = p_height;
+    return 0;
+    return 0;
+}
+public OpenGLBitmap__m_recycle_0(this) {
+    return 0;
+    return 0;
+}
+

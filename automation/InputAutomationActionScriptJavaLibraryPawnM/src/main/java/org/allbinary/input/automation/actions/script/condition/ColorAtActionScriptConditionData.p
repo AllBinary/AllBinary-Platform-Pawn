@@ -1,0 +1,163 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass ColorAtActionScriptConditionData extends Object
+new ColorAtActionScriptConditionData__sinit = 0;
+new ColorAtActionScriptConditionData__sv_NAME = 0;
+public ColorAtActionScriptConditionData__sget_NAME() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_NAME;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_NAME(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_NAME = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_LOCATION_X = 0;
+public ColorAtActionScriptConditionData__sget_LOCATION_X() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_LOCATION_X;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_LOCATION_X(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_LOCATION_X = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_LOCATION_Y = 0;
+public ColorAtActionScriptConditionData__sget_LOCATION_Y() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_LOCATION_Y;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_LOCATION_Y(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_LOCATION_Y = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_MIN_RED = 0;
+public ColorAtActionScriptConditionData__sget_MIN_RED() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_RED;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_MIN_RED(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_RED = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_MAX_RED = 0;
+public ColorAtActionScriptConditionData__sget_MAX_RED() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_RED;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_MAX_RED(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_RED = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_MIN_GREEN = 0;
+public ColorAtActionScriptConditionData__sget_MIN_GREEN() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_GREEN;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_MIN_GREEN(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_GREEN = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_MAX_GREEN = 0;
+public ColorAtActionScriptConditionData__sget_MAX_GREEN() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_GREEN;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_MAX_GREEN(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_GREEN = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_MIN_BLUE = 0;
+public ColorAtActionScriptConditionData__sget_MIN_BLUE() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_BLUE;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_MIN_BLUE(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_BLUE = v;
+    return v;
+    return 0;
+}
+new ColorAtActionScriptConditionData__sv_MAX_BLUE = 0;
+public ColorAtActionScriptConditionData__sget_MAX_BLUE() {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_BLUE;
+    return 0;
+}
+public ColorAtActionScriptConditionData__sset_MAX_BLUE(v) {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_BLUE = v;
+    return v;
+    return 0;
+}
+public ColorAtActionScriptConditionData__clinit() {
+    if ((ColorAtActionScriptConditionData__sinit != 0)) {
+        return 0;
+    }
+    ColorAtActionScriptConditionData__sinit = 1;
+    Object__clinit();
+    ColorAtActionScriptConditionData__sv_NAME = jr_str(jr_lit(jls_6e24476a12657bdd));
+    ColorAtActionScriptConditionData__sv_LOCATION_X = jr_str(jr_lit(jls_a4c896428f088770));
+    ColorAtActionScriptConditionData__sv_LOCATION_Y = jr_str(jr_lit(jls_1f839ecd86deffb5));
+    ColorAtActionScriptConditionData__sv_MIN_RED = jr_str(jr_lit(jls_799454e39b7768cb));
+    ColorAtActionScriptConditionData__sv_MAX_RED = jr_str(jr_lit(jls_5a276cf67cbd6e66));
+    ColorAtActionScriptConditionData__sv_MIN_GREEN = jr_str(jr_lit(jls_ca881cb4a4201aa5));
+    ColorAtActionScriptConditionData__sv_MAX_GREEN = jr_str(jr_lit(jls_43c1ca834dce135d));
+    ColorAtActionScriptConditionData__sv_MIN_BLUE = jr_str(jr_lit(jls_3804bfc084f0e4d0));
+    ColorAtActionScriptConditionData__sv_MAX_BLUE = jr_str(jr_lit(jls_fdf62fa256c8d055));
+    return 0;
+    return 0;
+}
+public ColorAtActionScriptConditionData__initFields(this) {
+    return 0;
+    return 0;
+}
+public ColorAtActionScriptConditionData__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ColorAtActionScriptConditionData__initFields(this);
+    return 0;
+    return 0;
+}
+public ColorAtActionScriptConditionData__new_0() {
+    new this;
+    ColorAtActionScriptConditionData__clinit();
+    this = jnew(jcid_ColorAtActionScriptConditionData, jsize_ColorAtActionScriptConditionData);
+    ColorAtActionScriptConditionData__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+// jstr jls_1f839ecd86deffb5 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 76 79 67 65 84 73 79 78 95 89
+// jstr jls_3804bfc084f0e4d0 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 77 73 78 95 66 76 85 69
+// jstr jls_43c1ca834dce135d 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 77 65 88 95 71 82 69 69 78
+// jstr jls_5a276cf67cbd6e66 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 77 65 88 95 82 69 68
+// jstr jls_6e24476a12657bdd 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 78 65 77 69
+// jstr jls_799454e39b7768cb 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 77 73 78 95 82 69 68
+// jstr jls_a4c896428f088770 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 76 79 67 65 84 73 79 78 95 88
+// jstr jls_ca881cb4a4201aa5 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 77 73 78 95 71 82 69 69 78
+// jstr jls_fdf62fa256c8d055 67 79 76 79 82 95 65 84 95 65 67 84 73 79 78 95 67 79 78 68 73 84 73 79 78 95 77 65 88 95 66 76 85 69
+

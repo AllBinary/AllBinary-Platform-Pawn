@@ -1,0 +1,45 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.types
+// jclass CheckType extends Object
+// jfield CheckType types
+new CheckType__sinit = 0;
+public CheckType__clinit() {
+    if ((CheckType__sinit != 0)) {
+        return 0;
+    }
+    CheckType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public CheckType__initFields(this) {
+    CheckType__uset_types(this, jr_ai3(jr_newArray(3), 0, jr_str(jr_lit(jls_060bf2d587991d8f)), jr_str(jr_lit(jls_78b334f15edf8735)), jr_str(jr_lit(jls_3a744f333bd764e9))));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public CheckType__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CheckType__initFields(this);
+    return 0;
+    return 0;
+}
+public CheckType__new_0() {
+    new this;
+    CheckType__clinit();
+    this = jnew(jcid_CheckType, jsize_CheckType);
+    CheckType__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+// jstr jls_060bf2d587991d8f 67 104 101 99 107
+// jstr jls_3a744f333bd764e9 67 97 115 104 105 101 114 115 32 67 104 101 99 107
+// jstr jls_78b334f15edf8735 77 111 110 101 121 32 79 114 100 101 114
+

@@ -1,0 +1,170 @@
+// jpackage org.allbinary.logic.communication.smtp.email
+// jclass NewPasswordEmail extends Object
+// jfield NewPasswordEmail logUtil commonStrings abeClientInformation userInterface newPassword
+new NewPasswordEmail__sinit = 0;
+public NewPasswordEmail__clinit() {
+    if ((NewPasswordEmail__sinit != 0)) {
+        return 0;
+    }
+    NewPasswordEmail__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public NewPasswordEmail__initFields(this) {
+    NewPasswordEmail__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    NewPasswordEmail__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public NewPasswordEmail__init_3(this, p_abeClientInformation, p_userInterface, p_newPassword) {
+    new l_abeClientInformation, l_userInterface, l_newPassword;
+    l_abeClientInformation = p_abeClientInformation;
+    l_userInterface = p_userInterface;
+    l_newPassword = p_newPassword;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    NewPasswordEmail__initFields(this);
+    NewPasswordEmail__uset_abeClientInformation(this, l_abeClientInformation);
+    NewPasswordEmail__uset_userInterface(this, l_userInterface);
+    NewPasswordEmail__uset_newPassword(this, l_newPassword);
+    return 0;
+    return 0;
+}
+public NewPasswordEmail__new_3(p_abeClientInformation, p_userInterface, p_newPassword) {
+    new this;
+    NewPasswordEmail__clinit();
+    this = jnew(jcid_NewPasswordEmail, jsize_NewPasswordEmail);
+    NewPasswordEmail__init_3(this, p_abeClientInformation, p_userInterface, p_newPassword);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public NewPasswordEmail__m_process_0(this) {
+    jm_notifyStoreAdmin_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_notifyUser_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public NewPasswordEmail__m_notifyStoreAdmin_0(this) {
+    new l_emailSubject, l_emailBody, l_basicEmailInfo, l_emailInfo, l_adminUserEmailEventHandler, l_e;
+    for (;;) {
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_359db876b29292d0)), this, jr_str(jr_lit(jls_359db876b29292d0)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        l_emailSubject = jr_concat(jr_str(jr_lit(jls_6d6e2e5ab7534af4)), jm_getUserName_0(NewPasswordEmail__uget_userInterface(this)));
+        if ((jexc != 0)) {
+            break;
+        }
+        l_emailBody = jr_concat(jr_str(jr_lit(jls_39f0b20edf57b461)), NewPasswordEmail__uget_newPassword(this));
+        l_basicEmailInfo = AdminEmailInfo__new_2(l_emailSubject, l_emailBody);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_emailInfo = EmailInfo__new_1(l_basicEmailInfo);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_adminUserEmailEventHandler = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD());
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo);
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hUOSU(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5cc59c438af7c433)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public NewPasswordEmail__m_notifyUser_0(this) {
+    new l_subject, l_body, l_basicEmailInfo, l_emailInfo, l_userEmailEventHandler, l_e;
+    for (;;) {
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_b7349b140e4d7f01)), this, jr_str(jr_lit(jls_ea2dc025d9bb2dc3)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        l_subject = jr_str(jr_lit(jls_ae3bb2a1ac617501));
+        l_body = jr_concat(jr_str(jr_lit(jls_39f0b20edf57b461)), NewPasswordEmail__uget_newPassword(this));
+        l_basicEmailInfo = AdminEmailInfo__new_2(l_subject, l_body);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_emailInfo = EmailInfo__new_1(l_basicEmailInfo);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_userEmailEventHandler = jm_getInstance_3__hOUO(UserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD(), NewPasswordEmail__uget_userInterface(this));
+        if ((jexc != 0)) {
+            break;
+        }
+        jm_receiveEmailInfo_2__hUO(l_userEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo);
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hUOSU(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d979f8ba892df4a7)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// jstr jls_359db876b29292d0 110 111 116 105 102 121 83 116 111 114 101 65 100 109 105 110
+// jstr jls_39f0b20edf57b461 78 101 119 32 80 97 115 115 119 111 114 100 58 32
+// jstr jls_5cc59c438af7c433 101 109 97 105 108 65 100 109 105 110
+// jstr jls_6d6e2e5ab7534af4 78 101 119 32 80 97 115 115 119 111 114 100 32 70 111 114 32 85 115 101 114 58 32
+// jstr jls_ae3bb2a1ac617501 78 101 119 32 80 97 115 115 119 111 114 100
+// jstr jls_b7349b140e4d7f01 69 109 97 105 108 32 85 115 101 114
+// jstr jls_d979f8ba892df4a7 110 111 116 105 102 121 85 115 101 114
+// jstr jls_ea2dc025d9bb2dc3 110 111 116 105 102 121 85 115 101 114 40 41
+

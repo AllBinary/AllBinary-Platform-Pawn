@@ -1,0 +1,95 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.css
+// jclass CssElementsValidationFactory extends Object
+new CssElementsValidationFactory__sinit = 0;
+public CssElementsValidationFactory__clinit() {
+    if ((CssElementsValidationFactory__sinit != 0)) {
+        return 0;
+    }
+    CssElementsValidationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public CssElementsValidationFactory__initFields(this) {
+    return 0;
+    return 0;
+}
+public CssElementsValidationFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CssElementsValidationFactory__initFields(this);
+    return 0;
+    return 0;
+}
+public CssElementsValidationFactory__new_0() {
+    new this;
+    CssElementsValidationFactory__clinit();
+    this = jnew(jcid_CssElementsValidationFactory, jsize_CssElementsValidationFactory);
+    CssElementsValidationFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public CssElementsValidationFactory__s_getInstance_1__pO(p_cssElementStyleNodeList) {
+    new l_cssElementStyleNodeList, l_styles, l_size, l_cssElementStyleNode, l_cssValidationInterface, l_index, jfirst_N68173;
+    CssElementsValidationFactory__clinit();
+    l_cssElementStyleNodeList = p_cssElementStyleNodeList;
+    l_styles = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_cssElementStyleNodeList);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_cssElementStyleNode = 0;
+    l_cssValidationInterface = 0;
+    {
+        l_index = 0;
+        jfirst_N68173 = 1;
+        for (;;) {
+            if ((!jfirst_N68173)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68173 = 0;
+            if ((!(l_index < l_size))) {
+                break;
+            }
+            l_cssElementStyleNode = jm_get_1__hI(l_cssElementStyleNodeList, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_add_1__hO(l_styles, l_cssValidationInterface);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_styles;
+    return 0;
+    return 0;
+}
+public CssElementsValidationFactory__s_getInstance_1__pO(p_hashMap) {
+    new l_hashMap, l_styles;
+    CssElementsValidationFactory__clinit();
+    l_hashMap = p_hashMap;
+    l_styles = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_styles;
+    return 0;
+    return 0;
+}
+

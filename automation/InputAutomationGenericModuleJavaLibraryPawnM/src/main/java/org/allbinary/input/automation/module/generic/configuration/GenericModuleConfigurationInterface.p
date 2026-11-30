@@ -1,0 +1,14 @@
+// jpackage org.allbinary.input.automation.module.generic.configuration
+// jinterface GenericModuleConfigurationInterface
+// jabstract GenericModuleConfigurationInterface getSelectedGenericProfile_0
+// jabstract GenericModuleConfigurationInterface setSelectedGenericProfile_1
+new GenericModuleConfigurationInterface__sinit = 0;
+public GenericModuleConfigurationInterface__clinit() {
+    if ((GenericModuleConfigurationInterface__sinit != 0)) {
+        return 0;
+    }
+    GenericModuleConfigurationInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

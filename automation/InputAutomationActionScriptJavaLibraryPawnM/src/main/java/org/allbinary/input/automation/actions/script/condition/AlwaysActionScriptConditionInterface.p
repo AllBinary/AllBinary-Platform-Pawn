@@ -1,0 +1,15 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jinterface AlwaysActionScriptConditionInterface
+// jabstract AlwaysActionScriptConditionInterface setIsOn_1
+// jabstract AlwaysActionScriptConditionInterface isIsOn_0
+// jabstract AlwaysActionScriptConditionInterface log_0
+new AlwaysActionScriptConditionInterface__sinit = 0;
+public AlwaysActionScriptConditionInterface__clinit() {
+    if ((AlwaysActionScriptConditionInterface__sinit != 0)) {
+        return 0;
+    }
+    AlwaysActionScriptConditionInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

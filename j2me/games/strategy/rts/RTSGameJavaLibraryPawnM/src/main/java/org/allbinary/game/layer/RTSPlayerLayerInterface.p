@@ -1,0 +1,17 @@
+// jpackage org.allbinary.game.layer
+// jinterface RTSPlayerLayerInterface extends GameNotificationHudCompositeInterface BuildMenuCompositeInterface PlayerGameInputCompositeInterface DestroyedEventListenerInterface TickableInterface PathFindingLayerInterface
+// jabstract RTSPlayerLayerInterface getCapital_0
+// jabstract RTSPlayerLayerInterface getRTSFormInput_0
+// jabstract RTSPlayerLayerInterface add_1
+// jabstract RTSPlayerLayerInterface getPlayerOwnedRTSLayers_0
+// jabstract RTSPlayerLayerInterface implmentsArtificialIntelligenceCompositeInterface_0
+new RTSPlayerLayerInterface__sinit = 0;
+public RTSPlayerLayerInterface__clinit() {
+    if ((RTSPlayerLayerInterface__sinit != 0)) {
+        return 0;
+    }
+    RTSPlayerLayerInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

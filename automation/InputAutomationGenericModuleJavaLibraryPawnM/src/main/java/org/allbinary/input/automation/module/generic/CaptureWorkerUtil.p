@@ -1,0 +1,96 @@
+// jpackage org.allbinary.input.automation.module.generic
+// jclass CaptureWorkerUtil extends Object
+// jfield CaptureWorkerUtil logUtil
+new CaptureWorkerUtil__sinit = 0;
+public CaptureWorkerUtil__clinit() {
+    if ((CaptureWorkerUtil__sinit != 0)) {
+        return 0;
+    }
+    CaptureWorkerUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public CaptureWorkerUtil__initFields(this) {
+    CaptureWorkerUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public CaptureWorkerUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    CaptureWorkerUtil__initFields(this);
+    return 0;
+    return 0;
+}
+public CaptureWorkerUtil__new_0() {
+    new this;
+    CaptureWorkerUtil__clinit();
+    this = jnew(jcid_CaptureWorkerUtil, jsize_CaptureWorkerUtil);
+    CaptureWorkerUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public CaptureWorkerUtil__s_processProfileActionConditions_2__pOO(p_vector, p_frame) {
+    new l_vector, l_frame, l_logUtil, l_commonStrings, l_size, l_index, jfirst_N68287, l_profileActionConditionInterface;
+    CaptureWorkerUtil__clinit();
+    l_vector = p_vector;
+    l_frame = p_frame;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), jr_str(jr_lit(jls_3b31db39ff6ff39e)), jr_str(jr_lit(jls_65651c74eaffb70f)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_vector);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        l_index = 0;
+        jfirst_N68287 = 1;
+        for (;;) {
+            if ((!jfirst_N68287)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N68287 = 0;
+            if ((!(l_index < l_size))) {
+                break;
+            }
+            l_profileActionConditionInterface = jm_get_1__hI(l_vector, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            if (jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame)) {
+                jm_process_1__hO(l_profileActionConditionInterface, l_frame);
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+            else {
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// jstr jls_3b31db39ff6ff39e 67 97 112 116 117 114 101 87 111 114 107 101 114 85 116 105 108
+// jstr jls_65651c74eaffb70f 112 114 111 99 101 115 115 80 114 111 102 105 108 101 65 99 116 105 111 110 67 111 110 100 105 116 105 111 110 115
+

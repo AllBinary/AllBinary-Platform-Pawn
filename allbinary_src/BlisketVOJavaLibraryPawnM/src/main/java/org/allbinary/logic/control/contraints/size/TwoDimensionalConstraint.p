@@ -1,0 +1,64 @@
+// jpackage org.allbinary.logic.control.contraints.size
+// jclass TwoDimensionalConstraint extends Object implements TwoDimensionalConstraintInterface
+// jfield TwoDimensionalConstraint widthSizeConstraintInterface heightSizeConstraintInterface
+new TwoDimensionalConstraint__sinit = 0;
+public TwoDimensionalConstraint__clinit() {
+    if ((TwoDimensionalConstraint__sinit != 0)) {
+        return 0;
+    }
+    TwoDimensionalConstraint__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public TwoDimensionalConstraint__initFields(this) {
+    return 0;
+    return 0;
+}
+public TwoDimensionalConstraint__init_1(this, p_node) {
+    new l_node;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TwoDimensionalConstraint__initFields(this);
+    return 0;
+    return 0;
+}
+public TwoDimensionalConstraint__new_1(p_node) {
+    new this;
+    TwoDimensionalConstraint__clinit();
+    this = jnew(jcid_TwoDimensionalConstraint, jsize_TwoDimensionalConstraint);
+    TwoDimensionalConstraint__init_1(this, p_node);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public TwoDimensionalConstraint__m_getHeight_0(this) {
+    return TwoDimensionalConstraint__uget_heightSizeConstraintInterface(this);
+    return 0;
+    return 0;
+}
+public TwoDimensionalConstraint__m_getWidth_0(this) {
+    return TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this);
+    return 0;
+    return 0;
+}
+public TwoDimensionalConstraint__m_setHeight_1__pO(this, p_heightSizeConstraintInterface) {
+    new l_heightSizeConstraintInterface;
+    l_heightSizeConstraintInterface = p_heightSizeConstraintInterface;
+    TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this, l_heightSizeConstraintInterface);
+    return 0;
+    return 0;
+}
+public TwoDimensionalConstraint__m_setWidth_1__pO(this, p_widthSizeConstraintInterface) {
+    new l_widthSizeConstraintInterface;
+    l_widthSizeConstraintInterface = p_widthSizeConstraintInterface;
+    TwoDimensionalConstraint__uset_widthSizeConstraintInterface(this, l_widthSizeConstraintInterface);
+    return 0;
+    return 0;
+}
+

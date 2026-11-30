@@ -1,0 +1,49 @@
+// jpackage org.allbinary.graphics.form
+// jclass FormPlayerGameInputProcessor extends Processor
+// jfield FormPlayerGameInputProcessor playerGameInputCompositeInterface
+new FormPlayerGameInputProcessor__sinit = 0;
+public FormPlayerGameInputProcessor__clinit() {
+    if ((FormPlayerGameInputProcessor__sinit != 0)) {
+        return 0;
+    }
+    FormPlayerGameInputProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+}
+public FormPlayerGameInputProcessor__initFields(this) {
+    return 0;
+    return 0;
+}
+public FormPlayerGameInputProcessor__init_1(this, p_playerGameInputCompositeInterface) {
+    new l_playerGameInputCompositeInterface;
+    l_playerGameInputCompositeInterface = p_playerGameInputCompositeInterface;
+    Processor__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    FormPlayerGameInputProcessor__initFields(this);
+    FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface);
+    return 0;
+    return 0;
+}
+public FormPlayerGameInputProcessor__new_1(p_playerGameInputCompositeInterface) {
+    new this;
+    FormPlayerGameInputProcessor__clinit();
+    this = jnew(jcid_FormPlayerGameInputProcessor, jsize_FormPlayerGameInputProcessor);
+    FormPlayerGameInputProcessor__init_1(this, p_playerGameInputCompositeInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public FormPlayerGameInputProcessor__m_process_0(this) {
+    jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

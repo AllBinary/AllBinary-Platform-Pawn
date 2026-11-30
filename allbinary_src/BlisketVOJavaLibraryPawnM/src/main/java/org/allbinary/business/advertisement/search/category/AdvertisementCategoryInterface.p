@@ -1,0 +1,13 @@
+// jpackage org.allbinary.business.advertisement.search.category
+// jinterface AdvertisementCategoryInterface
+// jabstract AdvertisementCategoryInterface toString_0
+new AdvertisementCategoryInterface__sinit = 0;
+public AdvertisementCategoryInterface__clinit() {
+    if ((AdvertisementCategoryInterface__sinit != 0)) {
+        return 0;
+    }
+    AdvertisementCategoryInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

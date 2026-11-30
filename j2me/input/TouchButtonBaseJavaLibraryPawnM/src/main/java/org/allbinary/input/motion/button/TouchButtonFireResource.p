@@ -1,0 +1,58 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonFireResource extends TouchButtonResource
+new TouchButtonFireResource__sinit = 0;
+new TouchButtonFireResource__sv_instance = 0;
+public TouchButtonFireResource__sget_instance() {
+    TouchButtonFireResource__clinit();
+    return TouchButtonFireResource__sv_instance;
+    return 0;
+}
+public TouchButtonFireResource__sset_instance(v) {
+    TouchButtonFireResource__clinit();
+    TouchButtonFireResource__sv_instance = v;
+    return v;
+    return 0;
+}
+public TouchButtonFireResource__clinit() {
+    if ((TouchButtonFireResource__sinit != 0)) {
+        return 0;
+    }
+    TouchButtonFireResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonFireResource__sv_instance = TouchButtonFireResource__new_0();
+    return 0;
+    return 0;
+}
+public TouchButtonFireResource__initFields(this) {
+    return 0;
+    return 0;
+}
+public TouchButtonFireResource__s_getInstance_0() {
+    TouchButtonFireResource__clinit();
+    return TouchButtonFireResource__sget_instance();
+    return 0;
+    return 0;
+}
+public TouchButtonFireResource__init_0(this) {
+    TouchButtonResource__init_2(this, jr_str(jr_lit(jls_8c64bfd128cf3811)), jr_str(jr_lit(jls_cc07c7ebc21750db)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TouchButtonFireResource__initFields(this);
+    return 0;
+    return 0;
+}
+public TouchButtonFireResource__new_0() {
+    new this;
+    TouchButtonFireResource__clinit();
+    this = jnew(jcid_TouchButtonFireResource, jsize_TouchButtonFireResource);
+    TouchButtonFireResource__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+// jstr jls_8c64bfd128cf3811 47 116 111 117 99 104 95 98 117 116 116 111 110 95 102 105 114 101 95 54 52 95 98 121 95 54 52 46 112 110 103
+// jstr jls_cc07c7ebc21750db 47 116 111 117 99 104 95 98 117 116 116 111 110 95 102 105 114 101 95 104 105 110 116 95 54 52 95 98 121 95 54 52 46 112 110 103
+

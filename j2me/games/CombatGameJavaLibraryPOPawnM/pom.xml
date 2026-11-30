@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMPawn</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMPawn</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryPawnM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryPawnM</module>
+
+        <module>../../../physics/MovementJavaLibraryPawnM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryPawnM</module>
+        <module>../../games/PickupGameJavaLibraryPawnM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryPawnM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryPawnM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryPawnM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryPawnM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryPawnM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryPawnM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryPawnM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryPawnM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryPawnM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryPawnM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryPawnM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryPawnM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryPawnM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryPawnM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryPawnM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryPawnM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryPawnM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryPawnM</module>
+        <module>../../games/CollisionLibraryPawnM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryPawnM</module>
+
+        <module>../../games/PickupLayerJavaLibraryPawnM</module>
+
+        <module>../../games/DamageGameJavaLibraryPawnM</module>
+        <module>../../games/DropJavaLibraryPawnM</module>
+        <module>../../games/WeaponLayerJavaLibraryPawnM</module>
+
+        <module>../../games/CombatGameJavaLibraryPawnM</module>
+        <module>../../games/LifeJavaLibraryPawnM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryPawnM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryPawnM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryPawnM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryPawnM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryPawnM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryPawnM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryPawnM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryPawnM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackPawnP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workpawn/j2me/games/strategy/rts/RTSGameJavaLibraryPawnP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryPawnP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryPawnM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryPawnM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryPawnM</module>
+
+        <module>../../input/TrackingEventJavaLibraryPawnM</module>
+        <module>../../../game/behavior/BehaviorLibraryPawnP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryPawnP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryPawnM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryPawnM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryPawnM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryPawnM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

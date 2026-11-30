@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.form
+// jclass MultipleScrollSelectionFormVerticalPaintable extends ItemIndexPaintable
+// jfield MultipleScrollSelectionFormVerticalPaintable multipleScrollSelectionForm
+new MultipleScrollSelectionFormVerticalPaintable__sinit = 0;
+public MultipleScrollSelectionFormVerticalPaintable__clinit() {
+    if ((MultipleScrollSelectionFormVerticalPaintable__sinit != 0)) {
+        return 0;
+    }
+    MultipleScrollSelectionFormVerticalPaintable__sinit = 1;
+    ItemIndexPaintable__clinit();
+    return 0;
+    return 0;
+}
+public MultipleScrollSelectionFormVerticalPaintable__initFields(this) {
+    return 0;
+    return 0;
+}
+public MultipleScrollSelectionFormVerticalPaintable__init_1(this, p_multipleScrollSelectionForm) {
+    new l_multipleScrollSelectionForm;
+    l_multipleScrollSelectionForm = p_multipleScrollSelectionForm;
+    ItemIndexPaintable__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MultipleScrollSelectionFormVerticalPaintable__initFields(this);
+    MultipleScrollSelectionFormVerticalPaintable__uset_multipleScrollSelectionForm(this, l_multipleScrollSelectionForm);
+    return 0;
+    return 0;
+}
+public MultipleScrollSelectionFormVerticalPaintable__new_1(p_multipleScrollSelectionForm) {
+    new this;
+    MultipleScrollSelectionFormVerticalPaintable__clinit();
+    this = jnew(jcid_MultipleScrollSelectionFormVerticalPaintable, jsize_MultipleScrollSelectionFormVerticalPaintable);
+    MultipleScrollSelectionFormVerticalPaintable__init_1(this, p_multipleScrollSelectionForm);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy) {
+    new l_graphics, l_index, l_item, l_dx, l_dy;
+    l_graphics = p_graphics;
+    l_index = p_index;
+    l_item = p_item;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    return jm_paintVertical_5__hOIOII(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+    return 0;
+    return 0;
+}
+

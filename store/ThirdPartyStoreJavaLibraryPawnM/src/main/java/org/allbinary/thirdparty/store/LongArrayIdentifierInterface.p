@@ -1,0 +1,13 @@
+// jpackage org.allbinary.thirdparty.store
+// jinterface LongArrayIdentifierInterface
+// jabstract LongArrayIdentifierInterface getLongArrayIdentifier_0
+new LongArrayIdentifierInterface__sinit = 0;
+public LongArrayIdentifierInterface__clinit() {
+    if ((LongArrayIdentifierInterface__sinit != 0)) {
+        return 0;
+    }
+    LongArrayIdentifierInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,125 @@
+// jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+// jclass UserEmailEventConfigurationView extends Object implements DomNodeInterface
+// jfield UserEmailEventConfigurationView userEmailEventConfigurationInterface
+new UserEmailEventConfigurationView__sinit = 0;
+public UserEmailEventConfigurationView__clinit() {
+    if ((UserEmailEventConfigurationView__sinit != 0)) {
+        return 0;
+    }
+    UserEmailEventConfigurationView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public UserEmailEventConfigurationView__initFields(this) {
+    return 0;
+    return 0;
+}
+public UserEmailEventConfigurationView__init_1(this, p_node) {
+    new l_node, l_childNodeList, l_hashMap, l_name, l_eventListenerClassPath;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UserEmailEventConfigurationView__initFields(this);
+    l_childNodeList = jm_getChildNodes_0(l_node);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_name = DomNodeHelper__s_getTextNodeValue_2__hSO(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, UserEmailEventConfigurationData__sget_NAME(), l_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_eventListenerClassPath = DomNodeHelper__s_getTextNodeValue_2__hSO(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_eventListenerClassPath);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setUserEmailEventConfigurationInterface_1__hO(this, UserEmailEventConfiguration__new_1(l_hashMap));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public UserEmailEventConfigurationView__new_1(p_node) {
+    new this;
+    UserEmailEventConfigurationView__clinit();
+    this = jnew(jcid_UserEmailEventConfigurationView, jsize_UserEmailEventConfigurationView);
+    UserEmailEventConfigurationView__init_1(this, p_node);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public UserEmailEventConfigurationView__init_b_1(this, p_userEmailEventConfigurationInterface) {
+    new l_userEmailEventConfigurationInterface;
+    l_userEmailEventConfigurationInterface = p_userEmailEventConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    UserEmailEventConfigurationView__initFields(this);
+    jm_setUserEmailEventConfigurationInterface_1__hO(this, l_userEmailEventConfigurationInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public UserEmailEventConfigurationView__new_b_1(p_userEmailEventConfigurationInterface) {
+    new this;
+    UserEmailEventConfigurationView__clinit();
+    this = jnew(jcid_UserEmailEventConfigurationView, jsize_UserEmailEventConfigurationView);
+    UserEmailEventConfigurationView__init_b_1(this, p_userEmailEventConfigurationInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public UserEmailEventConfigurationView__m_toXmlNode_1__pO(this, p_document) {
+    new l_document, l_userEmailEventConfigurationMapping, l_hashMap, l_node;
+    l_document = p_document;
+    l_userEmailEventConfigurationMapping = UserEmailEventConfigurationMapping__new_1(jm_getUserEmailEventConfigurationInterface_0(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_hashMap = jm_toHashMap_0(l_userEmailEventConfigurationMapping);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+}
+public UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0(this) {
+    return UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface(this);
+    return 0;
+    return 0;
+}
+public UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO(this, p_userEmailEventConfigurationInterface) {
+    new l_userEmailEventConfigurationInterface;
+    l_userEmailEventConfigurationInterface = p_userEmailEventConfigurationInterface;
+    UserEmailEventConfigurationView__uset_userEmailEventConfigurationInterface(this, l_userEmailEventConfigurationInterface);
+    return 0;
+    return 0;
+}
+

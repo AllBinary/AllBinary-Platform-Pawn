@@ -1,0 +1,89 @@
+// jpackage org.allbinary.business.user.commerce.inventory.order
+// jclass OrderProcessorUtil extends Object
+// jfield OrderProcessorUtil ORDER_PROCESSED
+new OrderProcessorUtil__sinit = 0;
+new OrderProcessorUtil__sv_instance = 0;
+public OrderProcessorUtil__sget_instance() {
+    OrderProcessorUtil__clinit();
+    return OrderProcessorUtil__sv_instance;
+    return 0;
+}
+public OrderProcessorUtil__sset_instance(v) {
+    OrderProcessorUtil__clinit();
+    OrderProcessorUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+public OrderProcessorUtil__clinit() {
+    if ((OrderProcessorUtil__sinit != 0)) {
+        return 0;
+    }
+    OrderProcessorUtil__sinit = 1;
+    Object__clinit();
+    OrderProcessorUtil__sv_instance = OrderProcessorUtil__new_0();
+    return 0;
+    return 0;
+}
+public OrderProcessorUtil__initFields(this) {
+    OrderProcessorUtil__uset_ORDER_PROCESSED(this, jr_str(jr_lit(jls_cfb5ec06b3338c47)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public OrderProcessorUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OrderProcessorUtil__initFields(this);
+    return 0;
+}
+public OrderProcessorUtil__new_0() {
+    new this;
+    OrderProcessorUtil__clinit();
+    this = jnew(jcid_OrderProcessorUtil, jsize_OrderProcessorUtil);
+    OrderProcessorUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public OrderProcessorUtil__s_getInstance_0() {
+    OrderProcessorUtil__clinit();
+    return OrderProcessorUtil__sget_instance();
+    return 0;
+    return 0;
+}
+public OrderProcessorUtil__m_process_2__pSO(this, p_userName, p_order) {
+    new l_userName, l_order, l_orderItems, l_orderHistory;
+    l_userName = p_userName;
+    l_order = p_order;
+    l_orderItems = OrderItemsEntity__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_orderHistory = OrderHistoryEntity__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setId_1__hS(l_order, jm_getNext_0(OrderIdGenerator__new_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_insert_2(l_orderItems, l_userName, jr_strOf(l_order));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_insert_2(l_orderHistory, l_userName, jr_strOf(l_order));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return OrderProcessorUtil__uget_ORDER_PROCESSED(this);
+    return 0;
+    return 0;
+}
+// jstr jls_cfb5ec06b3338c47 79 114 100 101 114 32 80 114 111 99 101 115 115 101 100
+

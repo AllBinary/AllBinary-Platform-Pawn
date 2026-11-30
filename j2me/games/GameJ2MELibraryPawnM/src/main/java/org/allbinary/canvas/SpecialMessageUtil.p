@@ -1,0 +1,98 @@
+// jpackage org.allbinary.canvas
+// jclass SpecialMessageUtil extends Object
+new SpecialMessageUtil__sinit = 0;
+new SpecialMessageUtil__sv_SINGLETON = 0;
+public SpecialMessageUtil__sget_SINGLETON() {
+    SpecialMessageUtil__clinit();
+    return SpecialMessageUtil__sv_SINGLETON;
+    return 0;
+}
+public SpecialMessageUtil__sset_SINGLETON(v) {
+    SpecialMessageUtil__clinit();
+    SpecialMessageUtil__sv_SINGLETON = v;
+    return v;
+    return 0;
+}
+public SpecialMessageUtil__clinit() {
+    if ((SpecialMessageUtil__sinit != 0)) {
+        return 0;
+    }
+    SpecialMessageUtil__sinit = 1;
+    Object__clinit();
+    SpecialMessageUtil__sv_SINGLETON = SpecialMessageUtil__new_0();
+    return 0;
+    return 0;
+}
+public SpecialMessageUtil__initFields(this) {
+    return 0;
+    return 0;
+}
+public SpecialMessageUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return SpecialMessageUtil__initFields(this);
+    return 0;
+}
+public SpecialMessageUtil__new_0() {
+    new this;
+    SpecialMessageUtil__clinit();
+    this = jnew(jcid_SpecialMessageUtil, jsize_SpecialMessageUtil);
+    SpecialMessageUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public SpecialMessageUtil__s_getInstance_0() {
+    SpecialMessageUtil__clinit();
+    return SpecialMessageUtil__sget_SINGLETON();
+    return 0;
+    return 0;
+}
+public SpecialMessageUtil__m_get_0(this) {
+    new l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, Memory__s_getInfo_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(GameStatisticsFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_25bbb065e4d8d8d8)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if (jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))) {
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_MINIMUM(OpenGLFeatureFactory__s_getInstance_0())));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+// jstr jls_25bbb065e4d8d8d8 32 79 112 116 105 111 110 58 32
+

@@ -1,0 +1,134 @@
+// jpackage org.allbinary.logic.visual.transform.data
+// jclass TransformDocument extends Object implements TransformDocumentInterface
+// jfield TransformDocument logUtil commonStrings baseNode document
+new TransformDocument__sinit = 0;
+public TransformDocument__clinit() {
+    if ((TransformDocument__sinit != 0)) {
+        return 0;
+    }
+    TransformDocument__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public TransformDocument__initFields(this) {
+    TransformDocument__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformDocument__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public TransformDocument__init_0(this) {
+    new l_allbinaryNode, l_e;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    TransformDocument__initFields(this);
+    for (;;) {
+        TransformDocument__uset_document(this, DomDocumentHelper__s_create_0());
+        if ((jexc != 0)) {
+            break;
+        }
+        l_allbinaryNode = jm_createElement_1__hS(TransformDocument__uget_document(this), jr_str(jr_lit(jls_c798b03f6ef845c9)));
+        if ((jexc != 0)) {
+            break;
+        }
+        TransformDocument__uset_baseNode(this, l_allbinaryNode);
+        jm_appendChild_1__hO(TransformDocument__uget_document(this), TransformDocument__uget_baseNode(this));
+        if ((jexc != 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hOOS(TransformDocument__uget_logUtil(this), jm_log_0(this), this, jgetf_CONSTRUCTOR(TransformDocument__uget_commonStrings(this)));
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformDocument__uget_commonStrings(this)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public TransformDocument__new_0() {
+    new this;
+    TransformDocument__clinit();
+    this = jnew(jcid_TransformDocument, jsize_TransformDocument);
+    TransformDocument__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public TransformDocument__m_getBaseNode_0(this) {
+    return TransformDocument__uget_baseNode(this);
+    return 0;
+    return 0;
+}
+public TransformDocument__m_getDoc_0(this) {
+    return TransformDocument__uget_document(this);
+    return 0;
+    return 0;
+}
+public TransformDocument__m_log_0(this) {
+    new l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((TransformDocument__uget_baseNode(this) != 0)) {
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c55984b56771c227)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_append_1__hU(l_stringBuffer, jm_getNodeName_0(TransformDocument__uget_baseNode(this)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2dc02f977551005c)));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_20c16fba6e2f5ac7)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, XmlDocumentHelper__s_toString_1__hO(TransformDocument__uget_document(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+}
+// jstr jls_20c16fba6e2f5ac7 10 68 111 99 117 109 101 110 116 58 32
+// jstr jls_2dc02f977551005c 76 111 103 45 69 114 114 111 114 58 32 66 97 115 101 78 111 100 101 32 105 115 32 78 117 108 108
+// jstr jls_c55984b56771c227 66 97 115 101 78 111 100 101 58 32
+// jstr jls_c798b03f6ef845c9 97 108 108 98 105 110 97 114 121
+

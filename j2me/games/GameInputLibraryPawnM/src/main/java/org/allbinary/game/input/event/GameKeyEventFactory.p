@@ -1,0 +1,150 @@
+// jpackage org.allbinary.game.input.event
+// jclass GameKeyEventFactory extends Object
+// jfield GameKeyEventFactory logUtil TOUCH_BUTTON_SOURCE_ID MOTION_GESTURE_SOURCE_ID MAX_SOURCES ARRAY
+new GameKeyEventFactory__sinit = 0;
+new GameKeyEventFactory__sv_instance = 0;
+public GameKeyEventFactory__sget_instance() {
+    GameKeyEventFactory__clinit();
+    return GameKeyEventFactory__sv_instance;
+    return 0;
+}
+public GameKeyEventFactory__sset_instance(v) {
+    GameKeyEventFactory__clinit();
+    GameKeyEventFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+public GameKeyEventFactory__clinit() {
+    if ((GameKeyEventFactory__sinit != 0)) {
+        return 0;
+    }
+    GameKeyEventFactory__sinit = 1;
+    Object__clinit();
+    GameKeyEventFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+}
+public GameKeyEventFactory__initFields(this) {
+    GameKeyEventFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameKeyEventFactory__uset_TOUCH_BUTTON_SOURCE_ID(this, 2);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameKeyEventFactory__uset_MOTION_GESTURE_SOURCE_ID(this, 3);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameKeyEventFactory__uset_MAX_SOURCES(this, 4);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameKeyEventFactory__uset_ARRAY(this, jr_newArray2(GameKeyEventFactory__uget_MAX_SOURCES(this), jgetf_MAX(InputFactory__s_getInstance_0())));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public GameKeyEventFactory__s_getInstance_0() {
+    GameKeyEventFactory__clinit();
+    if ((GameKeyEventFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        GameKeyEventFactory__sset_instance(GameKeyEventFactory__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return GameKeyEventFactory__sget_instance();
+    return 0;
+    return 0;
+}
+public GameKeyEventFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameKeyEventFactory__initFields(this);
+    return 0;
+    return 0;
+}
+public GameKeyEventFactory__new_0() {
+    new this;
+    GameKeyEventFactory__clinit();
+    this = jnew(jcid_GameKeyEventFactory, jsize_GameKeyEventFactory);
+    GameKeyEventFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public GameKeyEventFactory__m_init_0(this) {
+    new l_nullUtil, l_size, l_index, jfirst_N68434, l_index2, jfirst_N68442;
+    l_nullUtil = NullUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_size = jgetf_MAX(InputFactory__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        l_index = GameKeyEventFactory__uget_MAX_SOURCES(this);
+        jfirst_N68434 = 1;
+        for (;;) {
+            jfirst_N68434 = 0;
+            if ((!(jr_predec(l_index) >= 0))) {
+                break;
+            }
+            {
+                l_index2 = l_size;
+                jfirst_N68442 = 1;
+                for (;;) {
+                    jfirst_N68442 = 0;
+                    if ((!(jr_predec(l_index2) >= 0))) {
+                        break;
+                    }
+                    jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2));
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                }
+            }
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key) {
+    new l_anyType, l_key, l_gameKeyEvent;
+    l_anyType = p_anyType;
+    l_key = p_key;
+    l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_gameKeyEvent;
+    return 0;
+    return 0;
+}
+public GameKeyEventFactory__m_getInstanceForInput_2__pOO(this, p_anyType, p_input) {
+    new l_anyType, l_input, l_gameKeyEvent;
+    l_anyType = p_anyType;
+    l_input = p_input;
+    l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_gameKeyEvent;
+    return 0;
+    return 0;
+}
+

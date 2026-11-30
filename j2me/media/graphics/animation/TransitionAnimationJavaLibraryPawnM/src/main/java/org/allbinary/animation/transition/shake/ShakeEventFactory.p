@@ -1,0 +1,76 @@
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeEventFactory extends Object
+// jfield ShakeEventFactory MICRO SMALL MEDIUM LARGE
+new ShakeEventFactory__sinit = 0;
+new ShakeEventFactory__sv_instance = 0;
+public ShakeEventFactory__sget_instance() {
+    ShakeEventFactory__clinit();
+    return ShakeEventFactory__sv_instance;
+    return 0;
+}
+public ShakeEventFactory__sset_instance(v) {
+    ShakeEventFactory__clinit();
+    ShakeEventFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+public ShakeEventFactory__clinit() {
+    if ((ShakeEventFactory__sinit != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__sinit = 1;
+    Object__clinit();
+    ShakeEventFactory__sv_instance = ShakeEventFactory__new_0();
+    return 0;
+    return 0;
+}
+public ShakeEventFactory__initFields(this) {
+    ShakeEventFactory__uset_MICRO(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__uset_SMALL(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__uset_MEDIUM(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__uset_LARGE(this, ShakeEvent__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public ShakeEventFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ShakeEventFactory__initFields(this);
+    return 0;
+}
+public ShakeEventFactory__new_0() {
+    new this;
+    ShakeEventFactory__clinit();
+    this = jnew(jcid_ShakeEventFactory, jsize_ShakeEventFactory);
+    ShakeEventFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public ShakeEventFactory__s_getInstance_0() {
+    ShakeEventFactory__clinit();
+    return ShakeEventFactory__sget_instance();
+    return 0;
+    return 0;
+}
+public ShakeEventFactory__m_init_0(this) {
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,18 @@
+// jpackage org.allbinary.bounds
+// jinterface BoundsVisitorInterface
+// jabstract BoundsVisitorInterface getX_0
+// jabstract BoundsVisitorInterface getY_0
+// jabstract BoundsVisitorInterface maxX_0
+// jabstract BoundsVisitorInterface maxY_0
+// jabstract BoundsVisitorInterface minX_0
+// jabstract BoundsVisitorInterface minY_0
+new BoundsVisitorInterface__sinit = 0;
+public BoundsVisitorInterface__clinit() {
+    if ((BoundsVisitorInterface__sinit != 0)) {
+        return 0;
+    }
+    BoundsVisitorInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,45 @@
+// jpackage org.allbinary.animation
+// jclass NullRotationAnimation2 extends NullRotationAnimation
+new NullRotationAnimation2__sinit = 0;
+public NullRotationAnimation2__clinit() {
+    if ((NullRotationAnimation2__sinit != 0)) {
+        return 0;
+    }
+    NullRotationAnimation2__sinit = 1;
+    NullRotationAnimation__clinit();
+    return 0;
+    return 0;
+}
+public NullRotationAnimation2__initFields(this) {
+    return 0;
+    return 0;
+}
+public NullRotationAnimation2__init_0(this) {
+    NullRotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), IndexedAnimationBehavior__new_2(1, 250));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    NullRotationAnimation2__initFields(this);
+    return 0;
+    return 0;
+}
+public NullRotationAnimation2__new_0() {
+    new this;
+    NullRotationAnimation2__clinit();
+    this = jnew(jcid_NullRotationAnimation2, jsize_NullRotationAnimation2);
+    NullRotationAnimation2__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public NullRotationAnimation2__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
+    new l_graphics, l_x, l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    return 0;
+    return 0;
+}
+

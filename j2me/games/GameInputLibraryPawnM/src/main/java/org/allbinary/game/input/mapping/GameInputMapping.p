@@ -1,0 +1,81 @@
+// jpackage org.allbinary.game.input.mapping
+// jclass GameInputMapping extends Object
+// jfield GameInputMapping name gameKey
+new GameInputMapping__sinit = 0;
+public GameInputMapping__clinit() {
+    if ((GameInputMapping__sinit != 0)) {
+        return 0;
+    }
+    GameInputMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public GameInputMapping__initFields(this) {
+    GameInputMapping__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameInputMapping__uset_gameKey(this, GameKey__sget_NULL_GAME_KEY());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public GameInputMapping__init_2(this, p_name, p_gameKey) {
+    new l_name, l_gameKey;
+    l_name = p_name;
+    l_gameKey = p_gameKey;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameInputMapping__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hO(this, l_gameKey);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public GameInputMapping__new_2(p_name, p_gameKey) {
+    new this;
+    GameInputMapping__clinit();
+    this = jnew(jcid_GameInputMapping, jsize_GameInputMapping);
+    GameInputMapping__init_2(this, p_name, p_gameKey);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public GameInputMapping__m_setGameKey_1__pO(this, p_gameKey) {
+    new l_gameKey;
+    l_gameKey = p_gameKey;
+    GameInputMapping__uset_gameKey(this, l_gameKey);
+    return 0;
+    return 0;
+}
+public GameInputMapping__m_getGameKey_0(this) {
+    return GameInputMapping__uget_gameKey(this);
+    return 0;
+    return 0;
+}
+public GameInputMapping__m_setName_1__pS(this, p_name) {
+    new l_name;
+    l_name = p_name;
+    GameInputMapping__uset_name(this, l_name);
+    return 0;
+    return 0;
+}
+public GameInputMapping__m_getName_0(this) {
+    return GameInputMapping__uget_name(this);
+    return 0;
+    return 0;
+}
+

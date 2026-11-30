@@ -1,0 +1,127 @@
+// jpackage org.allbinary.logic.visual.media
+// jclass MediaData extends Object
+// jfield MediaData name type extension
+new MediaData__sinit = 0;
+new MediaData__sv_hashMap = 0;
+public MediaData__sget_hashMap() {
+    MediaData__clinit();
+    return MediaData__sv_hashMap;
+    return 0;
+}
+public MediaData__sset_hashMap(v) {
+    MediaData__clinit();
+    MediaData__sv_hashMap = v;
+    return v;
+    return 0;
+}
+public MediaData__clinit() {
+    if ((MediaData__sinit != 0)) {
+        return 0;
+    }
+    MediaData__sinit = 1;
+    Object__clinit();
+    MediaData__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    return 0;
+    return 0;
+}
+public MediaData__initFields(this) {
+    return 0;
+    return 0;
+}
+public MediaData__init_1(this, p_a_Name) {
+    new l_a_Name;
+    l_a_Name = p_a_Name;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    MediaData__initFields(this);
+    MediaData__uset_name(this, l_a_Name);
+    MediaData__uset_extension(this, jr_concat(jr_str(jr_lit(jls_5058f1af8388633f)), MediaData__uget_name(this)));
+    MediaData__uset_type(this, jgetf_NOT_RESIZABLE_MEDIA(MediaTypeData__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_put_2__hSO(MediaData__sget_hashMap(), l_a_Name, this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public MediaData__new_1(p_a_Name) {
+    new this;
+    MediaData__clinit();
+    this = jnew(jcid_MediaData, jsize_MediaData);
+    MediaData__init_1(this, p_a_Name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public MediaData__m_getName_0(this) {
+    return MediaData__uget_name(this);
+    return 0;
+    return 0;
+}
+public MediaData__m_getType_0(this) {
+    return MediaData__uget_type(this);
+    return 0;
+    return 0;
+}
+public MediaData__m_getExtension_0(this) {
+    return MediaData__uget_extension(this);
+    return 0;
+    return 0;
+}
+public MediaData__m_isConvertableTo_1__pO(this, p_mediaData) {
+    new l_mediaData;
+    l_mediaData = p_mediaData;
+    if (((this == jgetf_GIF(MediaDataFactory__s_getInstance_0())) && (l_mediaData == jgetf_JPG(MediaDataFactory__s_getInstance_0())))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+public MediaData__m_toString_0(this) {
+    return jm_getName_0(this);
+    return 0;
+    return 0;
+}
+public MediaData__s_get_1__pS(p_a_Name) {
+    new l_a_Name, l_mediaData;
+    MediaData__clinit();
+    l_a_Name = p_a_Name;
+    l_mediaData = jm_get_1__hS(MediaData__sget_hashMap(), l_a_Name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((l_mediaData != 0)) {
+        return l_mediaData;
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_180a053b960d6918))));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+public MediaData__s_getDefault_0() {
+    MediaData__clinit();
+    return jgetf_JPG(MediaDataFactory__s_getInstance_0());
+    return 0;
+    return 0;
+}
+public MediaData__s_toHashMap_0() {
+    MediaData__clinit();
+    return MediaData__sget_hashMap();
+    return 0;
+    return 0;
+}
+// jstr jls_180a053b960d6918 78 111 32 83 117 99 104 32 77 101 100 105 97 68 97 116 97
+// jstr jls_5058f1af8388633f 46
+

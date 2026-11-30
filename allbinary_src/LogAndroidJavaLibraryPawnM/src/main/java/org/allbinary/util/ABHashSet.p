@@ -1,0 +1,36 @@
+// jpackage org.allbinary.util
+// jclass ABHashSet extends HashSet
+new ABHashSet__sinit = 0;
+public ABHashSet__clinit() {
+    if ((ABHashSet__sinit != 0)) {
+        return 0;
+    }
+    ABHashSet__sinit = 1;
+    HashSet__clinit();
+    return 0;
+    return 0;
+}
+public ABHashSet__initFields(this) {
+    return 0;
+    return 0;
+}
+public ABHashSet__init_0(this) {
+    HashSet__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ABHashSet__initFields(this);
+    return 0;
+}
+public ABHashSet__new_0() {
+    new this;
+    ABHashSet__clinit();
+    this = jnew(jcid_ABHashSet, jsize_ABHashSet);
+    ABHashSet__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+

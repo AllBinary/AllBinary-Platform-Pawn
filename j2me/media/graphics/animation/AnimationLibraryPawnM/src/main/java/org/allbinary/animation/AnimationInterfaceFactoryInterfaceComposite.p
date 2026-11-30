@@ -1,0 +1,59 @@
+// jpackage org.allbinary.animation
+// jclass AnimationInterfaceFactoryInterfaceComposite extends Object implements AnimationInterfaceFactoryInterface
+// jfield AnimationInterfaceFactoryInterfaceComposite animationInterfaceFactoryInterfaceArray
+new AnimationInterfaceFactoryInterfaceComposite__sinit = 0;
+public AnimationInterfaceFactoryInterfaceComposite__clinit() {
+    if ((AnimationInterfaceFactoryInterfaceComposite__sinit != 0)) {
+        return 0;
+    }
+    AnimationInterfaceFactoryInterfaceComposite__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public AnimationInterfaceFactoryInterfaceComposite__initFields(this) {
+    return 0;
+    return 0;
+}
+public AnimationInterfaceFactoryInterfaceComposite__init_1(this, p_basicAnimationInterfaceFactoryInterfaceArray) {
+    new l_basicAnimationInterfaceFactoryInterfaceArray;
+    l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    AnimationInterfaceFactoryInterfaceComposite__initFields(this);
+    AnimationInterfaceFactoryInterfaceComposite__uset_animationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray);
+    return 0;
+    return 0;
+}
+public AnimationInterfaceFactoryInterfaceComposite__new_1(p_basicAnimationInterfaceFactoryInterfaceArray) {
+    new this;
+    AnimationInterfaceFactoryInterfaceComposite__clinit();
+    this = jnew(jcid_AnimationInterfaceFactoryInterfaceComposite, jsize_AnimationInterfaceFactoryInterfaceComposite);
+    AnimationInterfaceFactoryInterfaceComposite__init_1(this, p_basicAnimationInterfaceFactoryInterfaceArray);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this, p_instanceId) {
+    new l_instanceId;
+    l_instanceId = p_instanceId;
+    return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
+    return 0;
+    return 0;
+}
+public AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInterfaceArray_0(this) {
+    return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this);
+    return 0;
+    return 0;
+}
+public AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this, p_scaleProperties) {
+    new l_scaleProperties;
+    l_scaleProperties = p_scaleProperties;
+    return 0;
+    return 0;
+}
+

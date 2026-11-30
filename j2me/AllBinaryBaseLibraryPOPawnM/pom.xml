@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMPawn</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMPawn</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryPawnM</module>
+        <module>../TempBaseJavaLibraryPawnM</module>
+        
+        <module>../../allbinary_src/LogPawnM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcPawnM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryPawnM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryPawnM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryPawnM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryPawnM</module>
+
+        <module>../ExceptionHTMLJavaLibraryPawnM</module>
+        <module>../J2MEExceptionLibraryPawnM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryPawnM</module>
+        <module>../J2MEUtilJavaLibraryPawnM</module>
+        <module>../J2MEColorJavaLibraryPawnM</module>
+        <module>../EventJ2MELibraryPawnM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryPawnM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryPawnM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryPawnM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryPawnM</module>-->
+        <module>../logging/LoggingNonePawnM</module>
+        <module>../logging/LoggingJ2MEAllPawnM</module>
+        <module>../logging/LoggingJ2MEExceptionPawnM</module>
+        <!--<module>../logging/LoggingAndroidAllPawnM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionPawnM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryPawnM</module>
+        
+        <module>../lib/BaseMathLibraryPawnM</module>
+        <module>../lib/BasicMathLibraryPawnM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryPawnM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryPawnM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryPawnM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryPawnM</module>
+        <module>../time/TimeJavaLibraryPawnM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryPawnM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryPawnM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryPawnM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryPawnM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryPawnM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOPawnM</module>
+
+        <module>../lib/TrigBaseLibraryPawnM</module>
+
+    </modules>
+
+</project>
+

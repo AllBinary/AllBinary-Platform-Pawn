@@ -1,0 +1,14 @@
+// jpackage org.allbinary.animation
+// jinterface SequenceInterface
+// jabstract SequenceInterface setSequence_1
+// jabstract SequenceInterface getSequence_0
+new SequenceInterface__sinit = 0;
+public SequenceInterface__clinit() {
+    if ((SequenceInterface__sinit != 0)) {
+        return 0;
+    }
+    SequenceInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

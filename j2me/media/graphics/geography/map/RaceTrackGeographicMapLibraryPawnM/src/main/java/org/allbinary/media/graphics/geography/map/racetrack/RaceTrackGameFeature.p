@@ -1,0 +1,67 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass RaceTrackGameFeature extends GameFeature
+new RaceTrackGameFeature__sinit = 0;
+new RaceTrackGameFeature__sv_MINI_MAP = 0;
+public RaceTrackGameFeature__sget_MINI_MAP() {
+    RaceTrackGameFeature__clinit();
+    return RaceTrackGameFeature__sv_MINI_MAP;
+    return 0;
+}
+public RaceTrackGameFeature__sset_MINI_MAP(v) {
+    RaceTrackGameFeature__clinit();
+    RaceTrackGameFeature__sv_MINI_MAP = v;
+    return v;
+    return 0;
+}
+new RaceTrackGameFeature__sv_AUTO_FINISH_AI = 0;
+public RaceTrackGameFeature__sget_AUTO_FINISH_AI() {
+    RaceTrackGameFeature__clinit();
+    return RaceTrackGameFeature__sv_AUTO_FINISH_AI;
+    return 0;
+}
+public RaceTrackGameFeature__sset_AUTO_FINISH_AI(v) {
+    RaceTrackGameFeature__clinit();
+    RaceTrackGameFeature__sv_AUTO_FINISH_AI = v;
+    return v;
+    return 0;
+}
+public RaceTrackGameFeature__clinit() {
+    if ((RaceTrackGameFeature__sinit != 0)) {
+        return 0;
+    }
+    RaceTrackGameFeature__sinit = 1;
+    GameFeature__clinit();
+    RaceTrackGameFeature__sv_MINI_MAP = RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_7b15d5004a327622)));
+    RaceTrackGameFeature__sv_AUTO_FINISH_AI = RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_3f014415b3f0d2e5)));
+    return 0;
+    return 0;
+}
+public RaceTrackGameFeature__initFields(this) {
+    return 0;
+    return 0;
+}
+public RaceTrackGameFeature__init_1(this, p_name) {
+    new l_name;
+    l_name = p_name;
+    GameFeature__init_1(this, l_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    RaceTrackGameFeature__initFields(this);
+    return 0;
+    return 0;
+}
+public RaceTrackGameFeature__new_1(p_name) {
+    new this;
+    RaceTrackGameFeature__clinit();
+    this = jnew(jcid_RaceTrackGameFeature, jsize_RaceTrackGameFeature);
+    RaceTrackGameFeature__init_1(this, p_name);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+// jstr jls_3f014415b3f0d2e5 65 117 116 111 32 70 105 110 105 115 104 32 65 73
+// jstr jls_7b15d5004a327622 77 105 110 105 32 77 97 112
+

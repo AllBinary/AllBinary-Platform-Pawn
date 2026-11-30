@@ -1,0 +1,73 @@
+// jpackage admin.taghelpers
+// jclass InventoryRequestHelperFactory extends Object implements TagHelperFactoryInterface
+new InventoryRequestHelperFactory__sinit = 0;
+new InventoryRequestHelperFactory__sv_CLASSNAME = 0;
+public InventoryRequestHelperFactory__sget_CLASSNAME() {
+    InventoryRequestHelperFactory__clinit();
+    return InventoryRequestHelperFactory__sv_CLASSNAME;
+    return 0;
+}
+public InventoryRequestHelperFactory__sset_CLASSNAME(v) {
+    InventoryRequestHelperFactory__clinit();
+    InventoryRequestHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+}
+new InventoryRequestHelperFactory__sv_FACTORYNAME = 0;
+public InventoryRequestHelperFactory__sget_FACTORYNAME() {
+    InventoryRequestHelperFactory__clinit();
+    return InventoryRequestHelperFactory__sv_FACTORYNAME;
+    return 0;
+}
+public InventoryRequestHelperFactory__sset_FACTORYNAME(v) {
+    InventoryRequestHelperFactory__clinit();
+    InventoryRequestHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+}
+public InventoryRequestHelperFactory__clinit() {
+    if ((InventoryRequestHelperFactory__sinit != 0)) {
+        return 0;
+    }
+    InventoryRequestHelperFactory__sinit = 1;
+    Object__clinit();
+    InventoryRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_56c11e76cb92b935));
+    InventoryRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_3cd9a34aa15feede));
+    return 0;
+    return 0;
+}
+public InventoryRequestHelperFactory__initFields(this) {
+    return 0;
+    return 0;
+}
+public InventoryRequestHelperFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InventoryRequestHelperFactory__initFields(this);
+    return 0;
+    return 0;
+}
+public InventoryRequestHelperFactory__new_0() {
+    new this;
+    InventoryRequestHelperFactory__clinit();
+    this = jnew(jcid_InventoryRequestHelperFactory, jsize_InventoryRequestHelperFactory);
+    InventoryRequestHelperFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public InventoryRequestHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext) {
+    new l_hashMap, l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(InventoryRequestHelperFactory__uget_FACTORYNAME(this), InventoryRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+}
+// jstr jls_3cd9a34aa15feede 73 110 118 101 110 116 111 114 121 82 101 113 117 101 115 116 72 101 108 112 101 114 70 97 99 116 111 114 121
+// jstr jls_56c11e76cb92b935 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 73 110 118 101 110 116 111 114 121 82 101 113 117 101 115 116 72 101 108 112 101 114
+

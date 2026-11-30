@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.color
+// jclass ColorChangeEvent extends AllBinaryEventObject
+// jfield ColorChangeEvent basicColor
+new ColorChangeEvent__sinit = 0;
+public ColorChangeEvent__clinit() {
+    if ((ColorChangeEvent__sinit != 0)) {
+        return 0;
+    }
+    ColorChangeEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+}
+public ColorChangeEvent__initFields(this) {
+    ColorChangeEvent__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public ColorChangeEvent__init_1(this, p_anyType) {
+    new l_anyType;
+    l_anyType = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ColorChangeEvent__initFields(this);
+    return 0;
+    return 0;
+}
+public ColorChangeEvent__new_1(p_anyType) {
+    new this;
+    ColorChangeEvent__clinit();
+    this = jnew(jcid_ColorChangeEvent, jsize_ColorChangeEvent);
+    ColorChangeEvent__init_1(this, p_anyType);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public ColorChangeEvent__m_setBasicColorP_1__pO(this, p_basicColor) {
+    new l_basicColor;
+    l_basicColor = p_basicColor;
+    ColorChangeEvent__uset_basicColor(this, l_basicColor);
+    return 0;
+    return 0;
+}
+public ColorChangeEvent__m_getBasicColorP_0(this) {
+    return ColorChangeEvent__uget_basicColor(this);
+    return 0;
+    return 0;
+}
+

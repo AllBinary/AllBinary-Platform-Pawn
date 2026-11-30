@@ -1,0 +1,121 @@
+// jpackage views.generic.inventory
+// jclass InventoryColumnUtil extends Object
+// jfield InventoryColumnUtil logUtil basicItemData
+new InventoryColumnUtil__sinit = 0;
+new InventoryColumnUtil__sv_instance = 0;
+public InventoryColumnUtil__sget_instance() {
+    InventoryColumnUtil__clinit();
+    return InventoryColumnUtil__sv_instance;
+    return 0;
+}
+public InventoryColumnUtil__sset_instance(v) {
+    InventoryColumnUtil__clinit();
+    InventoryColumnUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+public InventoryColumnUtil__clinit() {
+    if ((InventoryColumnUtil__sinit != 0)) {
+        return 0;
+    }
+    InventoryColumnUtil__sinit = 1;
+    Object__clinit();
+    InventoryColumnUtil__sv_instance = InventoryColumnUtil__new_0();
+    return 0;
+    return 0;
+}
+public InventoryColumnUtil__initFields(this) {
+    InventoryColumnUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    InventoryColumnUtil__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public InventoryColumnUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return InventoryColumnUtil__initFields(this);
+    return 0;
+}
+public InventoryColumnUtil__new_0() {
+    new this;
+    InventoryColumnUtil__clinit();
+    this = jnew(jcid_InventoryColumnUtil, jsize_InventoryColumnUtil);
+    InventoryColumnUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public InventoryColumnUtil__s_getInstance_0() {
+    InventoryColumnUtil__clinit();
+    return InventoryColumnUtil__sget_instance();
+    return 0;
+    return 0;
+}
+public InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this, p_inventoryEntity, p_category, p_column) {
+    new l_inventoryEntity, l_category, l_column, l_keywords, l_vectorOfHashMaps, l_size, l_index, jfirst_N71716, l_hashMap, l_categoryName;
+    l_inventoryEntity = p_inventoryEntity;
+    l_category = p_category;
+    l_column = p_column;
+    jm_putF_3__hSOS(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6d22f47e3b8f1270)), l_category), this, jr_str(jr_lit(jls_0ad68641d81af0f2)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_keywords = BasicArrayListD__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_vectorOfHashMaps = jm_getAllRows_0(l_inventoryEntity);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_vectorOfHashMaps);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        l_index = 0;
+        jfirst_N71716 = 1;
+        for (;;) {
+            if ((!jfirst_N71716)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N71716 = 0;
+            if ((!(l_index < l_size))) {
+                break;
+            }
+            l_hashMap = jm_get_1__hI(l_vectorOfHashMaps, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_categoryName = jm_get_1__hS(l_hashMap, jgetf_CATEGORY(InventoryColumnUtil__uget_basicItemData(this)));
+            if ((jexc != 0)) {
+                break;
+            }
+            if (((!jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName)) && jm_startsWith_1__hS(l_categoryName, l_category))) {
+                jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column));
+                if ((jexc != 0)) {
+                    break;
+                }
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_keywords;
+    return 0;
+    return 0;
+}
+// jstr jls_0ad68641d81af0f2 103 101 116 75 101 121 119 111 114 100 115
+// jstr jls_6d22f47e3b8f1270 83 116 97 114 116 32 67 97 116 101 103 111 114 121 58 32
+

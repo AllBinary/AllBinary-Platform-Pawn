@@ -1,0 +1,168 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.table
+// jclass HtmlRow extends HtmlTag
+// jfield HtmlRow END START ENDTAG numberOfColumns before after htmlCellsVector
+new HtmlRow__sinit = 0;
+public HtmlRow__clinit() {
+    if ((HtmlRow__sinit != 0)) {
+        return 0;
+    }
+    HtmlRow__sinit = 1;
+    HtmlTag__clinit();
+    return 0;
+    return 0;
+}
+public HtmlRow__initFields(this) {
+    HtmlRow__uset_END(this, jr_str(jr_lit(jls_cedf8da05466bb54)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__uset_START(this, jr_str(jr_lit(jls_6e60d04ee1bae053)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__uset_ENDTAG(this, jr_str(jr_lit(jls_07f30096ac198088)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__uset_numberOfColumns(this, 0);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public HtmlRow__init_2(this, p_before, p_after) {
+    new l_before, l_after;
+    l_before = p_before;
+    l_after = p_after;
+    HtmlTag__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__initFields(this);
+    HtmlRow__uset_before(this, jr_newString1(l_before));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__uset_after(this, jr_newString1(l_after));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__uset_htmlCellsVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public HtmlRow__new_2(p_before, p_after) {
+    new this;
+    HtmlRow__clinit();
+    this = jnew(jcid_HtmlRow, jsize_HtmlRow);
+    HtmlRow__init_2(this, p_before, p_after);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public HtmlRow__m_addCell_1__pO(this, p_htmlCell) {
+    new l_htmlCell;
+    l_htmlCell = p_htmlCell;
+    jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this), l_htmlCell);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    HtmlRow__uset_numberOfColumns(this, ji((HtmlRow__uget_numberOfColumns(this) + 1)));
+    return 0;
+    return 0;
+}
+public HtmlRow__m_getNumberOfColumns_0(this) {
+    return HtmlRow__uget_numberOfColumns(this);
+    return 0;
+    return 0;
+}
+public HtmlRow__m_toString_0(this) {
+    new l_stringUtil, l_result, l_attributeKeys, l_attributeSize, l_cellSize, l_i, jfirst_N68501, l_key, l_value, jfirst_N68896;
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_result = jgetf_EMPTY_STRING(l_stringUtil);
+    l_attributeKeys = jm_toArray_0(jm_keySet_0(HtmlRow__uget_otherAttributes(this)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_attributeSize = jr_alen(l_attributeKeys);
+    l_cellSize = jm_size_0(HtmlRow__uget_htmlCellsVector(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_result = HtmlRow__uget_before(this);
+    l_result = jr_concat(l_result, HtmlRow__uget_START(this));
+    l_result = jr_concat(l_result, jr_str(jr_lit(jls_7215ee9c7d9dc229)));
+    {
+        l_i = 0;
+        jfirst_N68501 = 1;
+        for (;;) {
+            if ((!jfirst_N68501)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N68501 = 0;
+            if ((!(l_i < l_attributeSize))) {
+                break;
+            }
+            l_key = jr_aget(l_attributeKeys, l_i);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_value = jm_get_1__hS(HtmlRow__uget_otherAttributes(this), l_key);
+            if ((jexc != 0)) {
+                break;
+            }
+            if (((l_value != 0) && (jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0))) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_str(jr_lit(jls_a14be29cc67335fd)));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_str(jr_lit(jls_242d52f44e3f33dd)));
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_result = jr_concat(l_result, HtmlRow__uget_END(this));
+    {
+        l_i = 0;
+        jfirst_N68896 = 1;
+        for (;;) {
+            if ((!jfirst_N68896)) {
+                l_i = ji((l_i + 1));
+            }
+            jfirst_N68896 = 0;
+            if ((!(l_i < l_cellSize))) {
+                break;
+            }
+            l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i)));
+            if ((jexc != 0)) {
+                break;
+            }
+            l_result = jr_concat(l_result, jr_str(jr_lit(jls_7215ee9c7d9dc229)));
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_result = jr_concat(l_result, HtmlRow__uget_ENDTAG(this));
+    l_result = jr_concat(l_result, HtmlRow__uget_after(this));
+    return l_result;
+    return 0;
+    return 0;
+}
+// jstr jls_07f30096ac198088 60 47 116 114 62
+// jstr jls_242d52f44e3f33dd 34 32
+// jstr jls_6e60d04ee1bae053 60 116 114 32
+// jstr jls_7215ee9c7d9dc229 32
+// jstr jls_a14be29cc67335fd 61 34
+// jstr jls_cedf8da05466bb54 62
+

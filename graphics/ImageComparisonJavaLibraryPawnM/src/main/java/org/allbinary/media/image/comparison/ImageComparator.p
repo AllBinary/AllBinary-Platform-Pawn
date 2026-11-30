@@ -1,0 +1,177 @@
+// jpackage org.allbinary.media.image.comparison
+// jclass ImageComparator extends Object
+// jfield ImageComparator imageComparatorConstraintsInterface
+new ImageComparator__sinit = 0;
+public ImageComparator__clinit() {
+    if ((ImageComparator__sinit != 0)) {
+        return 0;
+    }
+    ImageComparator__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public ImageComparator__initFields(this) {
+    return 0;
+    return 0;
+}
+public ImageComparator__init_1(this, p_imageComparatorConstraintsInterface) {
+    new l_imageComparatorConstraintsInterface;
+    l_imageComparatorConstraintsInterface = p_imageComparatorConstraintsInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ImageComparator__initFields(this);
+    ImageComparator__uset_imageComparatorConstraintsInterface(this, l_imageComparatorConstraintsInterface);
+    return 0;
+    return 0;
+}
+public ImageComparator__new_1(p_imageComparatorConstraintsInterface) {
+    new this;
+    ImageComparator__clinit();
+    this = jnew(jcid_ImageComparator, jsize_ImageComparator);
+    ImageComparator__init_1(this, p_imageComparatorConstraintsInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public ImageComparator__m_process_2__pOO(this, p_imageComparisonInfo, p_point) {
+    new l_imageComparisonInfo, l_point, l_isCollsionWithAvoidRectangles, l_rgb1, l_rgb2, l_automaticCacheInterface, l_colorInteger, l_colorCacheable, l_color, l_colorInteger2, l_colorCacheable2, l_color2;
+    l_imageComparisonInfo = p_imageComparisonInfo;
+    l_point = p_point;
+    l_isCollsionWithAvoidRectangles = jm_isCollisionWithAvoidRectangles_1__hO(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((!l_isCollsionWithAvoidRectangles)) {
+        l_rgb1 = jm_getRGB_2__hII(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 0), jm_getX_0(l_point), jm_getY_0(l_point));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_rgb2 = jm_getRGB_2__hII(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1), jm_getX_0(l_point), jm_getY_0(l_point));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_automaticCacheInterface = ColorCacheFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_colorInteger = Integer__s_valueOf_1__hI(l_rgb1);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_colorCacheable = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_color = jm_getColor_0(l_colorCacheable);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_colorInteger2 = Integer__s_valueOf_1__hI(l_rgb2);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_colorCacheable2 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        l_color2 = jm_getColor_0(l_colorCacheable);
+        if ((jexc != 0)) {
+            return 0;
+        }
+        if ((jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color) || jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2))) {
+            if ((jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo))) {
+                jsetf_pixelsThatMatch(l_imageComparisonInfo, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1)));
+            }
+            else {
+                jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2));
+                if ((jexc != 0)) {
+                    return 0;
+                }
+            }
+        }
+    }
+    else {
+        jsetf_pixelsIgnored(l_imageComparisonInfo, ji((jgetf_pixelsIgnored(l_imageComparisonInfo) + 1)));
+    }
+    return 0;
+    return 0;
+}
+public ImageComparator__m_compare_5__pOOOOI(this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance) {
+    new l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance;
+    l_bufferedImage1 = p_bufferedImage1;
+    l_bufferedImage2 = p_bufferedImage2;
+    l_frameOne = p_frameOne;
+    l_frameTwo = p_frameTwo;
+    l_tolerance = p_tolerance;
+    return jm_compare_6__hOOOOIS(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    return 0;
+    return 0;
+}
+public ImageComparator__m_compare_6__pOOOOIS(this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance, p_name) {
+    new l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, l_name, l_imageComparisonInfo, l_indexY, jfirst_N70214, l_indexX, jfirst_N70222;
+    l_bufferedImage1 = p_bufferedImage1;
+    l_bufferedImage2 = p_bufferedImage2;
+    l_frameOne = p_frameOne;
+    l_frameTwo = p_frameTwo;
+    l_tolerance = p_tolerance;
+    l_name = p_name;
+    if (((l_bufferedImage1 == 0) || (l_bufferedImage2 == 0))) {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_9cb8fb0b969e57f2))));
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    l_imageComparisonInfo = ImageComparisonResult__new_6(l_name, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        l_indexY = 0;
+        jfirst_N70214 = 1;
+        for (;;) {
+            if ((!jfirst_N70214)) {
+                l_indexY = ji((l_indexY + 1));
+            }
+            jfirst_N70214 = 0;
+            if ((!(l_indexY < jgetf_imageHeight(l_imageComparisonInfo)))) {
+                break;
+            }
+            {
+                l_indexX = 0;
+                jfirst_N70222 = 1;
+                for (;;) {
+                    if ((!jfirst_N70222)) {
+                        l_indexX = ji((l_indexX + 1));
+                    }
+                    jfirst_N70222 = 0;
+                    if ((!(l_indexX < jgetf_imageWidth(l_imageComparisonInfo)))) {
+                        break;
+                    }
+                    jm_process_2__hOU(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY));
+                    if ((jexc != 0)) {
+                        break;
+                    }
+                    if ((jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this)))) {
+                        break;
+                    }
+                }
+            }
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_imageComparisonInfo;
+    return 0;
+    return 0;
+}
+// jstr jls_9cb8fb0b969e57f2 73 110 112 117 116 32 105 109 97 103 101 115 32 109 117 115 116 32 110 111 116 32 98 101 32 110 117 108 108 46
+

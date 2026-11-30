@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass BasicGeographicMapFactory extends Object
+new BasicGeographicMapFactory__sinit = 0;
+public BasicGeographicMapFactory__clinit() {
+    if ((BasicGeographicMapFactory__sinit != 0)) {
+        return 0;
+    }
+    BasicGeographicMapFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public BasicGeographicMapFactory__initFields(this) {
+    return 0;
+    return 0;
+}
+public BasicGeographicMapFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return BasicGeographicMapFactory__initFields(this);
+    return 0;
+}
+public BasicGeographicMapFactory__new_0() {
+    new this;
+    BasicGeographicMapFactory__clinit();
+    this = jnew(jcid_BasicGeographicMapFactory, jsize_BasicGeographicMapFactory);
+    BasicGeographicMapFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public BasicGeographicMapFactory__m_getInstance_5__pOOOOO(this, p_raceTrackInfo, p_raceTrackData, p_tiledLayerFactoryInterface, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellTypeFactory) {
+    new l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory;
+    l_raceTrackInfo = p_raceTrackInfo;
+    l_raceTrackData = p_raceTrackData;
+    l_tiledLayerFactoryInterface = p_tiledLayerFactoryInterface;
+    l_geographicMapCellPositionFactoryInterface = p_geographicMapCellPositionFactoryInterface;
+    l_geographicMapCellTypeFactory = p_geographicMapCellTypeFactory;
+    return BasicGeographicMap__new_9(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), ji((ji((jm_intValue_0(jm_getId_0(l_raceTrackInfo)) + 100)) + 1))), jm_getName_0(l_raceTrackInfo), jm_getCellTypeIdToGeographicMapCellTypeArray_0(l_raceTrackData), jm_getMiniInstance_1__hO(l_tiledLayerFactoryInterface, l_raceTrackData), jgetf_CLEAR_COLOR(BasicColorFactory__s_getInstance_0()), jgetf_CLEAR_COLOR(BasicColorFactory__s_getInstance_0()), l_geographicMapCellPositionFactoryInterface, GeographicMapCellPositionBaseFactory__new_0(), l_geographicMapCellTypeFactory);
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMPawn</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMPawn</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryPawnM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryPawnM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryPawnM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryPawnM</module>
+                <module>../../games/GameScoresLocalLibraryPawnM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryPawnM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryPawnM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryPawnM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryPawnM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryPawnM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryPawnM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryPawnM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryPawnM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryPawnM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workpawn/j2me/media/graphics/FormJMEJavaLibraryPawnM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workpawn/j2me/media/graphics/FormJSEJavaLibraryPawnM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPawnM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryPawnM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryPawnM</module>-->
+
+        <!--
+                <module>../../../../workpawn/j2me/ScreenCaptureAndroidJavaLibraryPawnM</module>
+        -->
+    </modules>
+
+</project>
+

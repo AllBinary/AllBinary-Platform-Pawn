@@ -1,0 +1,97 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic.notification
+// jclass NoGameNotificationHudSingleton extends Object
+// jfield NoGameNotificationHudSingleton logUtil gameNotificationHud
+new NoGameNotificationHudSingleton__sinit = 0;
+new NoGameNotificationHudSingleton__sv_instance = 0;
+public NoGameNotificationHudSingleton__sget_instance() {
+    NoGameNotificationHudSingleton__clinit();
+    return NoGameNotificationHudSingleton__sv_instance;
+    return 0;
+}
+public NoGameNotificationHudSingleton__sset_instance(v) {
+    NoGameNotificationHudSingleton__clinit();
+    NoGameNotificationHudSingleton__sv_instance = v;
+    return v;
+    return 0;
+}
+public NoGameNotificationHudSingleton__clinit() {
+    if ((NoGameNotificationHudSingleton__sinit != 0)) {
+        return 0;
+    }
+    NoGameNotificationHudSingleton__sinit = 1;
+    Object__clinit();
+    NoGameNotificationHudSingleton__sv_instance = NoGameNotificationHudSingleton__new_0();
+    return 0;
+    return 0;
+}
+public NoGameNotificationHudSingleton__initFields(this) {
+    NoGameNotificationHudSingleton__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    NoGameNotificationHudSingleton__uset_gameNotificationHud(this, GameNotificationHud__sget_NULL_GAME_NOTIFICATION());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public NoGameNotificationHudSingleton__s_getInstance_0() {
+    NoGameNotificationHudSingleton__clinit();
+    return NoGameNotificationHudSingleton__sget_instance();
+    return 0;
+    return 0;
+}
+public NoGameNotificationHudSingleton__init_0(this) {
+    new l_basicHudFactory, l_e, l_commonStrings;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    NoGameNotificationHudSingleton__initFields(this);
+    for (;;) {
+        l_basicHudFactory = BasicHudFactory__s_getInstance_0();
+        if ((jexc != 0)) {
+            break;
+        }
+        NoGameNotificationHudSingleton__uset_gameNotificationHud(this, NoGameGameNotificationHud__new_0());
+        if ((jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(NoGameNotificationHudSingleton__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public NoGameNotificationHudSingleton__new_0() {
+    new this;
+    NoGameNotificationHudSingleton__clinit();
+    this = jnew(jcid_NoGameNotificationHudSingleton, jsize_NoGameNotificationHudSingleton);
+    NoGameNotificationHudSingleton__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public NoGameNotificationHudSingleton__m_getGameNotificationHud_0(this) {
+    return NoGameNotificationHudSingleton__uget_gameNotificationHud(this);
+    return 0;
+    return 0;
+}
+

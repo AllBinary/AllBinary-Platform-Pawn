@@ -1,0 +1,14 @@
+// jpackage org.allbinary.input.automation.module.game.skill
+// jinterface GameSkillPropertyInterface
+// jabstract GameSkillPropertyInterface getName_0
+// jabstract GameSkillPropertyInterface getValue_0
+new GameSkillPropertyInterface__sinit = 0;
+public GameSkillPropertyInterface__clinit() {
+    if ((GameSkillPropertyInterface__sinit != 0)) {
+        return 0;
+    }
+    GameSkillPropertyInterface__sinit = 1;
+    return 0;
+    return 0;
+}
+

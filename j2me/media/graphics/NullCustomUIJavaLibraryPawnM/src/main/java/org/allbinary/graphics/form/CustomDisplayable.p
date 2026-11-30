@@ -1,0 +1,42 @@
+// jpackage org.allbinary.graphics.form
+// jclass CustomDisplayable extends Object
+new CustomDisplayable__sinit = 0;
+public CustomDisplayable__clinit() {
+    if ((CustomDisplayable__sinit != 0)) {
+        return 0;
+    }
+    CustomDisplayable__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+public CustomDisplayable__initFields(this) {
+    return 0;
+    return 0;
+}
+public CustomDisplayable__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return CustomDisplayable__initFields(this);
+    return 0;
+}
+public CustomDisplayable__new_0() {
+    new this;
+    CustomDisplayable__clinit();
+    this = jnew(jcid_CustomDisplayable, jsize_CustomDisplayable);
+    CustomDisplayable__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public CustomDisplayable__m_setTitle_1__pS(this, p_title) {
+    new l_title;
+    l_title = p_title;
+    return 0;
+    return 0;
+}
+

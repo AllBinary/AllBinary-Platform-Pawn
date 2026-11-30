@@ -1,0 +1,143 @@
+// jpackage org.allbinary.util
+// jclass HashtableUtil extends Object
+// jfield HashtableUtil enumerationUtil
+new HashtableUtil__sinit = 0;
+new HashtableUtil__sv_instance = 0;
+public HashtableUtil__sget_instance() {
+    HashtableUtil__clinit();
+    return HashtableUtil__sv_instance;
+    return 0;
+}
+public HashtableUtil__sset_instance(v) {
+    HashtableUtil__clinit();
+    HashtableUtil__sv_instance = v;
+    return v;
+    return 0;
+}
+public HashtableUtil__clinit() {
+    if ((HashtableUtil__sinit != 0)) {
+        return 0;
+    }
+    HashtableUtil__sinit = 1;
+    Object__clinit();
+    HashtableUtil__sv_instance = HashtableUtil__new_0();
+    return 0;
+    return 0;
+}
+public HashtableUtil__initFields(this) {
+    HashtableUtil__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public HashtableUtil__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return HashtableUtil__initFields(this);
+    return 0;
+}
+public HashtableUtil__new_0() {
+    new this;
+    HashtableUtil__clinit();
+    this = jnew(jcid_HashtableUtil, jsize_HashtableUtil);
+    HashtableUtil__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public HashtableUtil__s_getInstance_0() {
+    HashtableUtil__clinit();
+    return HashtableUtil__sget_instance();
+    return 0;
+    return 0;
+}
+public HashtableUtil__m_putAll_2__pOO(this, p_fromHashtable, p_hashtable) {
+    new l_fromHashtable, l_hashtable, l_enumeration, l_keyCanBeNull, l_valueCanBeNull;
+    l_fromHashtable = p_fromHashtable;
+    l_hashtable = p_hashtable;
+    l_enumeration = jm_keys_0(l_fromHashtable);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_keyCanBeNull = 0;
+    l_valueCanBeNull = 0;
+    while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+        l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+        if ((jexc != 0)) {
+            break;
+        }
+        if ((l_valueCanBeNull == 0)) {
+        }
+        else {
+            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+            if ((jexc != 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable) {
+    new l_hashtable, l_objectArray, l_index, l_enumeration;
+    l_hashtable = p_hashtable;
+    l_objectArray = jr_newArray(jm_size_0(l_hashtable));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_index = 0;
+    l_enumeration = jm_keys_0(l_hashtable);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+        jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        if ((jexc != 0)) {
+            break;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_objectArray;
+    return 0;
+    return 0;
+}
+public HashtableUtil__m_getKeysAsList_1__pO(this, p_hashtable) {
+    new l_hashtable, l_list, l_enumeration;
+    l_hashtable = p_hashtable;
+    l_list = BasicArrayListS__new_1(jm_size_0(l_hashtable));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_enumeration = jm_keys_0(l_hashtable);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        if ((jexc != 0)) {
+            break;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return l_list;
+    return 0;
+    return 0;
+}
+

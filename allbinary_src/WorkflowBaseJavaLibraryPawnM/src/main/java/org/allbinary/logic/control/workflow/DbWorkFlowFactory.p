@@ -1,0 +1,136 @@
+// jpackage org.allbinary.logic.control.workflow
+// jclass DbWorkFlowFactory extends Object
+// jfield DbWorkFlowFactory logUtil
+new DbWorkFlowFactory__sinit = 0;
+new DbWorkFlowFactory__sv_instance = 0;
+public DbWorkFlowFactory__sget_instance() {
+    DbWorkFlowFactory__clinit();
+    return DbWorkFlowFactory__sv_instance;
+    return 0;
+}
+public DbWorkFlowFactory__sset_instance(v) {
+    DbWorkFlowFactory__clinit();
+    DbWorkFlowFactory__sv_instance = v;
+    return v;
+    return 0;
+}
+public DbWorkFlowFactory__clinit() {
+    if ((DbWorkFlowFactory__sinit != 0)) {
+        return 0;
+    }
+    DbWorkFlowFactory__sinit = 1;
+    Object__clinit();
+    DbWorkFlowFactory__sv_instance = DbWorkFlowFactory__new_0();
+    return 0;
+    return 0;
+}
+public DbWorkFlowFactory__initFields(this) {
+    DbWorkFlowFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+public DbWorkFlowFactory__s_getInstance_0() {
+    DbWorkFlowFactory__clinit();
+    return DbWorkFlowFactory__sget_instance();
+    return 0;
+    return 0;
+}
+public DbWorkFlowFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    DbWorkFlowFactory__initFields(this);
+    return 0;
+    return 0;
+}
+public DbWorkFlowFactory__new_0() {
+    new this;
+    DbWorkFlowFactory__clinit();
+    this = jnew(jcid_DbWorkFlowFactory, jsize_DbWorkFlowFactory);
+    DbWorkFlowFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public DbWorkFlowFactory__m_getInstance_2__pOO(this, p_abeClientInformation, p_hashMap) {
+    new l_abeClientInformation, l_hashMap, l_className, l_params, l_classes, l_anyType, l_e, l_commonStrings;
+    l_abeClientInformation = p_abeClientInformation;
+    l_hashMap = p_hashMap;
+    for (;;) {
+        l_className = jm_get_1__hS(l_hashMap, DynamicObjectData__sget_NAME());
+        if ((jexc != 0)) {
+            break;
+        }
+        l_params = jr_newArray(1);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_classes = jr_newArray(1);
+        if ((jexc != 0)) {
+            break;
+        }
+        jr_aset(l_classes, 0, jr_classNameOf(l_hashMap));
+        if ((jexc != 0)) {
+            break;
+        }
+        jr_aset(l_params, 0, l_hashMap);
+        if ((jexc != 0)) {
+            break;
+        }
+        l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params);
+        if ((jexc != 0)) {
+            break;
+        }
+        return WorkFlowWrapper__new_1(l_anyType);
+        break;
+    }
+    if (((jexc != 0) && (jr_catch(jcid_LicensingException)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings = CommonStrings__s_getInstance_0();
+            if ((jexc != 0)) {
+                return 0;
+            }
+            jm_put_4__hSOSU(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_cdccd4e675907333)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings = CommonStrings__s_getInstance_0();
+            if ((jexc != 0)) {
+                return 0;
+            }
+            jm_put_4__hSOSU(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_cdccd4e675907333)), l_e);
+            if ((jexc != 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// jstr jls_cdccd4e675907333 103 101 116 73 110 115 116 97 110 99 101 40 72 97 115 104 77 97 112 41
+

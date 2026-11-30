@@ -1,0 +1,57 @@
+// jpackage org.allbinary.media.audio
+// jclass GameYouWinSound extends CompositeSound
+new GameYouWinSound__sinit = 0;
+new GameYouWinSound__sv_soundInterface = 0;
+public GameYouWinSound__sget_soundInterface() {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sv_soundInterface;
+    return 0;
+}
+public GameYouWinSound__sset_soundInterface(v) {
+    GameYouWinSound__clinit();
+    GameYouWinSound__sv_soundInterface = v;
+    return v;
+    return 0;
+}
+public GameYouWinSound__clinit() {
+    if ((GameYouWinSound__sinit != 0)) {
+        return 0;
+    }
+    GameYouWinSound__sinit = 1;
+    CompositeSound__clinit();
+    GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0();
+    return 0;
+    return 0;
+}
+public GameYouWinSound__initFields(this) {
+    return 0;
+    return 0;
+}
+public GameYouWinSound__init_0(this) {
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_9a88d2ac8868fdbe)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    GameYouWinSound__initFields(this);
+    return 0;
+    return 0;
+}
+public GameYouWinSound__new_0() {
+    new this;
+    GameYouWinSound__clinit();
+    this = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound);
+    GameYouWinSound__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public GameYouWinSound__s_getInstance_0() {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sget_soundInterface();
+    return 0;
+    return 0;
+}
+// jstr jls_9a88d2ac8868fdbe 114 101 115 111 117 114 99 101 58 47 119 97 118 47 121 111 117 119 105 110 46 119 97 118
+

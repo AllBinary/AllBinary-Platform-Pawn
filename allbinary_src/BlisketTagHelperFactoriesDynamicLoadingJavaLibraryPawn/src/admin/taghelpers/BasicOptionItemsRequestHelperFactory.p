@@ -1,0 +1,73 @@
+// jpackage admin.taghelpers
+// jclass BasicOptionItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+new BasicOptionItemsRequestHelperFactory__sinit = 0;
+new BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = 0;
+public BasicOptionItemsRequestHelperFactory__sget_CLASSNAME() {
+    BasicOptionItemsRequestHelperFactory__clinit();
+    return BasicOptionItemsRequestHelperFactory__sv_CLASSNAME;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__sset_CLASSNAME(v) {
+    BasicOptionItemsRequestHelperFactory__clinit();
+    BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+}
+new BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = 0;
+public BasicOptionItemsRequestHelperFactory__sget_FACTORYNAME() {
+    BasicOptionItemsRequestHelperFactory__clinit();
+    return BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__sset_FACTORYNAME(v) {
+    BasicOptionItemsRequestHelperFactory__clinit();
+    BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__clinit() {
+    if ((BasicOptionItemsRequestHelperFactory__sinit != 0)) {
+        return 0;
+    }
+    BasicOptionItemsRequestHelperFactory__sinit = 1;
+    Object__clinit();
+    BasicOptionItemsRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_fd90f3e69cfebdd6));
+    BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_d31ec78f95fdb559));
+    return 0;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__initFields(this) {
+    return 0;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__init_0(this) {
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    BasicOptionItemsRequestHelperFactory__initFields(this);
+    return 0;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__new_0() {
+    new this;
+    BasicOptionItemsRequestHelperFactory__clinit();
+    this = jnew(jcid_BasicOptionItemsRequestHelperFactory, jsize_BasicOptionItemsRequestHelperFactory);
+    BasicOptionItemsRequestHelperFactory__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public BasicOptionItemsRequestHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext) {
+    new l_hashMap, l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(BasicOptionItemsRequestHelperFactory__uget_FACTORYNAME(this), BasicOptionItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+}
+// jstr jls_d31ec78f95fdb559 66 97 115 105 99 79 112 116 105 111 110 73 116 101 109 115 82 101 113 117 101 115 116 72 101 108 112 101 114 70 97 99 116 111 114 121
+// jstr jls_fd90f3e69cfebdd6 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 66 97 115 105 99 79 112 116 105 111 110 73 116 101 109 115 82 101 113 117 101 115 116 72 101 108 112 101 114
+

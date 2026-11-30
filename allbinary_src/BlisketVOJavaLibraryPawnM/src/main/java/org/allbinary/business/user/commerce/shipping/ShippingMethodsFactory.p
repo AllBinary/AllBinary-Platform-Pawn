@@ -1,0 +1,230 @@
+// jpackage org.allbinary.business.user.commerce.shipping
+// jclass ShippingMethodsFactory extends Object
+// jfield ShippingMethodsFactory defaultShippingMethodInterface document shippingVector
+new ShippingMethodsFactory__sinit = 0;
+new ShippingMethodsFactory__sv_SHIPPINGMETHODSFILEPATHSTRING = 0;
+public ShippingMethodsFactory__sget_SHIPPINGMETHODSFILEPATHSTRING() {
+    ShippingMethodsFactory__clinit();
+    return ShippingMethodsFactory__sv_SHIPPINGMETHODSFILEPATHSTRING;
+    return 0;
+}
+public ShippingMethodsFactory__sset_SHIPPINGMETHODSFILEPATHSTRING(v) {
+    ShippingMethodsFactory__clinit();
+    ShippingMethodsFactory__sv_SHIPPINGMETHODSFILEPATHSTRING = v;
+    return v;
+    return 0;
+}
+new ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = 0;
+public ShippingMethodsFactory__sget_SHIPPINGMETHODSFILENAME() {
+    ShippingMethodsFactory__clinit();
+    return ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME;
+    return 0;
+}
+public ShippingMethodsFactory__sset_SHIPPINGMETHODSFILENAME(v) {
+    ShippingMethodsFactory__clinit();
+    ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = v;
+    return v;
+    return 0;
+}
+public ShippingMethodsFactory__clinit() {
+    new l_stringBuffer, l_sep;
+    if ((ShippingMethodsFactory__sinit != 0)) {
+        return 0;
+    }
+    ShippingMethodsFactory__sinit = 1;
+    Object__clinit();
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_sep = jgetf_SEPARATOR(AbPathData__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_sep);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3d517f8924ac7fd0)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_sep);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_31211b6813083b13)));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_sep);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingMethodsFactory__uset_SHIPPINGMETHODSFILEPATHSTRING(0, jm_toString_0(l_stringBuffer));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_str(jr_lit(jls_10be14df68bf5dfd));
+    return 0;
+    return 0;
+}
+public ShippingMethodsFactory__initFields(this) {
+    return 0;
+    return 0;
+}
+public ShippingMethodsFactory__init_2(this, p_abeClientInformation, p_storeFrontInterface) {
+    new l_abeClientInformation, l_storeFrontInterface, l_stringBuffer, l_sep, l_abPath, l_data, l_nodeList, l_index, jfirst_N72554, l_node, l_shippingMethodNodeChildren, l_shippingMethodNameNode, l_classNameNode, l_shippingMethodClassName, l_shippingMethodInterface, l_defaultShippingMethodNameNode;
+    new l_defaultShippingMethodNameNodeValue;
+    l_abeClientInformation = p_abeClientInformation;
+    l_storeFrontInterface = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingMethodsFactory__initFields(this);
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_sep = jgetf_SEPARATOR(AbPathData__s_getInstance_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_storeFrontInterface));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_sep);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, ShippingMethodsFactory__sget_SHIPPINGMETHODSFILEPATHSTRING());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_abPath = AbPath__new_2(jm_toString_0(l_stringBuffer), ShippingMethodsFactory__uget_SHIPPINGMETHODSFILENAME(this));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingMethodsFactory__uset_document(this, DomDocumentHelper__s_create_1__hS(l_data));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    ShippingMethodsFactory__uset_shippingVector(this, BasicArrayListD__new_0());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    l_nodeList = jm_getElementsByTagName_1__hS(ShippingMethodsFactory__uget_document(this), ShippingMethodsData__sget_NAME());
+    if ((jexc != 0)) {
+        return 0;
+    }
+    {
+        l_index = 0;
+        jfirst_N72554 = 1;
+        for (;;) {
+            if ((!jfirst_N72554)) {
+                l_index = ji((l_index + 1));
+            }
+            jfirst_N72554 = 0;
+            if ((!(l_index < jm_getLength_0(l_nodeList)))) {
+                break;
+            }
+            l_node = jm_item_1__hI(l_nodeList, l_index);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_shippingMethodNodeChildren = jm_getChildNodes_0(l_node);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_shippingMethodNameNode = DomSearchHelper__s_getNode_2__hSO(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_classNameNode = DomSearchHelper__s_getNode_2__hSU(DynamicObjectData__sget_NAME(), jm_getChildNodes_0(l_shippingMethodNameNode));
+            if ((jexc != 0)) {
+                break;
+            }
+            l_shippingMethodClassName = DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_shippingMethodInterface = jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName);
+            if ((jexc != 0)) {
+                break;
+            }
+            jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface);
+            if ((jexc != 0)) {
+                break;
+            }
+            l_defaultShippingMethodNameNode = DomSearchHelper__s_getNode_2__hSU(ShippingMethodData__sget_DEFAULT(), jm_getChildNodes_0(l_shippingMethodNameNode));
+            if ((jexc != 0)) {
+                break;
+            }
+            l_defaultShippingMethodNameNodeValue = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultShippingMethodNameNode);
+            if ((jexc != 0)) {
+                break;
+            }
+            if (((l_defaultShippingMethodNameNodeValue != 0) && (jm_compareTo_1__hS(l_defaultShippingMethodNameNodeValue, ShippingMethodData__sget_DEFAULT()) == 0))) {
+                ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, l_shippingMethodInterface);
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0;
+    }
+    if ((jm_size_0(ShippingMethodsFactory__uget_shippingVector(this)) < 1)) {
+        ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, BasicWeightShippingModuleView__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), ShippingMethodsFactory__uget_defaultShippingMethodInterface(this));
+        if ((jexc != 0)) {
+            return 0;
+        }
+        jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0());
+        if ((jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+public ShippingMethodsFactory__new_2(p_abeClientInformation, p_storeFrontInterface) {
+    new this;
+    ShippingMethodsFactory__clinit();
+    this = jnew(jcid_ShippingMethodsFactory, jsize_ShippingMethodsFactory);
+    ShippingMethodsFactory__init_2(this, p_abeClientInformation, p_storeFrontInterface);
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+}
+public ShippingMethodsFactory__m_getInstance_0(this) {
+    return ShippingMethodsFactory__uget_shippingVector(this);
+    return 0;
+    return 0;
+}
+public ShippingMethodsFactory__m_getDefaultInstance_0(this) {
+    return ShippingMethodsFactory__uget_defaultShippingMethodInterface(this);
+    return 0;
+    return 0;
+}
+// jstr jls_10be14df68bf5dfd 115 104 105 112 112 105 110 103 77 101 116 104 111 100 115 46 120 109 108
+// jstr jls_31211b6813083b13 115 104 105 112 112 105 110 103
+// jstr jls_3d517f8924ac7fd0 103 101 110 101 114 105 99
+
