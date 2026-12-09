@@ -56,7 +56,7 @@ public StoreFileGenerator__init_1(this, p_transformInfoInterface) {
     if ((jexc != 0)) {
         return 0;
     }
-    l_fileName = jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()));
+    l_fileName = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()));
     if ((jexc != 0)) {
         return 0;
     }

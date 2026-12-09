@@ -169,7 +169,7 @@ public MetasValidation__m_toValidationInfoNode_1__pO(this, p_document) {
 public MetasValidation__m_toXmlNode_1__pO(this, p_document) {
     new l_document, l_node, l_metaArray, l_size, l_i, jfirst_N73285, l_metaValidation;
     l_document = p_document;
-    l_node = jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
+    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
     if ((jexc != 0)) {
         return 0;
     }

@@ -159,7 +159,7 @@ public CategoryTag__m_doStartTag_0(this) {
                 if ((jexc != 0)) {
                     break;
                 }
-                if ((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
+                if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
                     l_output = jm_viewCategory_0(this);
                     if ((jexc != 0)) {
                         break;
@@ -171,7 +171,7 @@ public CategoryTag__m_doStartTag_0(this) {
                         }
                     }
                 }
-                else if ((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
+                else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
                     l_output = jm_viewCategories_0(this);
                     if ((jexc != 0)) {
                         break;

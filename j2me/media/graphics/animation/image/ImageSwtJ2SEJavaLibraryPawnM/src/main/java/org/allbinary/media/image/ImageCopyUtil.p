@@ -424,8 +424,8 @@ public ImageCopyUtil__m_createImage2_4__pOIIZ(this, p_originalImage, p_width, p_
     return 0;
 }
 public ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasScale, p_resize) {
-    new l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_originalImageData, l_mutableImage2, l_halfWidthDelta, l_halfHeightDelta, l_originalPixelArray, l_newPixelArray, l_width, l_height, l_i, jfirst_N91542;
-    new l_index, jfirst_N91692, l_index2, jfirst_N91700, l_originalImmutableImage, jfirst_N90388, jfirst_N90538, jfirst_N90546;
+    new l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_originalImageData, l_mutableImage2, l_halfWidthDelta, l_halfHeightDelta, l_originalPixelArray, l_newPixelArray, l_width, l_height, l_i, jfirst_N91548;
+    new l_index, jfirst_N91698, l_index2, jfirst_N91706, l_originalImmutableImage, jfirst_N90394, jfirst_N90544, jfirst_N90552;
     l_originalImage = p_originalImage;
     l_canvasScale = p_canvasScale;
     l_resize = p_resize;
@@ -488,12 +488,12 @@ public ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvas
         }
         {
             l_i = 0;
-            jfirst_N91542 = 1;
+            jfirst_N91548 = 1;
             for (;;) {
-                if ((!jfirst_N91542)) {
+                if ((!jfirst_N91548)) {
                     l_i = ji((l_i + 1));
                 }
-                jfirst_N91542 = 0;
+                jfirst_N91548 = 0;
                 if ((!(l_i < l_height))) {
                     break;
                 }
@@ -508,23 +508,23 @@ public ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvas
         }
         {
             l_index = l_halfWidthDelta;
-            jfirst_N91692 = 1;
+            jfirst_N91698 = 1;
             for (;;) {
-                if ((!jfirst_N91692)) {
+                if ((!jfirst_N91698)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N91692 = 0;
+                jfirst_N91698 = 0;
                 if ((!(l_index < l_width))) {
                     break;
                 }
                 {
                     l_index2 = l_halfHeightDelta;
-                    jfirst_N91700 = 1;
+                    jfirst_N91706 = 1;
                     for (;;) {
-                        if ((!jfirst_N91700)) {
+                        if ((!jfirst_N91706)) {
                             l_index2 = ji((l_index2 + 1));
                         }
-                        jfirst_N91700 = 0;
+                        jfirst_N91706 = 0;
                         if ((!(l_index2 < l_height))) {
                             break;
                         }
@@ -580,12 +580,12 @@ public ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvas
         }
         {
             l_i = 0;
-            jfirst_N90388 = 1;
+            jfirst_N90394 = 1;
             for (;;) {
-                if ((!jfirst_N90388)) {
+                if ((!jfirst_N90394)) {
                     l_i = ji((l_i + 1));
                 }
-                jfirst_N90388 = 0;
+                jfirst_N90394 = 0;
                 if ((!(l_i < l_height))) {
                     break;
                 }
@@ -600,23 +600,23 @@ public ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvas
         }
         {
             l_index = l_halfWidthDelta;
-            jfirst_N90538 = 1;
+            jfirst_N90544 = 1;
             for (;;) {
-                if ((!jfirst_N90538)) {
+                if ((!jfirst_N90544)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N90538 = 0;
+                jfirst_N90544 = 0;
                 if ((!(l_index < l_width))) {
                     break;
                 }
                 {
                     l_index2 = l_halfHeightDelta;
-                    jfirst_N90546 = 1;
+                    jfirst_N90552 = 1;
                     for (;;) {
-                        if ((!jfirst_N90546)) {
+                        if ((!jfirst_N90552)) {
                             l_index2 = ji((l_index2 + 1));
                         }
-                        jfirst_N90546 = 0;
+                        jfirst_N90552 = 0;
                         if ((!(l_index2 < l_height))) {
                             break;
                         }

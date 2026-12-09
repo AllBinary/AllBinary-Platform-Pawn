@@ -38,7 +38,7 @@ public BasicWorkFlow__init_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    l_workFlowNode = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+    l_workFlowNode = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
     if ((jexc != 0)) {
         return 0;
     }
@@ -236,7 +236,7 @@ public BasicWorkFlow__m_toXmlNode_1__pO(this, p_document) {
         if ((jexc != 0)) {
             break;
         }
-        l_node = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+        l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
         if ((jexc != 0)) {
             break;
         }
