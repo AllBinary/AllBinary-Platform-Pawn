@@ -142,7 +142,7 @@ if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     echo "Pawn compiled: $artifact"
     # Tier 3: run every static initializer with the 64 bit cell runner (built once when missing, under a mkdir lock so
     # parallel modules do not build it twice)
-    runner="${PAWN_RUNNER:-/cygdrive/g/c/Users/User/AppData/Local/Temp/claude/allbinary_scratch/tools/pawn64/allbinary_pawnrun64.exe}"
+    runner="${PAWN_RUNNER:-/cygdrive/c/Pawn64/allbinary_pawnrun64.exe}"
     if [ ! -x "$runner" ]; then
         runner_lock="$(dirname "$runner").lock"
         mkdir -p "$(dirname "$(dirname "$runner")")"
