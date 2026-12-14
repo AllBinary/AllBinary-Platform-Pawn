@@ -63,7 +63,7 @@
         <module>../../../../workpawn/j2me/media/graphics/FormJSEJavaLibraryPawnM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPawnM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPawnM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryPawnM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryPawnM</module>-->
 

@@ -7,16 +7,18 @@
 # output translated to Pawn, so a project is one program like Goose: the hand written runtime, the Pawn sources of the
 # dependencies (META-INF/pawn/src of their jars) and this project are copied to one tree and PawnProgramGenerator writes
 # jprogram.p (class ids, the literal table, the runtime, every file, method dispatchers, field accessors, main, and stubs
-# for classes of dependencies Maven does not add, which are reported). pawncc compiles it to an AMX file that is not run.
+# for classes of dependencies Maven does not add, which are reported). pawncc compiles it to an AMX file.
 # This project's sources are written to <output>/src.
-# Tier 3 (2026-12-08): the AMX file IS run now. PawnProgramGenerator -clinits writes a main() that runs the static
+# Tier 3 (2026-12-08): the AMX file IS run. PawnProgramGenerator -clinits writes a main() that runs the static
 # initializer of every class (an exception one leaves is reported with a reset line, as Java without a device), and
-# allbinary_pawnrun64.exe (a 64 bit cell build of the stock pawnrun.c of the installed Pawn source, made by
+# allbinary_pawnrun64.exe (a 64 bit cell build of the stock pawnrun.c of the Pawn amx source, made by
 # planned_language_build/pawn/runner/build_allbinary_pawnrun64.sh when missing; the shipped pawnrun.exe has 32 bit cells)
-# runs it with a timeout (PAWN_RUN_SECONDS, default 600). Output: <object>/run.out. The module passes only when the
-# runner exits 0 and prints "Pawn static initializers run: N (K left an exception)" and "Pawn program initialized".
+# runs it with a timeout (PAWN_RUN_SECONDS, default 600). Output: <object>/run.out.
+# Integration s1 (2026-12-14, BBC BASIC/Kit/Hare/Wave standard): the generator's exit status and its "Pawn generator
+# findings: 0", "Pawn static initializers to run: N" and per-generation random "Pawn check key" lines are required; pawncc's
+# own exit status and its messages are checked from files; the run must exit 0 and end with exactly the key line and "Pawn
+# static initializers run: N (K left an exception)" (K = reset lines printed). No sed in this script.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
-
 set -uo pipefail
 
 export PATH="/usr/local/bin:/usr/bin:/bin:$PATH"
@@ -28,7 +30,7 @@ object_dir="$(cygpath -u "$3")"
 dependency_dir="$(cygpath -u "$4")"
 runtime_dir="$(cygpath -u "$5")"
 compiler="$(cygpath -u "$6")"
-read -r -a compiler_flags <<< "$7"
+read -r -a compiler_flags < <(printf '%s\n' "$7")
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/pawn/PawnProgramGenerator.java"
@@ -108,67 +110,108 @@ short_tree="$(mktemp -d /tmp/pawnXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xmx2g "$generator" . jprogram.p -clinits)" || { echo "$generated"; exit 1; }
-echo "$generated"
+# Pawn integration s1 (2026-12-14, BBC BASIC/Kit/Hare/Wave check): the generator's output goes to a file and its own exit
+# status is checked (no command substitution), CR stripped
+generator="${PAWN_GENERATOR:-$generator}"
+java -Xmx2g "$generator" . jprogram.p -clinits > "$object_dir/generator.raw" 2>&1
+gstatus=$?
+tr -d '\r' < "$object_dir/generator.raw" > "$object_dir/generator.out"
+cat "$object_dir/generator.out"
+if [ "$gstatus" != "0" ] || [ ! -f jprogram.p ]; then
+    echo "Pawn generator failed: $artifact (exit $gstatus)"
+    echo "Pawn build failed: $artifact" >&2
+    exit 1
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.p' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.p' . | while read -r slashes kind name; do echo "$name"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.p "$object_dir/"
 
-# pawncc: one AMX file of the whole program (not run); the flags give 64 bit cells (-C64, Java long and double), no
-# default include file (-p: the runtime declares the natives it uses) and turn off the warnings of generated code
-# (unused symbols, loose indentation, unreachable code, public functions without forward declarations). An error, a
-# call with another argument count than the function (warning 202) or a name pawncc would truncate (warning 200) fails.
+errors=0
+# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
+# does not have) or a member the program does not have was stubbed: the module fails, so the dependency is added or the
+# converter is fixed. The generator also prints the total of its findings ("Pawn generator findings: F"); it must be there
+# and 0.
+findings="$(grep -c -E '^Pawn (missing class|unresolved):' "$object_dir/generator.out")"
+errors=$((errors + findings))
+if [ "$(grep -c -x 'Pawn generator findings: 0' "$object_dir/generator.out")" != "1" ]; then
+    echo "Pawn check: generator findings line missing or not 0: $artifact"
+    errors=$((errors + 1))
+fi
+# The static initializer count and the random key of this generation (each exactly once)
+to_run_lines="$(grep -c -E '^Pawn static initializers to run: [0-9]+$' "$object_dir/generator.out")"
+key_lines="$(grep -c -E '^Pawn check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+if [ "$to_run_lines" != "1" ] || [ "$key_lines" != "1" ]; then
+    echo "Pawn check: generator to-run/key line missing ($to_run_lines/$key_lines): $artifact"
+    echo "Pawn build failed: $artifact" >&2
+    exit 1
+fi
+to_run="$(grep -E '^Pawn static initializers to run: [0-9]+$' "$object_dir/generator.out")"
+to_run="${to_run##* }"
+key_line="$(grep -E '^Pawn check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+
+# pawncc: one AMX file of the whole program; the flags give 64 bit cells (-C64, Java long and double), no default include
+# file (-p: the runtime declares the natives it uses) and turn off the warnings of generated code (unused symbols, loose
+# indentation, unreachable code, public functions without forward declarations). An error, a call with another argument
+# count than the function (warning 202), a name pawncc would truncate (warning 200) or a nonzero exit fails.
 # Tier 3 (2026-12-08): the messages go to an error file (-e). Without it pawncc ends with an estimate of the stack size
 # that walks every call path of every function without memoization (max_stacksize in sc1.c; it only adds warning 237,
 # which is turned off); with the -clinits main() that calls every static initializer this took 9 minutes on the microemu
 # program (15 s with -e).
-rm -f jprogram.err
-output="$("$compiler" "${compiler_flags[@]}" -ejprogram.err jprogram.p -ojprogram 2>&1)"
+"$compiler" "${compiler_flags[@]}" -ejprogram.err jprogram.p -ojprogram > "$object_dir/pawncc.raw" 2>&1
 status=$?
 if [ -f jprogram.err ]; then
-    output="$output
-$(tr -d '\r' < jprogram.err)"
+    cat jprogram.err >> "$object_dir/pawncc.raw"
 fi
-problems="$(echo "$output" | grep -E ' : (fatal error|error) [0-9]+:| : warning (200|202):')"
-echo "$problems" | grep -v '^$' | head -200
-errors="$(echo "$problems" | grep -c -E ' : (fatal error|error|warning) [0-9]+:')"
-echo "$output" | grep -E '^[0-9]+ (Error|Warning)' | head -3
-# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
-# does not have) or a member the program does not have was stubbed: the module fails, so the dependency is added or the
-# converter is fixed
-stubbed="$(echo "$generated" | grep -c -E '^Pawn (missing class|unresolved):')"
-errors=$((errors + stubbed))
-if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
-    echo "Pawn compiled: $artifact"
-    # Tier 3: run every static initializer with the 64 bit cell runner (built once when missing, under a mkdir lock so
-    # parallel modules do not build it twice)
-    runner="${PAWN_RUNNER:-/cygdrive/c/Pawn64/allbinary_pawnrun64.exe}"
-    if [ ! -x "$runner" ]; then
-        runner_lock="$(dirname "$runner").lock"
-        mkdir -p "$(dirname "$(dirname "$runner")")"
-        for i in $(seq 1 120); do mkdir "$runner_lock" 2>/dev/null && break; sleep 5; done
-        [ -x "$runner" ] || bash "/cygdrive/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/pawn/runner/build_allbinary_pawnrun64.sh" "$(dirname "$runner")"
-        rmdir "$runner_lock" 2>/dev/null
-    fi
-    # the runner is a Windows console program (CR LF line ends)
-    timeout "${PAWN_RUN_SECONDS:-600}" "$runner" jprogram.amx 2>&1 | tr -d '\r' > "$object_dir/run.out"
-    run_status=${PIPESTATUS[0]}
-    grep -E '^Pawn static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | head -100
-    counted="$(grep -E '^Pawn static initializers run: [0-9]+ \([0-9]+ left an exception\)$' "$object_dir/run.out" | tail -1)"
-    if [ "$run_status" = "0" ] && [ -n "$counted" ] && grep -q '^Pawn program initialized$' "$object_dir/run.out"; then
-        echo "$counted"
-        echo "Pawn program initialized"
-        exit 0
-    fi
-    grep -v -E '^Pawn static initializer .* left exception .* \(reset\)$' "$object_dir/run.out" | tail -20
-    echo "Pawn static initializer run failed: $artifact (runner exit $run_status)"
+tr -d '\r' < "$object_dir/pawncc.raw" > "$object_dir/pawncc.out"
+grep -E ' : (fatal error|error) [0-9]+:| : warning (200|202):' "$object_dir/pawncc.out" | head -200
+compile_problems="$(grep -c -E ' : (fatal error|error) [0-9]+:| : warning (200|202):' "$object_dir/pawncc.out")"
+grep -E '^[0-9]+ (Error|Warning)' "$object_dir/pawncc.out" | head -3
+if [ "$status" != "0" ] || [ "$compile_problems" != "0" ] || [ ! -f jprogram.amx ]; then
+    echo "Pawn errors: $((errors + compile_problems)) (pawncc exit $status, generator findings $findings)"
     echo "Pawn build failed: $artifact" >&2
     if [ "$fail_on_error" = "true" ]; then
         exit 1
     fi
     exit 0
 fi
-echo "Pawn errors: $errors (pawncc exit $status)"
+echo "Pawn compiled: $artifact"
+
+# Tier 3 (2026-12-08) + integration s1 (2026-12-14): the program (generator -clinits) runs the static initializer of every
+# class with the 64 bit cell runner (allbinary_pawnrun64.exe, built from the Pawn amx source when missing): a reset line
+# for each one that leaves a Java throwable (reported, the run goes on), then "Pawn program initialized", an empty line,
+# the key line and "Pawn static initializers run: N (K left an exception)" as its last output. The module passes only with
+# runner exit 0 and the last two non-empty output lines exactly the key line and the count line with N = the generator's
+# to-run count and K = the reset lines printed. A pawnrun run time error or abort (exit 1), an exit statement (Forced exit),
+# a crash, a timeout (PAWN_RUN_SECONDS, default 600, killed 10 s later), a missing or fake count line: the module fails.
+# No retries. The run output is kept in <object>/run.out.
+runner="${PAWN_RUNNER:-/cygdrive/c/Pawn64/allbinary_pawnrun64.exe}"
+if [ ! -x "$runner" ]; then
+    runner_lock="$(dirname "$runner").lock"
+    mkdir -p "$(dirname "$(dirname "$runner")")"
+    for i in $(seq 1 120); do mkdir "$runner_lock" 2>/dev/null && break; sleep 5; done
+    [ -x "$runner" ] || bash "/cygdrive/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/pawn/runner/build_allbinary_pawnrun64.sh" "$(dirname "$runner")"
+    rmdir "$runner_lock" 2>/dev/null
+fi
+timeout -k 10 "${PAWN_RUN_SECONDS:-600}" "$runner" jprogram.amx > "$object_dir/run.raw" 2>&1 < /dev/null
+run_status=$?
+tr -d '\r' < "$object_dir/run.raw" > "$object_dir/run.out"
+grep -E '^Pawn static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out" | head -2000
+grep -v -E '^Pawn static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out" | head -50
+reports="$(grep -c -E '^Pawn static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out")"
+run_errors="$(grep -c -E 'Run time error|Forced exit|^Pawn runtime set up left|out of memory' "$object_dir/run.out")"
+last_two="$(grep -v -E '^[[:space:]]*$' "$object_dir/run.out" | tail -2)"
+expected_two="$key_line"$'\n'"Pawn static initializers run: $to_run ($reports left an exception)"
+if [ "$run_status" != "0" ] || [ "$run_errors" != "0" ] || [ "$last_two" != "$expected_two" ]; then
+    echo "Pawn static initializer run failed: $artifact (runner exit $run_status, run error lines $run_errors, $(wc -l < "$object_dir/run.out") output lines; expected last lines: key + count $to_run ($reports left an exception); last: $(tail -1 "$object_dir/run.out"))"
+    errors=$((errors + 1))
+else
+    echo "Pawn run checked: $artifact ($to_run static initializers, $reports left an exception)"
+fi
+if [ "$errors" = "0" ]; then
+    echo "Pawn checked: $artifact"
+    exit 0
+fi
+echo "Pawn errors: $errors (generator findings $findings, pawncc exit $status, runner exit $run_status)"
 echo "Pawn build failed: $artifact" >&2
 if [ "$fail_on_error" = "true" ]; then
     exit 1
