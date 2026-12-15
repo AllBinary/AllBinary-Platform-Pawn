@@ -57,7 +57,7 @@ public ImageCreationUtil__m_createImageWH_2__pII(this, p_width, p_height) {
     new l_width, l_height, l_image;
     l_width = p_width;
     l_height = p_height;
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), l_width, l_height);
     if ((jexc != 0)) {
         return 0;
     }
@@ -71,7 +71,7 @@ public ImageCreationUtil__m_createImage_4__pIIDD(this, p_width, p_height, p_maxS
     l_height = p_height;
     l_maxScaleX = p_maxScaleX;
     l_maxScaleY = p_maxScaleY;
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji((jr_d2i((jd2f(jr_fmul(jd2f(jr_itof(l_width)), l_maxScaleX)))) + 1)), ji((jr_d2i((jd2f(jr_fmul(jd2f(jr_itof(l_height)), l_maxScaleY)))) + 1)));
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), ji((jr_d2i((jd2f(jr_fmul(jd2f(jr_itof(l_width)), l_maxScaleX)))) + 1)), ji((jr_d2i((jd2f(jr_fmul(jd2f(jr_itof(l_height)), l_maxScaleY)))) + 1)));
     if ((jexc != 0)) {
         return 0;
     }

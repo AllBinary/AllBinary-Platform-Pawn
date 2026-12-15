@@ -82,7 +82,7 @@ public BasicAI__new_2(p_ownerLayerInterface, p_gameInput) {
     return this;
     return 0;
 }
-public BasicAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
+public BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager) {
     new l_allBinaryLayerManager;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))));
@@ -127,7 +127,7 @@ public BasicAI__m_getGameInput_0(this) {
     return 0;
 }
 public BasicAI__m_getName_0(this) {
-    return jr_classNameOf(this);
+    return jm_getName_0(jr_classOfObject(this));
     return 0;
     return 0;
 }
@@ -149,7 +149,7 @@ public BasicAI__m_toString_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
+    jm_append_1__hU(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
     if ((jexc != 0)) {
         return 0;
     }

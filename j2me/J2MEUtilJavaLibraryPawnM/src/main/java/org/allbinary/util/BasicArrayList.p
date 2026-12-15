@@ -59,7 +59,7 @@ public BasicArrayList__new_1(p_objectArray) {
     return this;
     return 0;
 }
-public BasicArrayList__m_addAt_2__pIO(this, p_index, p_element) {
+public BasicArrayList__m_addAt_2__pIO__xint_Any(this, p_index, p_element) {
     new l_index, l_element, l_stringBuffer;
     l_index = p_index;
     l_element = p_element;
@@ -105,7 +105,7 @@ public BasicArrayList__m_addAt_2__pIO(this, p_index, p_element) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_add_1__pO(this, p_anyType) {
+public BasicArrayList__m_add_1__pO__xAny(this, p_anyType) {
     new l_anyType;
     l_anyType = p_anyType;
     jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + 1)));
@@ -168,18 +168,18 @@ public BasicArrayList__m_removeAt_1__pI(this, p_index) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_remove_1__pO(this, p_anyType) {
-    new l_anyType, l_index, jfirst_N69308, l_numMoved, jfirst_N68906;
+public BasicArrayList__m_remove_1__pO__xAny(this, p_anyType) {
+    new l_anyType, l_index, jfirst_N68405, l_numMoved, jfirst_N68003;
     l_anyType = p_anyType;
     if ((l_anyType == 0)) {
         {
             l_index = 0;
-            jfirst_N69308 = 1;
+            jfirst_N68405 = 1;
             for (;;) {
-                if ((!jfirst_N69308)) {
+                if ((!jfirst_N68405)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N69308 = 0;
+                jfirst_N68405 = 0;
                 if ((!(l_index < BasicArrayList__uget_currentIndex(this)))) {
                     break;
                 }
@@ -206,12 +206,12 @@ public BasicArrayList__m_remove_1__pO(this, p_anyType) {
     else {
         {
             l_index = 0;
-            jfirst_N68906 = 1;
+            jfirst_N68003 = 1;
             for (;;) {
-                if ((!jfirst_N68906)) {
+                if ((!jfirst_N68003)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N68906 = 0;
+                jfirst_N68003 = 0;
                 if ((!(l_index < BasicArrayList__uget_currentIndex(this)))) {
                     break;
                 }
@@ -239,8 +239,8 @@ public BasicArrayList__m_remove_1__pO(this, p_anyType) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_removeAll2_1__pO(this, p_list) {
-    new l_list, l_result, l_size, l_index, jfirst_N69795;
+public BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this, p_list) {
+    new l_list, l_result, l_size, l_index, jfirst_N68892;
     l_list = p_list;
     l_result = 1;
     l_size = jm_size_0(l_list);
@@ -249,16 +249,16 @@ public BasicArrayList__m_removeAll2_1__pO(this, p_list) {
     }
     {
         l_index = 0;
-        jfirst_N69795 = 1;
+        jfirst_N68892 = 1;
         for (;;) {
-            if ((!jfirst_N69795)) {
+            if ((!jfirst_N68892)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N69795 = 0;
+            jfirst_N68892 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
-            if (jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index))) {
+            if (jm_remove_1__hO__xAny(this, jm_get_1__hI(l_list, l_index))) {
             }
             else {
                 l_result = 0;
@@ -272,8 +272,8 @@ public BasicArrayList__m_removeAll2_1__pO(this, p_list) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_addAll2_1__pO(this, p_list) {
-    new l_list, l_listSize, l_index, jfirst_N70110;
+public BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this, p_list) {
+    new l_list, l_listSize, l_index, jfirst_N69207;
     l_list = p_list;
     jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list))));
     if ((jexc != 0)) {
@@ -282,12 +282,12 @@ public BasicArrayList__m_addAll2_1__pO(this, p_list) {
     l_listSize = jgetf_currentIndex(l_list);
     {
         l_index = 0;
-        jfirst_N70110 = 1;
+        jfirst_N69207 = 1;
         for (;;) {
-            if ((!jfirst_N70110)) {
+            if ((!jfirst_N69207)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N70110 = 0;
+            jfirst_N69207 = 0;
             if ((!(l_index < l_listSize))) {
                 break;
             }
@@ -304,18 +304,18 @@ public BasicArrayList__m_addAll2_1__pO(this, p_list) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_addAllList_1__pO(this, p_list) {
+public BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this, p_list) {
     new l_list, l_newObjectArray;
     l_list = p_list;
     l_newObjectArray = jm_toArray_0(l_list);
     if ((jexc != 0)) {
         return 0;
     }
-    return jm_addAll_1__hA(this, l_newObjectArray);
+    return jm_addAll_1__hA__xAnyA(this, l_newObjectArray);
     return 0;
     return 0;
 }
-public BasicArrayList__m_addAll_1__pA(this, p_newObjectArray) {
+public BasicArrayList__m_addAll_1__pA__xAnyA(this, p_newObjectArray) {
     new l_newObjectArray, l_numSize;
     l_newObjectArray = p_newObjectArray;
     l_numSize = jr_alen(l_newObjectArray);
@@ -361,18 +361,18 @@ public BasicArrayList__m_trimToSize_0(this) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_indexOf_1__pO(this, p_anyType) {
-    new l_anyType, l_i, jfirst_N71421, jfirst_N71272;
+public BasicArrayList__m_indexOf_1__pO__xAny(this, p_anyType) {
+    new l_anyType, l_i, jfirst_N70518, jfirst_N70369;
     l_anyType = p_anyType;
     if ((l_anyType == 0)) {
         {
             l_i = 0;
-            jfirst_N71421 = 1;
+            jfirst_N70518 = 1;
             for (;;) {
-                if ((!jfirst_N71421)) {
+                if ((!jfirst_N70518)) {
                     l_i = ji((l_i + 1));
                 }
-                jfirst_N71421 = 0;
+                jfirst_N70518 = 0;
                 if ((!(l_i < BasicArrayList__uget_currentIndex(this)))) {
                     break;
                 }
@@ -388,12 +388,12 @@ public BasicArrayList__m_indexOf_1__pO(this, p_anyType) {
     else {
         {
             l_i = 0;
-            jfirst_N71272 = 1;
+            jfirst_N70369 = 1;
             for (;;) {
-                if ((!jfirst_N71272)) {
+                if ((!jfirst_N70369)) {
                     l_i = ji((l_i + 1));
                 }
-                jfirst_N71272 = 0;
+                jfirst_N70369 = 0;
                 if ((!(l_i < BasicArrayList__uget_currentIndex(this)))) {
                     break;
                 }
@@ -410,18 +410,18 @@ public BasicArrayList__m_indexOf_1__pO(this, p_anyType) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_lastIndexOf_1__pO(this, p_anyType) {
-    new l_anyType, l_i, jfirst_N71814, jfirst_N71656;
+public BasicArrayList__m_lastIndexOf_1__pO__xAny(this, p_anyType) {
+    new l_anyType, l_i, jfirst_N70911, jfirst_N70753;
     l_anyType = p_anyType;
     if ((l_anyType == 0)) {
         {
             l_i = ji((BasicArrayList__uget_currentIndex(this) - 1));
-            jfirst_N71814 = 1;
+            jfirst_N70911 = 1;
             for (;;) {
-                if ((!jfirst_N71814)) {
+                if ((!jfirst_N70911)) {
                     l_i = ji((l_i - 1));
                 }
-                jfirst_N71814 = 0;
+                jfirst_N70911 = 0;
                 if ((!(l_i >= 0))) {
                     break;
                 }
@@ -437,12 +437,12 @@ public BasicArrayList__m_lastIndexOf_1__pO(this, p_anyType) {
     else {
         {
             l_i = ji((BasicArrayList__uget_currentIndex(this) - 1));
-            jfirst_N71656 = 1;
+            jfirst_N70753 = 1;
             for (;;) {
-                if ((!jfirst_N71656)) {
+                if ((!jfirst_N70753)) {
                     l_i = ji((l_i - 1));
                 }
-                jfirst_N71656 = 0;
+                jfirst_N70753 = 0;
                 if ((!(l_i >= 0))) {
                     break;
                 }
@@ -492,7 +492,7 @@ public BasicArrayList__m_get_1__pI(this, p_index) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_set_2__pIO(this, p_index, p_element) {
+public BasicArrayList__m_set_2__pIO__xint_Any(this, p_index, p_element) {
     new l_index, l_element, l_stringBuffer, l_oldValue;
     l_index = p_index;
     l_element = p_element;
@@ -535,15 +535,15 @@ public BasicArrayList__m_set_2__pIO(this, p_index, p_element) {
     return 0;
 }
 public BasicArrayList__m_clear_0(this) {
-    new l_i, jfirst_N72856;
+    new l_i, jfirst_N71953;
     {
         l_i = 0;
-        jfirst_N72856 = 1;
+        jfirst_N71953 = 1;
         for (;;) {
-            if ((!jfirst_N72856)) {
+            if ((!jfirst_N71953)) {
                 l_i = ji((l_i + 1));
             }
-            jfirst_N72856 = 0;
+            jfirst_N71953 = 0;
             if ((!(l_i < BasicArrayList__uget_currentIndex(this)))) {
                 break;
             }
@@ -570,7 +570,7 @@ public BasicArrayList__m_isEmpty_0(this) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_contains_1__pO(this, p_anyType) {
+public BasicArrayList__m_contains_1__pO__xAny(this, p_anyType) {
     new l_anyType;
     l_anyType = p_anyType;
     return (jm_indexOf_1__hO__xAny(this, l_anyType) >= 0);
@@ -582,11 +582,11 @@ public BasicArrayList__m_toArray_0(this) {
     return 0;
     return 0;
 }
-public BasicArrayList__m_toArrayType_1__pA(this, p_objectArray) {
+public BasicArrayList__m_toArrayType_1__pA__xAnyA(this, p_objectArray) {
     new l_objectArray;
     l_objectArray = p_objectArray;
     if ((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this))) {
-        return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray));
+        return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classOfObject(l_objectArray));
     }
     jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this));
     if ((jexc != 0)) {
@@ -603,7 +603,7 @@ public BasicArrayList__m_toArrayType_1__pA(this, p_objectArray) {
     return 0;
 }
 public BasicArrayList__m_clone_0(this) {
-    new l_size, l_list, l_anyType, l_index, jfirst_N73795;
+    new l_size, l_list, l_anyType, l_index, jfirst_N72892;
     l_size = jm_size_0(this);
     if ((jexc != 0)) {
         return 0;
@@ -615,12 +615,12 @@ public BasicArrayList__m_clone_0(this) {
     l_anyType = 0;
     {
         l_index = 0;
-        jfirst_N73795 = 1;
+        jfirst_N72892 = 1;
         for (;;) {
-            if ((!jfirst_N73795)) {
+            if ((!jfirst_N72892)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N73795 = 0;
+            jfirst_N72892 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -642,7 +642,7 @@ public BasicArrayList__m_clone_0(this) {
     return 0;
 }
 public BasicArrayList__m_toString_0(this) {
-    new l_COMMA_SEP, l_stringBuffer, l_index, jfirst_N74097;
+    new l_COMMA_SEP, l_stringBuffer, l_index, jfirst_N73194;
     l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0());
     if ((jexc != 0)) {
         return 0;
@@ -653,12 +653,12 @@ public BasicArrayList__m_toString_0(this) {
     }
     {
         l_index = 0;
-        jfirst_N74097 = 1;
+        jfirst_N73194 = 1;
         for (;;) {
-            if ((!jfirst_N74097)) {
+            if ((!jfirst_N73194)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N74097 = 0;
+            jfirst_N73194 = 0;
             if ((!(l_index < BasicArrayList__uget_currentIndex(this)))) {
                 break;
             }

@@ -51,7 +51,7 @@ public GenericOperatingSystem__init_0(this) {
             return 0;
         }
     }
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
+    if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
         GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
     }
     else {
@@ -60,7 +60,7 @@ public GenericOperatingSystem__init_0(this) {
             return 0;
         }
     }
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
+    if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
         GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
     }
     else {
@@ -150,7 +150,7 @@ public GenericOperatingSystem__m_toString_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
+    jm_append_1__hO(l_osBuffer, jm_getArch_0(this));
     if ((jexc != 0)) {
         return 0;
     }
@@ -158,7 +158,7 @@ public GenericOperatingSystem__m_toString_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
+    jm_append_1__hO(l_osBuffer, jm_getVersion_0(this));
     if ((jexc != 0)) {
         return 0;
     }

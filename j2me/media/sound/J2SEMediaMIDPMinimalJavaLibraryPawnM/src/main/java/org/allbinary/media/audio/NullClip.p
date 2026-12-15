@@ -46,7 +46,7 @@ public NullClip__new_0() {
     return this;
     return 0;
 }
-public NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSize) {
+public NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this, p_format, p_data, p_offset, p_bufferSize) {
     new l_format, l_data, l_offset, l_bufferSize;
     l_format = p_format;
     l_data = p_data;
@@ -55,7 +55,7 @@ public NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSize)
     return 0;
     return 0;
 }
-public NullClip__m_open_1__pO(this, p_stream) {
+public NullClip__m_open_1__pO__xAudioInputStream(this, p_stream) {
     new l_stream;
     l_stream = p_stream;
     return 0;
@@ -158,7 +158,7 @@ public NullClip__m_getLevel_0(this) {
     return 0;
 }
 public NullClip__m_getLineInfo_0(this) {
-    return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
+    return Info__new_2(jr_classOfObject(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
     return 0;
     return 0;
 }
@@ -180,27 +180,27 @@ public NullClip__m_getControls_0(this) {
     return 0;
     return 0;
 }
-public NullClip__m_isControlSupported_1__pO(this, p_control) {
+public NullClip__m_isControlSupported_1__pO__xType(this, p_control) {
     new l_control;
     l_control = p_control;
     return 0;
     return 0;
     return 0;
 }
-public NullClip__m_getControl_1__pO(this, p_control) {
+public NullClip__m_getControl_1__pO__xType(this, p_control) {
     new l_control;
     l_control = p_control;
     return NullClip__sget_NULL_CONTROL();
     return 0;
     return 0;
 }
-public NullClip__m_addLineListener_1__pO(this, p_listener) {
+public NullClip__m_addLineListener_1__pO__xLineListener(this, p_listener) {
     new l_listener;
     l_listener = p_listener;
     return 0;
     return 0;
 }
-public NullClip__m_removeLineListener_1__pO(this, p_listener) {
+public NullClip__m_removeLineListener_1__pO__xLineListener(this, p_listener) {
     new l_listener;
     l_listener = p_listener;
     return 0;

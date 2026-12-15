@@ -58,9 +58,9 @@ public StraightMultiProjectileWeaponPart__new_7(p_animationInterface, p_sourceLa
     return this;
     return 0;
 }
-public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
+public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
     new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_sourceLayerInterface, l_reducedWidth, l_halfWidth, l_x, l_y, l_sine, l_beamX, l_cosine, l_beamY, l_weaponLayer, l_increment;
-    new l_next, l_index, jfirst_N74369;
+    new l_next, l_index, jfirst_N68965;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
     l_otherAngle = p_otherAngle;
@@ -92,21 +92,21 @@ public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbi
     l_next = ji((0 - l_halfWidth));
     {
         l_index = 0;
-        jfirst_N74369 = 1;
+        jfirst_N68965 = 1;
         for (;;) {
-            if ((!jfirst_N74369)) {
+            if ((!jfirst_N68965)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N74369 = 0;
+            jfirst_N68965 = 0;
             if ((!(l_index < StraightMultiProjectileWeaponPart__uget_total(this)))) {
                 break;
             }
-            l_sine = ((l_next * jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
+            l_sine = (ji((l_next * jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle))));
             if ((jexc != 0)) {
                 break;
             }
             l_beamX = ji((jldiv(l_sine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))));
-            l_cosine = ((l_next * jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
+            l_cosine = (ji((l_next * jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle))));
             if ((jexc != 0)) {
                 break;
             }
@@ -115,7 +115,7 @@ public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbi
             if ((jexc != 0)) {
                 break;
             }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
             if ((jexc != 0)) {
                 break;
             }

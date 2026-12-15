@@ -29,7 +29,7 @@ public NullUtil__initFields(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
+    NullUtil__uset_NULL_CLASS(this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(this)));
     if ((jexc != 0)) {
         return 0;
     }

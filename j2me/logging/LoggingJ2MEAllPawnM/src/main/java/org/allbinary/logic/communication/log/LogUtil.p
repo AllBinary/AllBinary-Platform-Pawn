@@ -62,7 +62,7 @@ public LogUtil__new_0() {
     return this;
     return 0;
 }
-public LogUtil__m_putL_1__pO(this, p_log) {
+public LogUtil__m_putL_1__pO__xLog(this, p_log) {
     new l_log, l_specialMessage, l_anyType, l_functionName, l_exception;
     l_log = p_log;
     l_specialMessage = jm_getSpecialMessage_0(l_log);
@@ -88,7 +88,7 @@ public LogUtil__m_putL_1__pO(this, p_log) {
     return 0;
     return 0;
 }
-public LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName) {
+public LogUtil__m_putF_3__pSOS__xString_Any_String(this, p_specialMessage, p_anyType, p_functionName) {
     new l_specialMessage, l_anyType, l_functionName, l_className, l_message;
     l_specialMessage = p_specialMessage;
     l_anyType = p_anyType;
@@ -97,8 +97,8 @@ public LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName
     if ((jexc != 0)) {
         return 0;
     }
-    if ((jr_classNameOf(l_anyType) != 0)) {
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
+    if ((jm_getName_0(jr_classOfObject(l_anyType)) != 0)) {
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
         if ((jexc != 0)) {
             return 0;
         }
@@ -138,7 +138,7 @@ public LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functionN
     return 0;
     return 0;
 }
-public LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception) {
+public LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this, p_specialMessage, p_anyType, p_functionName, p_exception) {
     new l_specialMessage, l_anyType, l_functionName, l_exception, l_className, l_hashCodeValue, l_hexString, l_message;
     l_specialMessage = p_specialMessage;
     l_anyType = p_anyType;
@@ -148,7 +148,7 @@ public LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName
     if ((jexc != 0)) {
         return 0;
     }
-    if ((jr_classNameOf(l_anyType) != 0)) {
+    if ((jm_getName_0(jr_classOfObject(l_anyType)) != 0)) {
         l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType);
         if ((jexc != 0)) {
             return 0;
@@ -157,7 +157,7 @@ public LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName
         if ((jexc != 0)) {
             return 0;
         }
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
         if ((jexc != 0)) {
             return 0;
         }

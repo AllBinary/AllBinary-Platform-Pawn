@@ -66,14 +66,14 @@ public TsUtil__m_intBitsToFloat_1__pI(this, p_bits) {
     return 0;
     return 0;
 }
-public TsUtil__m_hashCode_1__pO(this, p_anyType) {
+public TsUtil__m_hashCode_1__pO__xAny(this, p_anyType) {
     new l_anyType;
     l_anyType = p_anyType;
     return jm_hashCode_0(l_anyType);
     return 0;
     return 0;
 }
-public TsUtil__m_waitFor_2__pOL(this, p_any, p_timeoutMillis) {
+public TsUtil__m_waitFor_2__pOL__xAny_long(this, p_any, p_timeoutMillis) {
     new l_any, l_timeoutMillis, l_anyType;
     l_any = p_any;
     l_timeoutMillis = p_timeoutMillis;
@@ -85,7 +85,7 @@ public TsUtil__m_waitFor_2__pOL(this, p_any, p_timeoutMillis) {
     return 0;
     return 0;
 }
-public TsUtil__m_getRecord_2__pOI(this, p_anyType, p_recordId) {
+public TsUtil__m_getRecord_2__pOI__xAny_int(this, p_anyType, p_recordId) {
     new l_anyType, l_recordId, l_recordStore, l_data;
     l_anyType = p_anyType;
     l_recordId = p_recordId;
@@ -96,7 +96,7 @@ public TsUtil__m_getRecord_2__pOI(this, p_anyType, p_recordId) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+        jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0);
         if ((jexc != 0)) {
             return 0;
         }
@@ -121,7 +121,7 @@ public TsUtil__m_equalIgnoreCase_2__pSS(this, p_a, p_b) {
     return 0;
     return 0;
 }
-public TsUtil__m_equalsNotstring_2__pOO(this, p_anyType, p_object2) {
+public TsUtil__m_equalsNotstring_2__pOO__xAny_Any(this, p_anyType, p_object2) {
     new l_anyType, l_object2;
     l_anyType = p_anyType;
     l_object2 = p_object2;
@@ -129,10 +129,10 @@ public TsUtil__m_equalsNotstring_2__pOO(this, p_anyType, p_object2) {
     return 0;
     return 0;
 }
-public TsUtil__m_getClassClassLoader_1__pO(this, p_anyType) {
+public TsUtil__m_getClassClassLoader_1__pO__xAny(this, p_anyType) {
     new l_anyType;
     l_anyType = p_anyType;
-    return jm_getClassLoader_0(jr_classNameOf(l_anyType));
+    return jm_getClassLoader_0(jr_classOfObject(l_anyType));
     return 0;
     return 0;
 }
@@ -157,7 +157,7 @@ public TsUtil__m_getByteArray_1__pS(this, p_string) {
     return 0;
     return 0;
 }
-public TsUtil__m_isItemListener_1__pO(this, p_owner) {
+public TsUtil__m_isItemListener_1__pO__xDisplayable(this, p_owner) {
     new l_owner;
     l_owner = p_owner;
     if (jisa(jclass(l_owner), jcid_Form)) {

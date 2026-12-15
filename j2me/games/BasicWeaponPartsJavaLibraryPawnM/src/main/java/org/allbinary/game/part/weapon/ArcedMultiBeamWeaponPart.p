@@ -49,8 +49,8 @@ public ArcedMultiBeamWeaponPart__new_7(p_animationInterface, p_sourceLayerInterf
     return this;
     return 0;
 }
-public ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
-    new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N73862;
+public ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
+    new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N68501;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
     l_otherAngle = p_otherAngle;
@@ -62,12 +62,12 @@ public ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayer
     l_weaponLayer = 0;
     {
         l_index = 0;
-        jfirst_N73862 = 1;
+        jfirst_N68501 = 1;
         for (;;) {
-            if ((!jfirst_N73862)) {
+            if ((!jfirst_N68501)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N73862 = 0;
+            jfirst_N68501 = 0;
             if ((!(l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) {
                 break;
             }
@@ -75,7 +75,7 @@ public ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayer
             if ((jexc != 0)) {
                 break;
             }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
             if ((jexc != 0)) {
                 break;
             }

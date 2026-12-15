@@ -75,14 +75,14 @@ public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this,
     return 0;
     return 0;
 }
-public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this, p_imageCache, p_level) {
+public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this, p_imageCache, p_level) {
     new l_imageCache, l_level;
     l_imageCache = p_imageCache;
     l_level = p_level;
     return 0;
     return 0;
 }
-public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this, p_resource, p_animationInterfaceFactoryInterface) {
+public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this, p_resource, p_animationInterfaceFactoryInterface) {
     new l_resource, l_animationInterfaceFactoryInterface;
     l_resource = p_resource;
     l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface;
@@ -127,7 +127,7 @@ public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__
     return 0;
     return 0;
 }
-public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this, p_resource, p_rectangle) {
+public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this, p_resource, p_rectangle) {
     new l_resource, l_rectangle;
     l_resource = p_resource;
     l_rectangle = p_rectangle;
@@ -155,11 +155,11 @@ public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArra
     return 0;
     return 0;
 }
-public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this, p_resource, p_rectangleArrayOfArrays) {
+public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this, p_resource, p_rectangleArrayOfArrays) {
     new l_resource, l_rectangleArrayOfArrays;
     l_resource = p_resource;
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays;
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+    jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
     if ((jexc != 0)) {
         return 0;
     }
@@ -188,7 +188,7 @@ public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1
     return 0;
 }
 public BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this) {
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
     return 0;
     return 0;
 }

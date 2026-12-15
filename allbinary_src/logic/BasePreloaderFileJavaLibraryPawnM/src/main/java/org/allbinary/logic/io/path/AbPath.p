@@ -65,14 +65,18 @@ public AbPath__initFields(this) {
     return 0;
 }
 public AbPath__s_createAbPath_0() {
-    new l_EMPTY_STRING, l_ex;
+    new l_EMPTY_STRING, jreturn_N66708, l_ex;
     AbPath__clinit();
     for (;;) {
         l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if ((jexc != 0)) {
             break;
         }
-        return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+        jreturn_N66708 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+        if ((jexc != 0)) {
+            break;
+        }
+        return jreturn_N66708;
         break;
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
@@ -239,7 +243,7 @@ public AbPath__m_toString_0(this) {
             return 0;
         }
     }
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_getPath_0(this));
     if ((jexc != 0)) {
         return 0;
     }

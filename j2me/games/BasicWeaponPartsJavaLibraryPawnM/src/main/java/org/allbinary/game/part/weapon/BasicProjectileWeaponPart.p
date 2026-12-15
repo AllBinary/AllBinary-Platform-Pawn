@@ -52,7 +52,7 @@ public BasicProjectileWeaponPart__new_6(p_animationInterface, p_sourceLayerInter
     return this;
     return 0;
 }
-public BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
+public BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
     new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_weaponLayer;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
@@ -63,7 +63,7 @@ public BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLaye
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+    jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
     if ((jexc != 0)) {
         return 0;
     }

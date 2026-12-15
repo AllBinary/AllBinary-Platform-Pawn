@@ -59,7 +59,7 @@ public CollidableBaseBehavior__m_update_0(this) {
     return 0;
 }
 public CollidableBaseBehavior__m_getName_0(this) {
-    return jr_classNameOf(this);
+    return jm_getName_0(jr_classOfObject(this));
     return 0;
     return 0;
 }
@@ -70,25 +70,25 @@ public CollidableBaseBehavior__m_setCollidable_1__pZ(this, p_collidable) {
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_isCollidable_1__pO(this, p_ownerLayer) {
+public CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(this, p_ownerLayer) {
     new l_ownerLayer;
     l_ownerLayer = p_ownerLayer;
     return CollidableBaseBehavior__uget_collidable(this);
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_collide_2__pOO(this, p_ownerLayer, p_allbinaryCollidableLayer) {
+public CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_allbinaryCollidableLayer) {
     new l_ownerLayer, l_allbinaryCollidableLayer;
     l_ownerLayer = p_ownerLayer;
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(this))))));
     if ((jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collisionLayer) {
+public CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collisionLayer) {
     new l_ownerLayer, l_collisionLayer;
     l_ownerLayer = p_ownerLayer;
     l_collisionLayer = p_collisionLayer;
@@ -96,7 +96,7 @@ public CollidableBaseBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collis
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface) {
+public CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface) {
     new l_ownerLayer, l_collidableInterfaceCompositeInterface;
     l_ownerLayer = p_ownerLayer;
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
@@ -104,7 +104,7 @@ public CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer,
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface) {
+public CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface) {
     new l_ownerLayer, l_collidableInterfaceCompositeInterface;
     l_ownerLayer = p_ownerLayer;
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
@@ -115,14 +115,14 @@ public CollidableBaseBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_c
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_paint_2__pOO(this, p_ownerLayer, p_graphics) {
+public CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(this, p_ownerLayer, p_graphics) {
     new l_ownerLayer, l_graphics;
     l_ownerLayer = p_ownerLayer;
     l_graphics = p_graphics;
     return 0;
     return 0;
 }
-public CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(this, p_layerInterface) {
+public CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this, p_layerInterface) {
     new l_layerInterface;
     l_layerInterface = p_layerInterface;
     return jgetf_NONE(CollisionTypeFactory__s_getInstance_0());

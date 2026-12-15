@@ -71,7 +71,7 @@ public RegistrationConfiguration__m_write_0(this) {
     return 0;
 }
 public RegistrationConfiguration__m_toString_0(this) {
-    return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5dcec1eb46ab1f2e))), jr_strOf(jm_getRegistrationCode_0(this))));
+    return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5dcec1eb46ab1f2e))), jm_getRegistrationCode_0(this)));
     return 0;
     return 0;
 }

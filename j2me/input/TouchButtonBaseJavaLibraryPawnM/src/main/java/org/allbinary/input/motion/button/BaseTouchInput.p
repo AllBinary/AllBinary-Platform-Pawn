@@ -49,7 +49,7 @@ public BaseTouchInput__m_getList_0(this) {
     return 0;
 }
 public BaseTouchInput__m_toString_0(this) {
-    return jr_classNameOf(this);
+    return jm_getName_0(jr_classOfObject(this));
     return 0;
     return 0;
 }

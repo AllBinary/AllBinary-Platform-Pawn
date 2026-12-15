@@ -58,7 +58,7 @@ public Globals__new_0() {
     return this;
     return 0;
 }
-public Globals__m_init_2__pOS(this, p_classLoader, p_pathString) {
+public Globals__m_init_2__pOS__xClassLoader_String(this, p_classLoader, p_pathString) {
     new l_classLoader, l_pathString, l_commonStrings, l_appUrlGlobals, l_stringBuffer, l_stringValidationUtil;
     l_classLoader = p_classLoader;
     l_pathString = p_pathString;
@@ -98,7 +98,7 @@ public Globals__m_init_2__pOS(this, p_classLoader, p_pathString) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_classLoader)));
     if ((jexc != 0)) {
         return 0;
     }
