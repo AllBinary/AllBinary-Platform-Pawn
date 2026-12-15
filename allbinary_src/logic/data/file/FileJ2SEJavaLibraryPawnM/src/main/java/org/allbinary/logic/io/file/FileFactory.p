@@ -63,7 +63,7 @@ public FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath) {
     new l_file, l_childFilePath;
     l_file = p_file;
     l_childFilePath = p_childFilePath;
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
     return 0;
     return 0;
 }

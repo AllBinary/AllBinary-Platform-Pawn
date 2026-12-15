@@ -56,7 +56,7 @@ public OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this, p_gl, p_openGLES
     l_openGLESImage = p_openGLESImage;
     l_x = p_x;
     l_y = p_y;
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, jd2f(jr_fadd(OpenGLESDeviceImageTranslate__uget_translateX(this), (jd2f(jr_fmul(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage)), l_x))))), jd2f(jr_fadd(OpenGLESDeviceImageTranslate__uget_translateY(this), (jd2f(jr_fmul(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage)), l_y))))));
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, jd2f(jr_fadd(OpenGLESDeviceImageTranslate__uget_translateX(this), (jd2f(jr_fmul(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage)), l_x))))), jd2f(jr_fadd(OpenGLESDeviceImageTranslate__uget_translateY(this), (jd2f(jr_fmul(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage)), l_y))))));
     if ((jexc != 0)) {
         return 0;
     }
@@ -67,7 +67,7 @@ public OpenGLESDeviceImageTranslate__m_translate2_2__pOO(this, p_gl, p_openGLESI
     new l_gl, l_openGLESImage;
     l_gl = p_gl;
     l_openGLESImage = p_openGLESImage;
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this));
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this));
     if ((jexc != 0)) {
         return 0;
     }

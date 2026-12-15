@@ -74,11 +74,11 @@ public Globals__m_init_2__pOS(this, p_classLoader, p_pathString) {
     if ((jexc != 0)) {
         return 0;
     }
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals);
     if ((jexc != 0)) {
         return 0;
     }
-    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader);
+    WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader);
     if ((jexc != 0)) {
         return 0;
     }

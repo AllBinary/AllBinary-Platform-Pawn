@@ -32,7 +32,7 @@ public NoZBasicConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocity
         return 0;
     }
     NoZBasicConstantVelocityMovement__initFields(this);
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal);
     if ((jexc != 0)) {
         return 0;
     }

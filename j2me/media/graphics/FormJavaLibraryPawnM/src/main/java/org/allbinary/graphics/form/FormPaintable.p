@@ -41,7 +41,7 @@ public FormPaintable__new_1(p_form) {
 public FormPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics);
+    jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

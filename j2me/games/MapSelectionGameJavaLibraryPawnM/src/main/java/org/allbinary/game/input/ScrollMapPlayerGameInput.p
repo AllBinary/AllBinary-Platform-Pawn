@@ -286,7 +286,7 @@ public ScrollMapPlayerGameInput__m_processInputKey_1__pI(this, p_key) {
     return 0;
 }
 public ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager) {
-    new l_layerManager, l_size, l_key, l_index, jfirst_N81940, l_gameKeyEvent, l_e;
+    new l_layerManager, l_size, l_key, l_index, jfirst_N82018, l_gameKeyEvent, l_e;
     l_layerManager = p_layerManager;
     for (;;) {
         l_size = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this));
@@ -296,12 +296,12 @@ public ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager) {
         l_key = 0;
         {
             l_index = 0;
-            jfirst_N81940 = 1;
+            jfirst_N82018 = 1;
             for (;;) {
-                if ((!jfirst_N81940)) {
+                if ((!jfirst_N82018)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N81940 = 0;
+                jfirst_N82018 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }

@@ -73,7 +73,7 @@ public ImageModifierUtil__m_setBasicColorP_1__pO(this, p_basicColor) {
 }
 public ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor) {
     new l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_newBufferedImage, l_swtImage, l_r, l_g, l_b, l_width, l_height, l_imageData, l_rx, l_gx, l_bx, l_index3;
-    new l_index, jfirst_N74799, l_index2, jfirst_N74807;
+    new l_index, jfirst_N75051, l_index2, jfirst_N75059;
     l_unusedOriginalImage = p_unusedOriginalImage;
     l_image = p_image;
     l_imageIndex = p_imageIndex;
@@ -115,23 +115,23 @@ public ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
         l_index3 = 0;
         {
             l_index = 0;
-            jfirst_N74799 = 1;
+            jfirst_N75051 = 1;
             for (;;) {
-                if ((!jfirst_N74799)) {
+                if ((!jfirst_N75051)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N74799 = 0;
+                jfirst_N75051 = 0;
                 if ((!(l_index < l_width))) {
                     break;
                 }
                 {
                     l_index2 = 0;
-                    jfirst_N74807 = 1;
+                    jfirst_N75059 = 1;
                     for (;;) {
-                        if ((!jfirst_N74807)) {
+                        if ((!jfirst_N75059)) {
                             l_index2 = ji((l_index2 + 1));
                         }
-                        jfirst_N74807 = 0;
+                        jfirst_N75059 = 0;
                         if ((!(l_index2 < l_height))) {
                             break;
                         }
@@ -178,14 +178,14 @@ public ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
 }
 public ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor) {
     new l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_openGLESImage, l_newBufferedImage, l_swtImage, l_MAX, l_r, l_g, l_b, l_rx, l_gx, l_bx, l_imageData, l_size;
-    new l_index, jfirst_N76794;
+    new l_index, jfirst_N77046;
     l_unusedOriginalImage = p_unusedOriginalImage;
     l_image = p_image;
     l_imageIndex = p_imageIndex;
     l_basicColor = p_basicColor;
     if (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())) {
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -238,12 +238,12 @@ public ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_
         l_size = jr_alen(jgetf_data(l_imageData));
         {
             l_index = 0;
-            jfirst_N76794 = 1;
+            jfirst_N77046 = 1;
             for (;;) {
-                if ((!jfirst_N76794)) {
+                if ((!jfirst_N77046)) {
                     l_index = ji((l_index + 4));
                 }
-                jfirst_N76794 = 0;
+                jfirst_N77046 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -291,7 +291,7 @@ public ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_ima
     l_alphaInt = p_alphaInt;
     if (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())) {
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -303,7 +303,7 @@ public ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_ima
             return 0;
         }
     }
-    jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt);
+    jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt);
     if ((jexc != 0)) {
         return 0;
     }
@@ -338,7 +338,7 @@ public ImageModifierUtil__m_setAlphaSWT_2__pOI(this, p_image, p_alphaInt) {
     return 0;
 }
 public ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray) {
-    new l_originalImageArray, l_newImageArray, l_size, l_originalImage, l_index, jfirst_N78557, l_image, l_e, l_commonStrings;
+    new l_originalImageArray, l_newImageArray, l_size, l_originalImage, l_index, jfirst_N78809, l_image, l_e, l_commonStrings;
     l_originalImageArray = p_originalImageArray;
     for (;;) {
         l_newImageArray = jr_newArray(jr_alen(l_originalImageArray));
@@ -349,12 +349,12 @@ public ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray) {
         l_originalImage = 0;
         {
             l_index = 0;
-            jfirst_N78557 = 1;
+            jfirst_N78809 = 1;
             for (;;) {
-                if ((!jfirst_N78557)) {
+                if ((!jfirst_N78809)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N78557 = 0;
+                jfirst_N78809 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -362,7 +362,7 @@ public ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray) {
                 if ((jexc != 0)) {
                     break;
                 }
-                l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
+                l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
                 if ((jexc != 0)) {
                     break;
                 }

@@ -58,7 +58,7 @@ public DemoGameMidletEventHandler__m_process_2__pOO(this, p_eventObject, p_event
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_demoGameMidletEventListener = l_eventListenerInterface;
-    jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject);
+    jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(l_demoGameMidletEventListener, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

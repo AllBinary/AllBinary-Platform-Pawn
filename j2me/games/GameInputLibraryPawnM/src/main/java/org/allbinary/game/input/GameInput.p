@@ -55,11 +55,11 @@ public GameInput__new_2(p_gameKeyEventList, p_removalGameKeyEventList) {
 public GameInput__m_add_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    if ((GameInput__uget_isRemoveDuplicateKeyPresses(this) && jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))) {
+    if ((GameInput__uget_isRemoveDuplicateKeyPresses(this) && jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))) {
         return 0;
     }
     if ((l_gameKeyEvent != 0)) {
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
         if ((jexc != 0)) {
             return 0;
         }
@@ -76,7 +76,7 @@ public GameInput__m_add_1__pO(this, p_gameKeyEvent) {
 public GameInput__m_addForRemoval_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
@@ -86,7 +86,7 @@ public GameInput__m_addForRemoval_1__pO(this, p_gameKeyEvent) {
 public GameInput__m_isForRemoval_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+    return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
     return 0;
     return 0;
 }

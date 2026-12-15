@@ -39,7 +39,7 @@ public CapitalEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListene
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_capitalEventListenerInterface = (l_eventListenerInterface);
-    jm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface, l_eventObject);
+    jm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

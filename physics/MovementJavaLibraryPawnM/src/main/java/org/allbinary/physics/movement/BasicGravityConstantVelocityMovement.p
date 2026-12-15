@@ -44,7 +44,7 @@ public BasicGravityConstantVelocityMovement__new_1(p_speedBasicDecimal) {
 public BasicGravityConstantVelocityMovement__m_process_1__pO(this, p_layer) {
     new l_layer;
     l_layer = p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     if ((jexc != 0)) {
         return 0;
     }

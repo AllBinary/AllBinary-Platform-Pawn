@@ -70,7 +70,7 @@ public ImageMiniMapLayer__m_paint_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintDots_1__hO(this, l_graphics);
+    jm_paintDots_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

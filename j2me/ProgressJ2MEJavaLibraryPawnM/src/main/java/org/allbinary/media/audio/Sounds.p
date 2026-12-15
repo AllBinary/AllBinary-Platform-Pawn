@@ -51,7 +51,7 @@ public Sounds__new_1(p_soundsFactoryInterface) {
     return 0;
 }
 public Sounds__m_init_0(this) {
-    new l_commonLabels, l_progressCanvas, l_soundInterfaceArray, l_smallIntegerSingletonFactory, l_indexInteger, l_indexString, l_stringBuffer, l_i, jfirst_N82500, l_soundInterface;
+    new l_commonLabels, l_progressCanvas, l_soundInterfaceArray, l_smallIntegerSingletonFactory, l_indexInteger, l_indexString, l_stringBuffer, l_i, jfirst_N82586, l_soundInterface;
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this)));
     if ((jexc != 0)) {
         return 0;
@@ -84,12 +84,12 @@ public Sounds__m_init_0(this) {
     }
     {
         l_i = 0;
-        jfirst_N82500 = 1;
+        jfirst_N82586 = 1;
         for (;;) {
-            if ((!jfirst_N82500)) {
+            if ((!jfirst_N82586)) {
                 l_i = ji((l_i + 1));
             }
-            jfirst_N82500 = 0;
+            jfirst_N82586 = 0;
             if ((!(l_i < jr_alen(l_soundInterfaceArray)))) {
                 break;
             }
@@ -156,7 +156,7 @@ public Sounds__m_init_0(this) {
     return 0;
 }
 public Sounds__m_stopAll_0(this) {
-    new l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N83457;
+    new l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N83543;
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)));
     if ((jexc != 0)) {
         return 0;
@@ -172,12 +172,12 @@ public Sounds__m_stopAll_0(this) {
     l_player = 0;
     {
         l_index = 0;
-        jfirst_N83457 = 1;
+        jfirst_N83543 = 1;
         for (;;) {
-            if ((!jfirst_N83457)) {
+            if ((!jfirst_N83543)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N83457 = 0;
+            jfirst_N83543 = 0;
             if ((!(l_index < jr_alen(l_soundInterfaceArray)))) {
                 break;
             }
@@ -206,7 +206,7 @@ public Sounds__m_stopAll_0(this) {
     return 0;
 }
 public Sounds__m_closeAll_0(this) {
-    new l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N83962;
+    new l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N84048;
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)));
     if ((jexc != 0)) {
         return 0;
@@ -222,12 +222,12 @@ public Sounds__m_closeAll_0(this) {
     l_player = 0;
     {
         l_index = 0;
-        jfirst_N83962 = 1;
+        jfirst_N84048 = 1;
         for (;;) {
-            if ((!jfirst_N83962)) {
+            if ((!jfirst_N84048)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N83962 = 0;
+            jfirst_N84048 = 0;
             if ((!(l_index < jr_alen(l_soundInterfaceArray)))) {
                 break;
             }

@@ -75,7 +75,7 @@ public HealPickedUpLayerInterfaceFactory__s_getInstance_0() {
 public HealPickedUpLayerInterfaceFactory__m_process_1__pO(this, p_sourceLayerInterface) {
     new l_sourceLayerInterface;
     l_sourceLayerInterface = p_sourceLayerInterface;
-    jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+    jm_visit_1__hO__xAllBinaryLayer(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }

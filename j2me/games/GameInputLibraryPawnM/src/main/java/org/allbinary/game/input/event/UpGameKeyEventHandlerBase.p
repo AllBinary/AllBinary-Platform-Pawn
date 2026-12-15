@@ -68,8 +68,8 @@ public UpGameKeyEventHandlerBase__new_0() {
 public UpGameKeyEventHandlerBase__m_addListener_1__pO(this, p_playerGameInput) {
     new l_playerGameInput;
     l_playerGameInput = p_playerGameInput;
-    if ((!jm_contains_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
-        jm_add_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+    if ((!jm_contains_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
+        jm_add_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
         if ((jexc != 0)) {
             return 0;
         }
@@ -92,11 +92,11 @@ public UpGameKeyEventHandlerBase__m_removeAllListeners_0(this) {
 public UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -106,11 +106,11 @@ public UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this, p_e
 public UpGameKeyEventHandlerBase__m_removeListener_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -133,7 +133,7 @@ public UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_onUpGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -155,7 +155,7 @@ public UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject) {
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }
@@ -167,7 +167,7 @@ public UpGameKeyEventHandlerBase__m_process_2__pOO(this, p_eventObject, p_eventL
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_upGameKeyEventListenerInterface = l_eventListenerInterface;
-    jm_onUpGameKeyEvent_1__hO(l_upGameKeyEventListenerInterface, l_eventObject);
+    jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(l_upGameKeyEventListenerInterface, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

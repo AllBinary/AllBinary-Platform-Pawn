@@ -72,7 +72,7 @@ public CombatGameCanvas__m_initApp_1__pO(this, p_abeClientInformation) {
     if ((jexc != 0)) {
         return 0;
     }
-    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation);
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     if ((jexc != 0)) {
         return 0;
     }
@@ -126,16 +126,16 @@ public CombatGameCanvas__m_initConfigurablePortion_1__pI(this, p_portion) {
     return 0;
 }
 public CombatGameCanvas__m_processPlayingGame_0(this) {
-    new l_index, jfirst_N84425;
+    new l_index, jfirst_N84503;
     AllBinaryGameCanvas__m_processPlayingGame_0(this);
     if ((jexc != 0)) {
         return 0;
     }
     {
         l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-        jfirst_N84425 = 1;
+        jfirst_N84503 = 1;
         for (;;) {
-            jfirst_N84425 = 0;
+            jfirst_N84503 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -152,16 +152,16 @@ public CombatGameCanvas__m_processPlayingGame_0(this) {
     return 0;
 }
 public CombatGameCanvas__m_cleanupGame_0(this) {
-    new l_index, jfirst_N84620;
+    new l_index, jfirst_N84698;
     AllBinaryGameCanvas__m_cleanupGame_0(this);
     if ((jexc != 0)) {
         return 0;
     }
     {
         l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-        jfirst_N84620 = 1;
+        jfirst_N84698 = 1;
         for (;;) {
-            jfirst_N84620 = 0;
+            jfirst_N84698 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }

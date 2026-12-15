@@ -85,7 +85,7 @@ public LicenseInitInfoUtil__m_setFilePath_1__pS(this, p_filePath) {
     return 0;
 }
 public LicenseInitInfoUtil__m_write_1__pO(this, p_initData) {
-    new l_initData, l_tsUtil, l_dataOutputStream, l_licenseIdCrypted, l_numberOfLicenseServers, l_licenseServerCrypted, l_index, jfirst_N71528, l_e;
+    new l_initData, l_tsUtil, l_dataOutputStream, l_licenseIdCrypted, l_numberOfLicenseServers, l_licenseServerCrypted, l_index, jfirst_N71648, l_e;
     l_initData = p_initData;
     if ((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this)))) {
         LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())));
@@ -121,12 +121,12 @@ public LicenseInitInfoUtil__m_write_1__pO(this, p_initData) {
         l_licenseServerCrypted = 0;
         {
             l_index = 0;
-            jfirst_N71528 = 1;
+            jfirst_N71648 = 1;
             for (;;) {
-                if ((!jfirst_N71528)) {
+                if ((!jfirst_N71648)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N71528 = 0;
+                jfirst_N71648 = 0;
                 if ((!(l_index < l_numberOfLicenseServers))) {
                     break;
                 }
@@ -173,7 +173,7 @@ public LicenseInitInfoUtil__m_read_0(this) {
     return 0;
 }
 public LicenseInitInfoUtil__m_readAgain_1__pI(this, p_initializeCounter) {
-    new l_initializeCounter, l_METHOD_NAME, l_fileStreamFactory, l_iFile, l_iData, l_initInfo, l_decodedByteArray, l_licenseIdDecoded, l_numberOfLicenseServers, l_NEXT_FILE, l_licenseServerDecoded, l_index, jfirst_N72911, l_e, l_e2;
+    new l_initializeCounter, l_METHOD_NAME, l_fileStreamFactory, l_iFile, l_iData, l_initInfo, l_decodedByteArray, l_licenseIdDecoded, l_numberOfLicenseServers, l_NEXT_FILE, l_licenseServerDecoded, l_index, jfirst_N73031, l_e, l_e2;
     l_initializeCounter = p_initializeCounter;
     l_METHOD_NAME = jr_str(jr_lit(jls_133fd712f4ec75a6));
     if ((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this)))) {
@@ -227,12 +227,12 @@ public LicenseInitInfoUtil__m_readAgain_1__pI(this, p_initializeCounter) {
             l_licenseServerDecoded = 0;
             {
                 l_index = 0;
-                jfirst_N72911 = 1;
+                jfirst_N73031 = 1;
                 for (;;) {
-                    if ((!jfirst_N72911)) {
+                    if ((!jfirst_N73031)) {
                         l_index = ji((l_index + 1));
                     }
-                    jfirst_N72911 = 0;
+                    jfirst_N73031 = 0;
                     if ((!(l_index < l_numberOfLicenseServers))) {
                         break;
                     }

@@ -60,7 +60,7 @@ public StraightMultiProjectileWeaponPart__new_7(p_animationInterface, p_sourceLa
 }
 public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
     new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_sourceLayerInterface, l_reducedWidth, l_halfWidth, l_x, l_y, l_sine, l_beamX, l_cosine, l_beamY, l_weaponLayer, l_increment;
-    new l_next, l_index, jfirst_N74354;
+    new l_next, l_index, jfirst_N74369;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
     l_otherAngle = p_otherAngle;
@@ -92,12 +92,12 @@ public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbi
     l_next = ji((0 - l_halfWidth));
     {
         l_index = 0;
-        jfirst_N74354 = 1;
+        jfirst_N74369 = 1;
         for (;;) {
-            if ((!jfirst_N74354)) {
+            if ((!jfirst_N74369)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N74354 = 0;
+            jfirst_N74369 = 0;
             if ((!(l_index < StraightMultiProjectileWeaponPart__uget_total(this)))) {
                 break;
             }
@@ -111,7 +111,7 @@ public StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbi
                 break;
             }
             l_beamY = ji((0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))));
-            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
+            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if ((jexc != 0)) {
                 break;
             }

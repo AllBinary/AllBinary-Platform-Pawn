@@ -137,11 +137,11 @@ public CommandForm__m_getSourceId_0(this) {
 public CommandForm__m_addCommand_1__pO(this, p_command) {
     new l_command;
     l_command = p_command;
-    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
     if ((jexc != 0)) {
         return 0;
     }
-    Form__m_addCommand_1__hO(this, l_command);
+    Form__m_addCommand_1__hO__xCommand(this, l_command);
     if ((jexc != 0)) {
         return 0;
     }
@@ -149,23 +149,23 @@ public CommandForm__m_addCommand_1__pO(this, p_command) {
     return 0;
 }
 public CommandForm__m_removeAllCommands_0(this) {
-    new l_size, l_index, jfirst_N77903;
+    new l_size, l_index, jfirst_N78666;
     l_size = jm_size_0(CommandForm__uget_commandStack(this));
     if ((jexc != 0)) {
         return 0;
     }
     {
         l_index = 0;
-        jfirst_N77903 = 1;
+        jfirst_N78666 = 1;
         for (;;) {
-            if ((!jfirst_N77903)) {
+            if ((!jfirst_N78666)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N77903 = 0;
+            jfirst_N78666 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
-            Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+            Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)));
             if ((jexc != 0)) {
                 break;
             }

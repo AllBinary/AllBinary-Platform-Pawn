@@ -54,7 +54,7 @@ public ImageJ2MEScaleUtil__new_0() {
     return 0;
 }
 public ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_height) {
-    new l_images, l_width, l_height, l_scaledImages, l_index, jfirst_N71406;
+    new l_images, l_width, l_height, l_scaledImages, l_index, jfirst_N71433;
     l_images = p_images;
     l_width = p_width;
     l_height = p_height;
@@ -64,9 +64,9 @@ public ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_heigh
     }
     {
         l_index = jr_alen(l_images);
-        jfirst_N71406 = 1;
+        jfirst_N71433 = 1;
         for (;;) {
-            jfirst_N71406 = 0;
+            jfirst_N71433 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -88,7 +88,7 @@ public ImageJ2MEScaleUtil__m_scale_3__pOII(this, p_image, p_width, p_height) {
     l_image = p_image;
     l_width = p_width;
     l_height = p_height;
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
     if ((jexc != 0)) {
         return 0;
     }

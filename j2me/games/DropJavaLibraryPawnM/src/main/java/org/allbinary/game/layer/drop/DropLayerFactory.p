@@ -83,7 +83,7 @@ public DropLayerFactory__m_getRandomInstance_0(this) {
 public DropLayerFactory__m_add_1__pO(this, p_layerInterfaceFactoryInterface) {
     new l_layerInterfaceFactoryInterface;
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
     if ((jexc != 0)) {
         return 0;
     }

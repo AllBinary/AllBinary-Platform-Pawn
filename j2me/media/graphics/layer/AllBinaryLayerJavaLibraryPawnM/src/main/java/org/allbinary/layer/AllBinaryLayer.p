@@ -167,7 +167,7 @@ public AllBinaryLayer__m_isVisible_0(this) {
 public AllBinaryLayer__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    Layer__m_paint_1__hO(this, l_graphics);
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -387,7 +387,7 @@ public AllBinaryLayer__m_toString_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     if ((jexc != 0)) {
         return 0;
     }

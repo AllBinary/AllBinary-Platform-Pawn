@@ -46,7 +46,7 @@ public CustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal, p_custo
 public CustomGravityConstantVelocityMovement__m_process_1__pO(this, p_layer) {
     new l_layer, l_velocityProperties;
     l_layer = p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     if ((jexc != 0)) {
         return 0;
     }

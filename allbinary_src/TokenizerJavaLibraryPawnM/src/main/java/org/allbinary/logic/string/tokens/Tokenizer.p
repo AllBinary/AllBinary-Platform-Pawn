@@ -145,7 +145,7 @@ public Tokenizer__m_getTokensFromString_2__pSO(this, p_string, p_tokenVector) {
     return 0;
 }
 public Tokenizer__m_getTokens_1__pO(this, p_stringVector) {
-    new l_stringVector, l_tokenHashtable, l_string, l_end, l_size, l_index, jfirst_N69647;
+    new l_stringVector, l_tokenHashtable, l_string, l_end, l_size, l_index, jfirst_N70873;
     l_stringVector = p_stringVector;
     l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
     if ((jexc != 0)) {
@@ -162,12 +162,12 @@ public Tokenizer__m_getTokens_1__pO(this, p_stringVector) {
     }
     {
         l_index = 0;
-        jfirst_N69647 = 1;
+        jfirst_N70873 = 1;
         for (;;) {
-            if ((!jfirst_N69647)) {
+            if ((!jfirst_N70873)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N69647 = 0;
+            jfirst_N70873 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

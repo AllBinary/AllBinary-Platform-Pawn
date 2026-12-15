@@ -45,11 +45,11 @@ public VectorRotationAnimation__new_3(p_currentPoints, p_basicColor, p_animation
 public VectorRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction) {
     new l_direction, l_angle;
     l_direction = p_direction;
-    l_angle = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction);
+    l_angle = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc != 0)) {
         return 0;
     }
@@ -59,7 +59,7 @@ public VectorRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction) {
 public VectorRotationAnimation__m_setFrameToAngle_1__pO(this, p_angle) {
     new l_angle;
     l_angle = p_angle;
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc != 0)) {
         return 0;
     }

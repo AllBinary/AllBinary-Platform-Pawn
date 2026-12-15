@@ -20,7 +20,7 @@ public AnimationDamageFloaters__initFields(this) {
     return 0;
 }
 public AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy) {
-    new l_layerInterface, l_animationInterfaceArray, l_dx, l_dy, l_index, jfirst_N71420;
+    new l_layerInterface, l_animationInterfaceArray, l_dx, l_dy, l_index, jfirst_N71435;
     l_layerInterface = p_layerInterface;
     l_animationInterfaceArray = p_animationInterfaceArray;
     l_dx = p_dx;
@@ -33,12 +33,12 @@ public AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterf
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     {
         l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1));
-        jfirst_N71420 = 1;
+        jfirst_N71435 = 1;
         for (;;) {
-            if ((!jfirst_N71420)) {
+            if ((!jfirst_N71435)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N71420 = 0;
+            jfirst_N71435 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -91,7 +91,7 @@ public AnimationDamageFloaters__m_add_1__pI(this, p_damage) {
     return 0;
 }
 public AnimationDamageFloaters__m_paint_1__pO(this, p_graphics) {
-    new l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N72148, l_animationInterface, l_delta, l_e, l_commonStrings, l_canvasStrings;
+    new l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N72163, l_animationInterface, l_delta, l_e, l_commonStrings, l_canvasStrings;
     l_graphics = p_graphics;
     for (;;) {
         l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -108,12 +108,12 @@ public AnimationDamageFloaters__m_paint_1__pO(this, p_graphics) {
         }
         {
             l_index = 0;
-            jfirst_N72148 = 1;
+            jfirst_N72163 = 1;
             for (;;) {
-                if ((!jfirst_N72148)) {
+                if ((!jfirst_N72163)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N72148 = 0;
+                jfirst_N72163 = 0;
                 if ((!(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))) {
                     break;
                 }
@@ -126,7 +126,7 @@ public AnimationDamageFloaters__m_paint_1__pO(this, p_graphics) {
                     if ((jexc != 0)) {
                         break;
                     }
-                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))));
+                    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))));
                     if ((jexc != 0)) {
                         break;
                     }

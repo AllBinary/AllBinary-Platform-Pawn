@@ -45,7 +45,7 @@ public MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(this, p
     l_item = p_item;
     l_dx = p_dx;
     l_dy = p_dy;
-    return jm_paintHorizontal_5__hOIOII(MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+    return jm_paintHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
     return 0;
     return 0;
 }

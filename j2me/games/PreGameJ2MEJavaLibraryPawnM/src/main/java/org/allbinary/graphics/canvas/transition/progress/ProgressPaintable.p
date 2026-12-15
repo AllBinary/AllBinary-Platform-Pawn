@@ -41,7 +41,7 @@ public ProgressPaintable__new_1(p_progressCanvas) {
 public ProgressPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics);
+    jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

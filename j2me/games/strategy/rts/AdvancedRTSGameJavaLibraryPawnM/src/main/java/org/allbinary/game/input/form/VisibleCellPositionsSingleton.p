@@ -111,7 +111,7 @@ public VisibleCellPositionsSingleton__m_init_1__pO(this, p_simpleTiledLayer) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer);
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer);
     if ((jexc != 0)) {
         return 0;
     }

@@ -46,9 +46,9 @@ public BasicPaintablesCanvas__new_4(p_cmdListener, p_name, p_allBinaryGameLayerM
     return 0;
 }
 public BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics) {
-    new l_graphics, l_index, jfirst_N78999;
+    new l_graphics, l_index, jfirst_N79104;
     l_graphics = p_graphics;
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -58,16 +58,16 @@ public BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics) {
     }
     {
         l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1));
-        jfirst_N78999 = 1;
+        jfirst_N79104 = 1;
         for (;;) {
-            if ((!jfirst_N78999)) {
+            if ((!jfirst_N79104)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N78999 = 0;
+            jfirst_N79104 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
-            jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
             if ((jexc != 0)) {
                 break;
             }
@@ -76,7 +76,7 @@ public BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

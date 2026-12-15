@@ -117,14 +117,14 @@ public PickupBehavior__m_doPickupLayer_1__pO(this, p_pickupLayerInterface) {
             break;
         }
         if (((((l_pickedUpLayerType == jgetf_BEAM(l_pickedUpLayerTypeFactory)) || (l_pickedUpLayerType == jgetf_MINE(l_pickedUpLayerTypeFactory))) || (l_pickedUpLayerType == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))) || (l_pickedUpLayerType == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory)))) {
-            jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface);
+            jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
             if ((jexc != 0)) {
                 break;
             }
         }
         else if ((jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(l_pickedUpLayerTypeFactory))) {
             l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this);
-            jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
+            jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
             if ((jexc != 0)) {
                 break;
             }
@@ -133,7 +133,7 @@ public PickupBehavior__m_doPickupLayer_1__pO(this, p_pickupLayerInterface) {
         }
         else {
             l_pickupProcessorInterface = l_pickedUpLayerInterfaceFactoryInterface;
-            jm_doPickup_1__hO(this, l_pickupProcessorInterface);
+            jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface);
             if ((jexc != 0)) {
                 break;
             }
@@ -169,7 +169,7 @@ public PickupBehavior__m_add_1__pO(this, p_countedPickedUpLayerInterfaceFactoryI
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
+    jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
     if ((jexc != 0)) {
         return 0;
     }
@@ -193,7 +193,7 @@ public PickupBehavior__m_addAt_2__pOI(this, p_countedPickedUpLayerInterfaceFacto
     return 0;
 }
 public PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this, p_pickedUpLayerTypeArray) {
-    new l_pickedUpLayerTypeArray, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_countedPickedUpLayerInterfaceFactory, l_index, jfirst_N74677, l_index2, jfirst_N74775;
+    new l_pickedUpLayerTypeArray, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_countedPickedUpLayerInterfaceFactory, l_index, jfirst_N74692, l_index2, jfirst_N74790;
     l_pickedUpLayerTypeArray = p_pickedUpLayerTypeArray;
     l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this);
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer);
@@ -205,12 +205,12 @@ public PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(thi
     l_countedPickedUpLayerInterfaceFactory = 0;
     {
         l_index = PickupBehavior__uget_countedIndex(this);
-        jfirst_N74677 = 1;
+        jfirst_N74692 = 1;
         for (;;) {
-            if ((!jfirst_N74677)) {
+            if ((!jfirst_N74692)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N74677 = 0;
+            jfirst_N74692 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -224,9 +224,9 @@ public PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(thi
             }
             {
                 l_index2 = jr_alen(l_pickedUpLayerTypeArray);
-                jfirst_N74775 = 1;
+                jfirst_N74790 = 1;
                 for (;;) {
-                    jfirst_N74775 = 0;
+                    jfirst_N74790 = 0;
                     if ((!(jr_predec(l_index2) >= 0))) {
                         break;
                     }
@@ -250,7 +250,7 @@ public PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(thi
     return 0;
 }
 public PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this, p_slotIndex) {
-    new l_slotIndex, l_currentSlot, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_index, jfirst_N75310;
+    new l_slotIndex, l_currentSlot, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_index, jfirst_N75325;
     l_slotIndex = p_slotIndex;
     l_currentSlot = 0;
     l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this);
@@ -262,12 +262,12 @@ public PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this, p_sl
     l_nextCountedLayerInterfaceFactory = 0;
     {
         l_index = PickupBehavior__uget_countedIndex(this);
-        jfirst_N75310 = 1;
+        jfirst_N75325 = 1;
         for (;;) {
-            if ((!jfirst_N75310)) {
+            if ((!jfirst_N75325)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N75310 = 0;
+            jfirst_N75325 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

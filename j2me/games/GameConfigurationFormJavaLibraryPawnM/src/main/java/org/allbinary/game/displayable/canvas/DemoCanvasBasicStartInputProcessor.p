@@ -38,7 +38,7 @@ public DemoCanvasBasicStartInputProcessor__new_2(p_gameKeyEventList, p_gameCanva
     return 0;
 }
 public DemoCanvasBasicStartInputProcessor__m_processInputList_0(this) {
-    new l_list, l_size, l_gameKeyEvent, l_index, jfirst_N76742;
+    new l_list, l_size, l_gameKeyEvent, l_index, jfirst_N76820;
     l_list = jm_getGameKeyEventList_0(this);
     if ((jexc != 0)) {
         return 0;
@@ -50,12 +50,12 @@ public DemoCanvasBasicStartInputProcessor__m_processInputList_0(this) {
     l_gameKeyEvent = 0;
     {
         l_index = 0;
-        jfirst_N76742 = 1;
+        jfirst_N76820 = 1;
         for (;;) {
-            if ((!jfirst_N76742)) {
+            if ((!jfirst_N76820)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N76742 = 0;
+            jfirst_N76820 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -63,7 +63,7 @@ public DemoCanvasBasicStartInputProcessor__m_processInputList_0(this) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_07b0bf628bec7002))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
+            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_07b0bf628bec7002))), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
             if ((jexc != 0)) {
                 break;
             }

@@ -163,7 +163,7 @@ public ClientInformation__m_toHashtable_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+    l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
     if ((jexc != 0)) {
         return 0;
     }
@@ -192,7 +192,7 @@ public ClientInformation__m_isSameId_1__pS(this, p_alicenseId) {
     return 0;
 }
 public ClientInformation__m_isLargerOrDifferentServerList_1__pO(this, p_list) {
-    new l_list, l_size, l_currentSize, l_index, jfirst_N89900, l_newServerName, l_index2, jfirst_N89982, l_nextOldServerName;
+    new l_list, l_size, l_currentSize, l_index, jfirst_N89949, l_newServerName, l_index2, jfirst_N90031, l_nextOldServerName;
     l_list = p_list;
     l_size = ji((jm_size_0(l_list) - 1));
     if ((jexc != 0)) {
@@ -207,12 +207,12 @@ public ClientInformation__m_isLargerOrDifferentServerList_1__pO(this, p_list) {
     }
     {
         l_index = l_size;
-        jfirst_N89900 = 1;
+        jfirst_N89949 = 1;
         for (;;) {
-            if ((!jfirst_N89900)) {
+            if ((!jfirst_N89949)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N89900 = 0;
+            jfirst_N89949 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -222,12 +222,12 @@ public ClientInformation__m_isLargerOrDifferentServerList_1__pO(this, p_list) {
             }
             {
                 l_index2 = l_currentSize;
-                jfirst_N89982 = 1;
+                jfirst_N90031 = 1;
                 for (;;) {
-                    if ((!jfirst_N89982)) {
+                    if ((!jfirst_N90031)) {
                         l_index2 = ji((l_index2 - 1));
                     }
-                    jfirst_N89982 = 0;
+                    jfirst_N90031 = 0;
                     if ((!(l_index2 >= 0))) {
                         break;
                     }

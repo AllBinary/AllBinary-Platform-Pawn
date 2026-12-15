@@ -74,15 +74,15 @@ public WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() {
     return 0;
 }
 public WeaponLayerArrayLayerCircularStaticPool__m_init_0(this) {
-    new l_index, jfirst_N72117;
+    new l_index, jfirst_N72132;
     {
         l_index = 0;
-        jfirst_N72117 = 1;
+        jfirst_N72132 = 1;
         for (;;) {
-            if ((!jfirst_N72117)) {
+            if ((!jfirst_N72132)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N72117 = 0;
+            jfirst_N72132 = 0;
             if ((!(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)))) {
                 break;
             }

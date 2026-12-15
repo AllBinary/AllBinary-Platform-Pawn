@@ -74,7 +74,7 @@ public UnitItemArrayFactory__m_createFlagItem_2__pOO(this, p_flagResources, p_la
             return 0;
         }
     }
-    return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
+    return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
     return 0;
     return 0;
 }
@@ -110,16 +110,16 @@ public UnitItemArrayFactory__m_getResources_0(this) {
     return 0;
 }
 public UnitItemArrayFactory__m_indexOf_1__pO(this, p_basicGameResources) {
-    new l_basicGameResources, l_index, jfirst_N78789;
+    new l_basicGameResources, l_index, jfirst_N79033;
     l_basicGameResources = p_basicGameResources;
     {
         l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1));
-        jfirst_N78789 = 1;
+        jfirst_N79033 = 1;
         for (;;) {
-            if ((!jfirst_N78789)) {
+            if ((!jfirst_N79033)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N78789 = 0;
+            jfirst_N79033 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }

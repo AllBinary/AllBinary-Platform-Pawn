@@ -76,7 +76,7 @@ public HealthIncludingLifeBar__m_onHealthChange_0(this) {
 public HealthIncludingLifeBar__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0);
     if ((jexc != 0)) {
         return 0;
     }
@@ -86,7 +86,7 @@ public HealthIncludingLifeBar__m_paint_1__pO(this, p_graphics) {
 public HealthIncludingLifeBar__m_paintThreed_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
     if ((jexc != 0)) {
         return 0;
     }

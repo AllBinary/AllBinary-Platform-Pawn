@@ -57,8 +57,8 @@ public BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileId
     l_idsWithTypeList = 0;
     l_key = 0;
     l_basicPlatormGeographicMapCellType = 0;
-    while (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) {
-        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
+    while (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) {
+        l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
         if ((jexc != 0)) {
             break;
         }

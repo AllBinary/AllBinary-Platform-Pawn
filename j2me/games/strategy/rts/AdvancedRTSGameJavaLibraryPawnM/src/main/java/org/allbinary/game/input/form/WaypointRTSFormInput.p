@@ -82,7 +82,7 @@ public WaypointRTSFormInput__new_2(p_groupInterface, p_isPrimaryWaypointCreator)
 public WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager) {
     new l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     if ((jexc != 0)) {
         return 0;
     }
@@ -124,7 +124,7 @@ public WaypointRTSFormInput__m_processAtPoint_4__pOOOO(this, p_associatedRtsLaye
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_layerManager = p_layerManager;
     l_point = p_point;
-    RTSFormInput__m_process_1__hO(this, l_layerManager);
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager);
     if ((jexc != 0)) {
         return 0;
     }
@@ -151,7 +151,7 @@ public WaypointRTSFormInput__m_processAtPoint_4__pOOOO(this, p_associatedRtsLaye
             if ((jexc != 0)) {
                 return 0;
             }
-            jm_processCellPosition_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_geographicMapCellPosition);
+            jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(this, l_rtsPlayerLayerInterface, l_layerManager, l_geographicMapCellPosition);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -209,12 +209,12 @@ public WaypointRTSFormInput__m_processCellPosition_3__pOOO(this, p_rtsPlayerLaye
         if ((jexc != 0)) {
             return 0;
         }
-        jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer), l_geographicMapInterface);
+        jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer), l_geographicMapInterface);
         if ((jexc != 0)) {
             return 0;
         }
     }
-    jm_attemptBuild_4__hOOOI(this, l_rtsPlayerLayerInterface, l_layerManager, jr_aget(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex), l_itemIndex);
+    jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this, l_rtsPlayerLayerInterface, l_layerManager, jr_aget(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex), l_itemIndex);
     if ((jexc != 0)) {
         return 0;
     }
@@ -232,7 +232,7 @@ public WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this, p_assoc
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setSelectedStickyItem_1__hO(this, l_item);
+    jm_setSelectedStickyItem_1__hO__xABCustomItem(this, l_item);
     if ((jexc != 0)) {
         return 0;
     }
@@ -253,7 +253,7 @@ public WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this, p_assoc
     return 0;
 }
 public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex) {
-    new l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface, l_itemIndex, l_geographicMapCellPositionArea, l_list, l_geographicMapCompositeInterface, l_geographicMapInterface, l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType, l_index, jfirst_N92894, l_cost, l_capital, l_stringBuffer, l_geographicMapCellPosition;
+    new l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface, l_itemIndex, l_geographicMapCellPositionArea, l_list, l_geographicMapCompositeInterface, l_geographicMapInterface, l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType, l_index, jfirst_N93658, l_cost, l_capital, l_stringBuffer, l_geographicMapCellPosition;
     new l_waypointLayer, l_rtsPlayerGameInput, l_advancedRTSPlayerLayerInterface, l_waypointAvancedRTSGameLayer;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_layerManager = p_layerManager;
@@ -275,7 +275,7 @@ public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInter
     if ((jexc != 0)) {
         return 0;
     }
-    if ((jm_anyCellPositionWithDrop_1__hO(DropCellPositionHistory__s_getInstance_0(), l_list) || jm_anyCellPositionWithDrop_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_list))) {
+    if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), l_list) || jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(WaypointCellPositionHistory__s_getInstance_0(), l_list))) {
         jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
         if ((jexc != 0)) {
             return 0;
@@ -300,17 +300,17 @@ public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInter
     l_geographicMapCellType = 0;
     {
         l_index = jm_size_0(l_list);
-        jfirst_N92894 = 1;
+        jfirst_N93658 = 1;
         for (;;) {
-            jfirst_N92894 = 0;
+            jfirst_N93658 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
-            l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, jm_get_1__hI(l_list, l_index));
+            l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI(l_list, l_index));
             if ((jexc != 0)) {
                 break;
             }
-            if (jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) {
+            if (jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) {
                 jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
                 if ((jexc != 0)) {
                     break;
@@ -369,7 +369,7 @@ public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInter
         return 0;
     }
     if ((l_cost <= jm_getTotalMoney_0(l_capital))) {
-        jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface);
+        jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface, l_rtsPlayerLayerInterface);
         if ((jexc != 0)) {
             return 0;
         }
@@ -381,7 +381,7 @@ public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInter
         if ((jexc != 0)) {
             return 0;
         }
-        jm_addList_2__hOO(WaypointCellPositionHistory__s_getInstance_0(), l_list, l_layerInterface);
+        jm_addList_2__hOO__xBasicArrayList_RTSLayer(WaypointCellPositionHistory__s_getInstance_0(), l_list, l_layerInterface);
         if ((jexc != 0)) {
             return 0;
         }
@@ -390,7 +390,7 @@ public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInter
             return 0;
         }
         l_waypointLayer = l_layerInterface;
-        jm_addWayPoint_1__hO(this, l_waypointLayer);
+        jm_addWayPoint_1__hO__xWaypointLayer(this, l_waypointLayer);
         if ((jexc != 0)) {
             return 0;
         }
@@ -398,12 +398,12 @@ public WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this, p_rtsPlayerLayerInter
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setSelectedRTSLayer_2__hOO(l_rtsPlayerGameInput, l_layerInterface, l_geographicMapCellPosition);
+        jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition(l_rtsPlayerGameInput, l_layerInterface, l_geographicMapCellPosition);
         if ((jexc != 0)) {
             return 0;
         }
         l_advancedRTSPlayerLayerInterface = l_rtsPlayerLayerInterface;
-        jm_addWaypoint_1__hO(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface), l_layerInterface);
+        jm_addWaypoint_1__hO__xRTSLayer(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface), l_layerInterface);
         if ((jexc != 0)) {
             return 0;
         }
@@ -448,21 +448,21 @@ public WaypointRTSFormInput__m_addWayPoint_1__pO(this, p_layerInterface) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_destroyAndClear_1__hO(RTSLayerUtil__s_getInstance_0(), l_list);
+    jm_destroyAndClear_1__hO__xBasicArrayList(RTSLayerUtil__s_getInstance_0(), l_list);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(l_list, l_layerInterface);
+    jm_add_1__hO__xWaypointLayer(l_list, l_layerInterface);
     if ((jexc != 0)) {
         return 0;
     }
     if (WaypointRTSFormInput__uget_isPrimaryWaypointCreator(this)) {
-        jm_setWaypointLayer_1__hO(PrimaryWaypointHelper__s_getInstance_0(), l_layerInterface);
+        jm_setWaypointLayer_1__hO__xWaypointLayer(PrimaryWaypointHelper__s_getInstance_0(), l_layerInterface);
         if ((jexc != 0)) {
             return 0;
         }
     }
-    jm_setRtsLayer_1__hO(WaypointRTSFormInput__uget_WAYPOINT_EVENT(this), l_layerInterface);
+    jm_setRtsLayer_1__hO__xWaypointLayer(WaypointRTSFormInput__uget_WAYPOINT_EVENT(this), l_layerInterface);
     if ((jexc != 0)) {
         return 0;
     }

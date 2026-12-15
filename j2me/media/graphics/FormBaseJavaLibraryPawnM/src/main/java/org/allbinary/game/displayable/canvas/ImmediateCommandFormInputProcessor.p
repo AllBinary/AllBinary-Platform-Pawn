@@ -49,7 +49,7 @@ public ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_g
     new l_gameKeyEvent, l_e;
     l_gameKeyEvent = p_gameKeyEvent;
     for (;;) {
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if ((jexc != 0)) {
             break;
         }
@@ -83,7 +83,7 @@ public ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_ga
     new l_gameKeyEvent, l_e;
     l_gameKeyEvent = p_gameKeyEvent;
     for (;;) {
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if ((jexc != 0)) {
             break;
         }
@@ -117,7 +117,7 @@ public ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_game
     new l_gameKeyEvent, l_e;
     l_gameKeyEvent = p_gameKeyEvent;
     for (;;) {
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if ((jexc != 0)) {
             break;
         }
@@ -151,7 +151,7 @@ public ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this, p_
     new l_motionGestureEvent, l_e;
     l_motionGestureEvent = p_motionGestureEvent;
     for (;;) {
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if ((jexc != 0)) {
             break;
         }

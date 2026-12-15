@@ -85,15 +85,15 @@ public InputToGameKeyMapping__new_0() {
     return 0;
 }
 public InputToGameKeyMapping__m_clear_0(this) {
-    new l_index, jfirst_N75509;
+    new l_index, jfirst_N75587;
     {
         l_index = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1));
-        jfirst_N75509 = 1;
+        jfirst_N75587 = 1;
         for (;;) {
-            if ((!jfirst_N75509)) {
+            if ((!jfirst_N75587)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N75509 = 0;
+            jfirst_N75587 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -122,16 +122,16 @@ public InputToGameKeyMapping__m_removeAll_0(this) {
     return 0;
 }
 public InputToGameKeyMapping__m_addMapping_1__pO(this, p_inputToGameKeyMapping) {
-    new l_inputToGameKeyMapping, l_index, jfirst_N75745, l_input;
+    new l_inputToGameKeyMapping, l_index, jfirst_N75823, l_input;
     l_inputToGameKeyMapping = p_inputToGameKeyMapping;
     {
         l_index = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1));
-        jfirst_N75745 = 1;
+        jfirst_N75823 = 1;
         for (;;) {
-            if ((!jfirst_N75745)) {
+            if ((!jfirst_N75823)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N75745 = 0;
+            jfirst_N75823 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -140,7 +140,7 @@ public InputToGameKeyMapping__m_addMapping_1__pO(this, p_inputToGameKeyMapping) 
                 break;
             }
             if ((l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))) {
-                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input));
+                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input));
                 if ((jexc != 0)) {
                     break;
                 }
@@ -154,17 +154,17 @@ public InputToGameKeyMapping__m_addMapping_1__pO(this, p_inputToGameKeyMapping) 
     return 0;
 }
 public InputToGameKeyMapping__m_addAll_2__pOO(this, p_input, p_list) {
-    new l_input, l_list, l_index, jfirst_N76064, l_mappedToInput;
+    new l_input, l_list, l_index, jfirst_N76142, l_mappedToInput;
     l_input = p_input;
     l_list = p_list;
     {
         l_index = ji((jm_size_0(l_list) - 1));
-        jfirst_N76064 = 1;
+        jfirst_N76142 = 1;
         for (;;) {
-            if ((!jfirst_N76064)) {
+            if ((!jfirst_N76142)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N76064 = 0;
+            jfirst_N76142 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -172,7 +172,7 @@ public InputToGameKeyMapping__m_addAll_2__pOO(this, p_input, p_list) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_add_2__hOO(this, l_input, l_mappedToInput);
+            jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
             if ((jexc != 0)) {
                 break;
             }
@@ -188,11 +188,11 @@ public InputToGameKeyMapping__m_add_2__pOO(this, p_input, p_mappedToInput) {
     new l_input, l_mappedToInput;
     l_input = p_input;
     l_mappedToInput = p_mappedToInput;
-    InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput);
+    InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_set_2__hOO(this, l_input, l_mappedToInput);
+    jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if ((jexc != 0)) {
         return 0;
     }
@@ -203,11 +203,11 @@ public InputToGameKeyMapping__m_remove_2__pOO(this, p_input, p_mappedToInput) {
     new l_input, l_mappedToInput;
     l_input = p_input;
     l_mappedToInput = p_mappedToInput;
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(jr_lit(jls_00a00d4ea91014b6))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jr_lit(jls_4afe12947cc89cdc)));
+    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(jr_lit(jls_00a00d4ea91014b6))), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jr_lit(jls_4afe12947cc89cdc)));
     if ((jexc != 0)) {
         return 0;
     }
-    InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput);
+    InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if ((jexc != 0)) {
         return 0;
     }
@@ -241,7 +241,7 @@ public InputToGameKeyMapping__m_getMaxMappable_0(this) {
     return 0;
 }
 public InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id) {
-    new l_id, l_list, l_inputFactory, l_index, jfirst_N77178, l_input;
+    new l_id, l_list, l_inputFactory, l_index, jfirst_N77256, l_input;
     l_id = p_id;
     l_list = BasicArrayListD__new_0();
     if ((jexc != 0)) {
@@ -253,12 +253,12 @@ public InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id) {
     }
     {
         l_index = 0;
-        jfirst_N77178 = 1;
+        jfirst_N77256 = 1;
         for (;;) {
-            if ((!jfirst_N77178)) {
+            if ((!jfirst_N77256)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N77178 = 0;
+            jfirst_N77256 = 0;
             if ((!(l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this))))) {
                 break;
             }
@@ -268,7 +268,7 @@ public InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id) {
                     break;
                 }
                 if ((l_input != 0)) {
-                    jm_add_1__hO(l_list, l_input);
+                    jm_add_1__hO__xInput(l_list, l_input);
                     if ((jexc != 0)) {
                         break;
                     }
@@ -315,15 +315,15 @@ public InputToGameKeyMapping__m_initGameKey_2__pOO(this, p_canvas, p_gameKey) {
     return 0;
 }
 public InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this, p_canvas) {
-    new l_canvas, l_nextKey, l_smallestKey, l_index, jfirst_N78087;
+    new l_canvas, l_nextKey, l_smallestKey, l_index, jfirst_N78165;
     l_canvas = p_canvas;
     l_nextKey = 0;
     l_smallestKey = 0;
     {
         l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-        jfirst_N78087 = 1;
+        jfirst_N78165 = 1;
         for (;;) {
-            jfirst_N78087 = 0;
+            jfirst_N78165 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -344,14 +344,14 @@ public InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this, p_canva
     return 0;
 }
 public InputToGameKeyMapping__m_init_1__pO(this, p_canvas) {
-    new l_canvas, l_negativePlatformToGameKeyMapping, l_smallestKey, l_index, jfirst_N78612, jfirst_N78762, l_t;
+    new l_canvas, l_negativePlatformToGameKeyMapping, l_smallestKey, l_index, jfirst_N78690, jfirst_N78840, l_t;
     l_canvas = p_canvas;
     for (;;) {
         l_negativePlatformToGameKeyMapping = jr_newArray(0);
         if ((jexc != 0)) {
             break;
         }
-        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas);
+        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas);
         if ((jexc != 0)) {
             break;
         }
@@ -366,9 +366,9 @@ public InputToGameKeyMapping__m_init_1__pO(this, p_canvas) {
             }
             {
                 l_index = jr_alen(l_negativePlatformToGameKeyMapping);
-                jfirst_N78612 = 1;
+                jfirst_N78690 = 1;
                 for (;;) {
-                    jfirst_N78612 = 0;
+                    jfirst_N78690 = 0;
                     if ((!(jr_predec(l_index) >= 0))) {
                         break;
                     }
@@ -385,9 +385,9 @@ public InputToGameKeyMapping__m_init_1__pO(this, p_canvas) {
         }
         {
             l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-            jfirst_N78762 = 1;
+            jfirst_N78840 = 1;
             for (;;) {
-                jfirst_N78762 = 0;
+                jfirst_N78840 = 0;
                 if ((!(jr_predec(l_index) >= 0))) {
                     break;
                 }

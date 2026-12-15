@@ -61,8 +61,8 @@ public GeographicMapEventHandler__new_0() {
 public GeographicMapEventHandler__m_addListener_1__pO(this, p_gameLayer) {
     new l_gameLayer;
     l_gameLayer = p_gameLayer;
-    if ((!jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer))) {
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer);
+    if ((!jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) {
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer);
         if ((jexc != 0)) {
             return 0;
         }
@@ -85,11 +85,11 @@ public GeographicMapEventHandler__m_removeAllListeners_0(this) {
 public GeographicMapEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -97,12 +97,12 @@ public GeographicMapEventHandler__m_removeListener_1__pO(this, p_eventListenerIn
     return 0;
 }
 public GeographicMapEventHandler__m_fireEvent_0(this) {
-    new l_index, jfirst_N69961, l_gameLayer, l_e;
+    new l_index, jfirst_N69976, l_gameLayer, l_e;
     {
         l_index = jm_size_0(GeographicMapEventHandler__uget_list(this));
-        jfirst_N69961 = 1;
+        jfirst_N69976 = 1;
         for (;;) {
-            jfirst_N69961 = 0;
+            jfirst_N69976 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }

@@ -46,7 +46,7 @@ public WaypointInfoHudPaintable__new_0() {
 public WaypointInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics) {
     new l_graphics, l_font;
     l_graphics = p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -94,11 +94,11 @@ public WaypointInfoHudPaintable__m_getRtsLayer_0(this) {
 public WaypointInfoHudPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
     if ((jexc != 0)) {
         return 0;
     }

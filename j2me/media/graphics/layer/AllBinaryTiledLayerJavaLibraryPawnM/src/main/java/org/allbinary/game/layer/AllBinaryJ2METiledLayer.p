@@ -53,7 +53,7 @@ public AllBinaryJ2METiledLayer__new_4(p_dataId, p_tiledLayer, p_mapTwoDArray, p_
 public AllBinaryJ2METiledLayer__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -169,7 +169,7 @@ public AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setFont_1__hO(l_graphics, l_font);
+    jm_setFont_1__hO__xFont(l_graphics, l_font);
     if ((jexc != 0)) {
         return 0;
     }

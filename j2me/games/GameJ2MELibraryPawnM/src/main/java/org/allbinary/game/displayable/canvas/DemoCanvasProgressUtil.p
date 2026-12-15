@@ -37,7 +37,7 @@ public DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas) {
     new l_demoCanvas;
     DemoCanvasProgressUtil__clinit();
     l_demoCanvas = p_demoCanvas;
-    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0);
+    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0);
     if ((jexc != 0)) {
         return 0;
     }
@@ -69,7 +69,7 @@ public DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
+    jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
     if ((jexc != 0)) {
         return 0;
     }

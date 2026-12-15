@@ -127,7 +127,7 @@ public SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, 
         if ((jexc != 0)) {
             break;
         }
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
         if ((jexc != 0)) {
             break;
         }
@@ -136,7 +136,7 @@ public SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, 
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc;
         jexc = 0;
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
         if ((jexc != 0)) {
             return 0;
         }
@@ -189,7 +189,7 @@ public SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, 
     return 0;
 }
 public SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this, p_stringArray) {
-    new l_stringArray, l_stringMaker, l_size, l_index, jfirst_N71858;
+    new l_stringArray, l_stringMaker, l_size, l_index, jfirst_N73413;
     l_stringArray = p_stringArray;
     l_stringMaker = StringMaker__new_0();
     if ((jexc != 0)) {
@@ -198,12 +198,12 @@ public SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this, p_stringArra
     l_size = jr_alen(l_stringArray);
     {
         l_index = 0;
-        jfirst_N71858 = 1;
+        jfirst_N73413 = 1;
         for (;;) {
-            if ((!jfirst_N71858)) {
+            if ((!jfirst_N73413)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N71858 = 0;
+            jfirst_N73413 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

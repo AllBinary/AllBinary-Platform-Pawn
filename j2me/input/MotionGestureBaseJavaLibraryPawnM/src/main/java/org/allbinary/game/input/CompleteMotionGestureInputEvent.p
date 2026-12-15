@@ -41,7 +41,7 @@ public CompleteMotionGestureInputEvent__init_2(this, p_name, p_motionGestureInpu
         return 0;
     }
     for (;;) {
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput);
         if ((jexc != 0)) {
             break;
         }

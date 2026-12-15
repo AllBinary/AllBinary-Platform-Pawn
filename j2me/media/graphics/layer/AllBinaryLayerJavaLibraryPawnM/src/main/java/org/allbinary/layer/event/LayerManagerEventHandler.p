@@ -69,8 +69,8 @@ public LayerManagerEventHandler__new_0() {
 public LayerManagerEventHandler__m_addListener_1__pO(this, p_layerManagerEventListener) {
     new l_layerManagerEventListener;
     l_layerManagerEventListener = p_layerManagerEventListener;
-    if ((!jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
+    if ((!jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
         if ((jexc != 0)) {
             return 0;
         }
@@ -93,11 +93,11 @@ public LayerManagerEventHandler__m_removeAllListeners_0(this) {
 public LayerManagerEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -120,7 +120,7 @@ public LayerManagerEventHandler__m_fireEvent_1__pO(this, p_eventObject) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -142,7 +142,7 @@ public LayerManagerEventHandler__m_fireEvent_1__pO(this, p_eventObject) {
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }
@@ -165,7 +165,7 @@ public LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this, p_eventObject) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -198,7 +198,7 @@ public LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this, p_eventObject) {
                 break;
             }
             l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
             if ((jexc != 0)) {
                 break;
             }
@@ -228,7 +228,7 @@ public LayerManagerEventHandler__m_process_2__pOO(this, p_eventObject, p_eventLi
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-    jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

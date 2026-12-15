@@ -42,7 +42,7 @@ public DemoGameMidletEvent__new_2(p_anyType, p_demoGameMidletState) {
 public DemoGameMidletEvent__m_init_1__pO(this, p_anyType) {
     new l_anyType;
     l_anyType = p_anyType;
-    jm_setSource_1__hO(this, l_anyType);
+    jm_setSource_1__hO__xAny(this, l_anyType);
     if ((jexc != 0)) {
         return 0;
     }

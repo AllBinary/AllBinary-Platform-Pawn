@@ -74,7 +74,7 @@ public AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this, p_image, p_
         else {
             l_scaledWidth = jr_d2i((jd2f(jr_fmul(l_scaleX, jd2f(jr_itof(l_width))))));
             l_scaledHeight = jr_d2i((jd2f(jr_fmul(l_scaleY, jd2f(jr_itof(l_height))))));
-            l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+            l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
             if ((jexc != 0)) {
                 return 0;
             }

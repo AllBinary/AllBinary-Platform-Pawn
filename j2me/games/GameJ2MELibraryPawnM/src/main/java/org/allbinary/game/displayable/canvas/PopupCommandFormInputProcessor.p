@@ -50,7 +50,7 @@ public PopupCommandFormInputProcessor__m_processInput_1__pI(this, p_key) {
 public PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent) {
     new l_motionGestureEvent;
     l_motionGestureEvent = p_motionGestureEvent;
-    CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
+    CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
     if ((jexc != 0)) {
         return 0;
     }

@@ -40,7 +40,7 @@ public MultitouchReleaseHelper__m_release_2__pOI(this, p_touchButtonInput, p_dev
     new l_touchButtonInput, l_deviceId, l_cancelTouchButtonInput, l_nextTouchButtonInput, l_gameKeyEvent, l_index, jfirst_N67291;
     l_touchButtonInput = p_touchButtonInput;
     l_deviceId = p_deviceId;
-    l_cancelTouchButtonInput = jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
+    l_cancelTouchButtonInput = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
     if ((jexc != 0)) {
         return 0;
     }
@@ -66,11 +66,11 @@ public MultitouchReleaseHelper__m_release_2__pOI(this, p_touchButtonInput, p_dev
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent);
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent);
                 if ((jexc != 0)) {
                     break;
                 }

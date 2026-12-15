@@ -57,7 +57,7 @@ public FullScreenUtil__m_initOnRun_2__pOO(this, p_fullScreenInterface, p_command
     l_fullScreenInterface = p_fullScreenInterface;
     l_commandListener = p_commandListener;
     if ((l_commandListener != 0)) {
-        jm_init_1__hO(this, l_fullScreenInterface);
+        jm_init_1__hO__xCanvas(this, l_fullScreenInterface);
         if ((jexc != 0)) {
             return 0;
         }

@@ -34,7 +34,7 @@ public ResolveCompleteMotionGestureListener__init_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
     if ((jexc != 0)) {
         return 0;
     }
@@ -82,12 +82,12 @@ public ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(th
             if ((jexc != 0)) {
                 break;
             }
-            if ((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1)) {
+            if ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1)) {
                 l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association);
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+                jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
                 if ((jexc != 0)) {
                     break;
                 }

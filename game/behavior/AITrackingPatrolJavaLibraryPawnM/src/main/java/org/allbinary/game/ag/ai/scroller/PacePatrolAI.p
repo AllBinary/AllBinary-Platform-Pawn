@@ -106,7 +106,7 @@ public PacePatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
     return 0;
 }
 public PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this) {
-    new l_directionFactory, l_ownerLayerInterface, l_direction, l_lastTrackingEvent, l_lastTrackingLayerInterface, l_directionCompositeInterface, l_size, l_index, jfirst_N79276, l_x, l_y, l_yDistance, l_xDistance, l_absXDistance, l_absYDistance;
+    new l_directionFactory, l_ownerLayerInterface, l_direction, l_lastTrackingEvent, l_lastTrackingLayerInterface, l_directionCompositeInterface, l_size, l_index, jfirst_N79412, l_x, l_y, l_yDistance, l_xDistance, l_absXDistance, l_absYDistance;
     l_directionFactory = DirectionFactory__s_getInstance_0();
     if ((jexc != 0)) {
         return 0;
@@ -125,12 +125,12 @@ public PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this) {
     }
     {
         l_index = 0;
-        jfirst_N79276 = 1;
+        jfirst_N79412 = 1;
         for (;;) {
-            if ((!jfirst_N79276)) {
+            if ((!jfirst_N79412)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N79276 = 0;
+            jfirst_N79412 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -210,7 +210,7 @@ public PacePatrolAI__m_onMovement_1__pO(this, p_trackingEvent) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
     if ((jexc != 0)) {
         return 0;
     }

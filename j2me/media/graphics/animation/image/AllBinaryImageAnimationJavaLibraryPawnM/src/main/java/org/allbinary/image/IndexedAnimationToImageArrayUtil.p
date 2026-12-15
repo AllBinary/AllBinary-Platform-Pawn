@@ -34,7 +34,7 @@ public IndexedAnimationToImageArrayUtil__new_0() {
     return 0;
 }
 public IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p_sequentialAnimationInterface) {
-    new l_width, l_height, l_sequentialAnimationInterface, l_size, l_imageArray, l_index, jfirst_N71234;
+    new l_width, l_height, l_sequentialAnimationInterface, l_size, l_imageArray, l_index, jfirst_N71261;
     IndexedAnimationToImageArrayUtil__clinit();
     l_width = p_width;
     l_height = p_height;
@@ -49,12 +49,12 @@ public IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height
     }
     {
         l_index = 0;
-        jfirst_N71234 = 1;
+        jfirst_N71261 = 1;
         for (;;) {
-            if ((!jfirst_N71234)) {
+            if ((!jfirst_N71261)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N71234 = 0;
+            jfirst_N71261 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -62,7 +62,7 @@ public IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height
             if ((jexc != 0)) {
                 break;
             }
-            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
             if ((jexc != 0)) {
                 break;
             }

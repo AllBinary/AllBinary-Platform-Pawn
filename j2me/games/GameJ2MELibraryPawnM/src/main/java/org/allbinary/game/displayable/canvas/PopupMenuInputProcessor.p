@@ -79,7 +79,7 @@ public PopupMenuInputProcessor__m_processInput_1__pI(this, p_key) {
     return 0;
 }
 public PopupMenuInputProcessor__m_processInputList_0(this) {
-    new l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N82819, l_e;
+    new l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N82909, l_e;
     for (;;) {
         l_motionInputsIndex = jm_processMotionInputs_0(this);
         if ((jexc != 0)) {
@@ -97,12 +97,12 @@ public PopupMenuInputProcessor__m_processInputList_0(this) {
         l_gameKeyEvent = 0;
         {
             l_index = 0;
-            jfirst_N82819 = 1;
+            jfirst_N82909 = 1;
             for (;;) {
-                if ((!jfirst_N82819)) {
+                if ((!jfirst_N82909)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N82819 = 0;
+                jfirst_N82909 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -162,7 +162,7 @@ public PopupMenuInputProcessor__m_processMotionInputs_0(this) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if ((jexc != 0)) {
             return 0;
         }

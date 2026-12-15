@@ -121,7 +121,7 @@ public UpKeyEventHandler__m_removeAllListeners_0(this) {
 public UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface, l_index, jfirst_N67640;
     l_eventListenerInterface = p_eventListenerInterface;
-    UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -136,7 +136,7 @@ public UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventList
             if ((!(l_index >= 0))) {
                 break;
             }
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if ((jexc != 0)) {
                 break;
             }
@@ -151,7 +151,7 @@ public UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventList
 public UpKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface, l_index, jfirst_N67872;
     l_eventListenerInterface = p_eventListenerInterface;
-    UpKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
+    UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -166,7 +166,7 @@ public UpKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
             if ((!(l_index >= 0))) {
                 break;
             }
-            jm_removeListener_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if ((jexc != 0)) {
                 break;
             }

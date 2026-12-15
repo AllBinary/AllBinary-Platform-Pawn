@@ -72,7 +72,7 @@ public PathAnimation__m_nextFrame_0(this) {
     return 0;
 }
 public PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
-    new l_graphics, l_x, l_y, l_waypointBehaviorBase, l_geographicMapCellHistory, l_list, l_size, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer, l_geographicMapCellPosition, l_nextPoint, l_point, l_start, l_index, jfirst_N76923;
+    new l_graphics, l_x, l_y, l_waypointBehaviorBase, l_geographicMapCellHistory, l_list, l_size, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer, l_geographicMapCellPosition, l_nextPoint, l_point, l_start, l_index, jfirst_N76938;
     new l_e;
     l_graphics = p_graphics;
     l_x = p_x;
@@ -111,12 +111,12 @@ public PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
                 l_start = ji((l_size - 2));
                 {
                     l_index = 0;
-                    jfirst_N76923 = 1;
+                    jfirst_N76938 = 1;
                     for (;;) {
-                        if ((!jfirst_N76923)) {
+                        if ((!jfirst_N76938)) {
                             l_index = ji((l_index + 1));
                         }
-                        jfirst_N76923 = 0;
+                        jfirst_N76938 = 0;
                         if ((!(l_index < ji((l_size - 1))))) {
                             break;
                         }
@@ -130,7 +130,7 @@ public PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
                                 break;
                             }
                         }
-                        else if (jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition)) {
+                        else if (jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) {
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this));
                             if ((jexc != 0)) {
                                 break;
@@ -166,7 +166,7 @@ public PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
                         if ((jexc != 0)) {
                             break;
                         }
-                        jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
+                        jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
                         if ((jexc != 0)) {
                             break;
                         }

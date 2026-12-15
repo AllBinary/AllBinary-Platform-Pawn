@@ -84,8 +84,8 @@ public BasicPlayer__m_close_0(this) {
 public BasicPlayer__m_addPlayerListener_1__pO(this, p_playerListener) {
     new l_playerListener;
     l_playerListener = p_playerListener;
-    if ((!jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener))) {
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    if ((!jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) {
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
         if ((jexc != 0)) {
             return 0;
         }
@@ -96,7 +96,7 @@ public BasicPlayer__m_addPlayerListener_1__pO(this, p_playerListener) {
 public BasicPlayer__m_removePlayerListener_1__pO(this, p_playerListener) {
     new l_playerListener;
     l_playerListener = p_playerListener;
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
     if ((jexc != 0)) {
         return 0;
     }

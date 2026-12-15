@@ -63,8 +63,8 @@ public PlayerQueue__m_add_1__pO(this, p_sound) {
     new l_sound, l_e;
     l_sound = p_sound;
     for (;;) {
-        if ((!jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) {
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+        if ((!jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) {
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound);
             if ((jexc != 0)) {
                 break;
             }

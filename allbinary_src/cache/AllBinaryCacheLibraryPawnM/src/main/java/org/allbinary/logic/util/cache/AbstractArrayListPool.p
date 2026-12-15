@@ -67,7 +67,7 @@ public AbstractArrayListPool__m_remove_1__pO(this, p_key) {
 public AbstractArrayListPool__m_add_1__pO(this, p_cacheableInterface) {
     new l_cacheableInterface;
     l_cacheableInterface = p_cacheableInterface;
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
     if ((jexc != 0)) {
         return 0;
     }

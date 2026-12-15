@@ -121,18 +121,18 @@ public OrderedIntArrayPermutationUtil__m_swap_3__pAII(this, p_data, p_a, p_b) {
     return 0;
 }
 public OrderedIntArrayPermutationUtil__m_factorial_1__pI(this, p_dataLength) {
-    new l_dataLength, l_temp, l_i, jfirst_N67704;
+    new l_dataLength, l_temp, l_i, jfirst_N67690;
     l_dataLength = p_dataLength;
     l_temp = 1;
     if ((l_dataLength > 1)) {
         {
             l_i = 1;
-            jfirst_N67704 = 1;
+            jfirst_N67690 = 1;
             for (;;) {
-                if ((!jfirst_N67704)) {
+                if ((!jfirst_N67690)) {
                     l_i = ji((l_i + 1));
                 }
-                jfirst_N67704 = 0;
+                jfirst_N67690 = 0;
                 if ((!(l_i <= l_dataLength))) {
                     break;
                 }
@@ -145,7 +145,7 @@ public OrderedIntArrayPermutationUtil__m_factorial_1__pI(this, p_dataLength) {
     return 0;
 }
 public OrderedIntArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_visitor) {
-    new l_data, l_visitor, l_iterations, l_count, jfirst_N67994;
+    new l_data, l_visitor, l_iterations, l_count, jfirst_N67980;
     l_data = p_data;
     l_visitor = p_visitor;
     l_iterations = jm_factorial_1__hI(this, jr_alen(l_data));
@@ -162,12 +162,12 @@ public OrderedIntArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_visitor
     }
     {
         l_count = 0;
-        jfirst_N67994 = 1;
+        jfirst_N67980 = 1;
         for (;;) {
-            if ((!jfirst_N67994)) {
+            if ((!jfirst_N67980)) {
                 l_count = (l_count + 1);
             }
-            jfirst_N67994 = 0;
+            jfirst_N67980 = 0;
             if ((!(l_count < (l_iterations - 1)))) {
                 break;
             }
@@ -192,7 +192,7 @@ public OrderedIntArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_visitor
     return 0;
 }
 public OrderedIntArrayPermutationUtil__s_main_1__pA(p_args) {
-    new l_args, l_TOTAL, l_data, l_i, jfirst_N68330, l_permutationVisitor, l_ORIGINAL_DATA_LABEL;
+    new l_args, l_TOTAL, l_data, l_i, jfirst_N68316, l_permutationVisitor, l_ORIGINAL_DATA_LABEL;
     OrderedIntArrayPermutationUtil__clinit();
     l_args = p_args;
     l_TOTAL = 3;
@@ -202,12 +202,12 @@ public OrderedIntArrayPermutationUtil__s_main_1__pA(p_args) {
     }
     {
         l_i = 0;
-        jfirst_N68330 = 1;
+        jfirst_N68316 = 1;
         for (;;) {
-            if ((!jfirst_N68330)) {
+            if ((!jfirst_N68316)) {
                 l_i = ji((l_i + 1));
             }
-            jfirst_N68330 = 0;
+            jfirst_N68316 = 0;
             if ((!(l_i < l_TOTAL))) {
                 break;
             }

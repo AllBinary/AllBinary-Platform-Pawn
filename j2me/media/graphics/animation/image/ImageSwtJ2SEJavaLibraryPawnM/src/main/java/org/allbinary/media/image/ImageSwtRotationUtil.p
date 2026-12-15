@@ -116,7 +116,7 @@ public ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this, p_originalSwtImage, p_
     l_newSwtImage = p_newSwtImage;
     l_gc = p_gc;
     l_totalAngle = p_totalAngle;
-    return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
     return 0;
     return 0;
 }
@@ -126,12 +126,12 @@ public ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this, p_bufferedImage
     l_newSwtImage = p_newSwtImage;
     l_gc = p_gc;
     l_totalAngle = p_totalAngle;
-    return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
     return 0;
     return 0;
 }
 public ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this, p_bufferedImage, p_numberOfFrames, p_totalAngle) {
-    new l_bufferedImage, l_numberOfFrames, l_totalAngle, l_bufferedImageArray, l_angle, l_size, l_index, jfirst_N76485;
+    new l_bufferedImage, l_numberOfFrames, l_totalAngle, l_bufferedImageArray, l_angle, l_size, l_index, jfirst_N76648;
     l_bufferedImage = p_bufferedImage;
     l_numberOfFrames = p_numberOfFrames;
     l_totalAngle = p_totalAngle;
@@ -143,17 +143,17 @@ public ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this, p_bufferedImage, p
     l_size = jr_alen(l_bufferedImageArray);
     {
         l_index = 0;
-        jfirst_N76485 = 1;
+        jfirst_N76648 = 1;
         for (;;) {
-            if ((!jfirst_N76485)) {
+            if ((!jfirst_N76648)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N76485 = 0;
+            jfirst_N76648 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
             l_angle = ji(((jidiv(l_totalAngle, l_size)) * l_index));
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle));
             if ((jexc != 0)) {
                 break;
             }
@@ -167,7 +167,7 @@ public ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this, p_bufferedImage, p
     return 0;
 }
 public ImageSwtRotationUtil__m_createSpriteImage_1__pA(this, p_bufferedImageArray) {
-    new l_bufferedImageArray, l_columns, l_rows, l_size, l_firstBufferedImage, l_imageData, l_bufferedImage, l_gc, l_columnIndex, l_rowIndex, l_nextBufferedImage, l_index, jfirst_N77475;
+    new l_bufferedImageArray, l_columns, l_rows, l_size, l_firstBufferedImage, l_imageData, l_bufferedImage, l_gc, l_columnIndex, l_rowIndex, l_nextBufferedImage, l_index, jfirst_N77638;
     l_bufferedImageArray = p_bufferedImageArray;
     l_columns = 9;
     l_rows = 0;
@@ -208,12 +208,12 @@ public ImageSwtRotationUtil__m_createSpriteImage_1__pA(this, p_bufferedImageArra
     l_nextBufferedImage = 0;
     {
         l_index = 0;
-        jfirst_N77475 = 1;
+        jfirst_N77638 = 1;
         for (;;) {
-            if ((!jfirst_N77475)) {
+            if ((!jfirst_N77638)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N77475 = 0;
+            jfirst_N77638 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

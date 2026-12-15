@@ -55,7 +55,7 @@ public WeaponLayer__init_8(this, p_name, p_remoteInfo, p_multiPlayerType, p_move
     }
     WeaponLayer__initFields(this);
     WeaponLayer__uset_initAnimationInterface(this, l_animationInterface);
-    jm_setAnimationInterface_1__hO(this, l_animationInterface);
+    jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -79,7 +79,7 @@ public WeaponLayer__new_8(p_name, p_remoteInfo, p_multiPlayerType, p_movement, p
 public WeaponLayer__m_setCollidableInferface_1__pO(this, p_collidableInferface) {
     new l_collidableInferface;
     l_collidableInferface = p_collidableInferface;
-    MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this, l_collidableInferface);
+    MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ public WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p_ot
     l_otherAngle = p_otherAngle;
     l_weaponProperties = p_weaponProperties;
     l_scoreable = p_scoreable;
-    jm_setWeaponPropertiesP_1__hO(this, l_weaponProperties);
+    jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this, l_weaponProperties);
     if ((jexc != 0)) {
         return 0;
     }
@@ -120,11 +120,11 @@ public WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p_ot
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface);
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface);
+    jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -357,7 +357,7 @@ public WeaponLayer__m_paint_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))));
+    jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))));
     if ((jexc != 0)) {
         return 0;
     }
@@ -371,7 +371,7 @@ public WeaponLayer__m_paintThreed_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))));
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))));
     if ((jexc != 0)) {
         return 0;
     }
@@ -426,7 +426,7 @@ public WeaponLayer__m_implmentsTickableInterface_0(this) {
 public WeaponLayer__m_set_1__pO(this, p_gl) {
     new l_gl;
     l_gl = p_gl;
-    jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this), l_gl);
+    jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl);
     if ((jexc != 0)) {
         return 0;
     }

@@ -137,13 +137,13 @@ public UnitWaypointBehavior__m_onWaypointEvent_1__pO(this, p_event) {
         return 0;
     }
     if (jm_isSelected_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))) {
-        jm_addWaypointFromUser_1__hO(this, l_advancedRTSGameLayer);
+        jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer);
         if ((jexc != 0)) {
             return 0;
         }
     }
     else if (jm_shouldAddWaypointFromBuilding_0(l_advancedRTSGameLayer)) {
-        jm_addWaypointFromBuilding_1__hO(this, l_advancedRTSGameLayer);
+        jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer);
         if ((jexc != 0)) {
             return 0;
         }
@@ -161,7 +161,7 @@ public UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(this, p_advancedRTS
     new l_advancedRTSGameLayer;
     l_advancedRTSGameLayer = p_advancedRTSGameLayer;
     if (((l_advancedRTSGameLayer == jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0())) || (jm_getParentLayer_0(l_advancedRTSGameLayer) == jm_getParentLayer_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))))) {
-        if ((!jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) {
+        if ((!jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) {
             jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_advancedRTSGameLayer);
             if ((jexc != 0)) {
                 return 0;
@@ -172,7 +172,7 @@ public UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(this, p_advancedRTS
                     return 0;
                 }
             }
-            jm_add_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
+            jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -194,7 +194,7 @@ public UnitWaypointBehavior__m_insertWaypoint_2__pIO(this, p_index, p_rtsLayer) 
     new l_index, l_rtsLayer;
     l_index = p_index;
     l_rtsLayer = p_rtsLayer;
-    if (jm_canInsertWaypoint_2__hIO(this, l_index, l_rtsLayer)) {
+    if (jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this, l_index, l_rtsLayer)) {
         jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_index, l_rtsLayer, jm_getName_0(this));
         if ((jexc != 0)) {
             return 0;
@@ -205,7 +205,7 @@ public UnitWaypointBehavior__m_insertWaypoint_2__pIO(this, p_index, p_rtsLayer) 
                 return 0;
             }
         }
-        jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
+        jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
         if ((jexc != 0)) {
             return 0;
         }
@@ -251,11 +251,11 @@ public UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(this, p_p
         return 0;
     }
     if ((l_size > 0)) {
-        l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_pathsList);
+        l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_pathsList);
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setGeographicMapCellHistoryPath_1__hO(this, l_geographicMapCellPositionBasicArrayList);
+        jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this, l_geographicMapCellPositionBasicArrayList);
         if ((jexc != 0)) {
             return 0;
         }
@@ -298,7 +298,7 @@ public UnitWaypointBehavior__m_canInsertWaypoint_2__pIO(this, p_index, p_rtsLaye
     l_rtsLayer = p_rtsLayer;
     if ((jm_size_0(UnitWaypointBehavior__uget_targetList(this)) > 4)) {
     }
-    else if (jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer)) {
+    else if (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer)) {
     }
     else {
         return 1;
@@ -325,21 +325,21 @@ public UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(this, p_buildingLayer)
     if ((jexc != 0)) {
         return 0;
     }
-    if (jm_contains_1__hO(l_list, l_geographicMapCellPosition)) {
+    if (jm_contains_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition)) {
         if (jm_insertWaypoint_2__hIO(this, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this))) {
             jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this));
             if ((jexc != 0)) {
                 return 0;
             }
-            jm_setCurrentTargetLayerInterface_1__hO(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this));
+            jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this));
             if ((jexc != 0)) {
                 return 0;
             }
-            l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO(l_buildingLayer, l_geographicMapCellPosition);
+            l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(l_buildingLayer, l_geographicMapCellPosition);
             if ((jexc != 0)) {
                 return 0;
             }
-            jm_setClosestGeographicMapCellHistory_1__hO(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList);
+            jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList);
             if ((jexc != 0)) {
                 return 0;
             }

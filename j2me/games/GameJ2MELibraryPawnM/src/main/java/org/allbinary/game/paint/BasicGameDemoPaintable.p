@@ -77,7 +77,7 @@ public BasicGameDemoPaintable__m_setState_1__pI(this, p_state) {
 public BasicGameDemoPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics);
+    jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

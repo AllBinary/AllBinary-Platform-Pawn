@@ -35,7 +35,7 @@ public LineAnimation__init_1(this, p_basicColor) {
         return 0;
     }
     LineAnimation__initFields(this);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }
@@ -135,7 +135,7 @@ public LineAnimation__m_getBasicColorP_0(this) {
 public LineAnimation__m_setBasicColorP_1__pO(this, p_basicColor) {
     new l_basicColor;
     l_basicColor = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }

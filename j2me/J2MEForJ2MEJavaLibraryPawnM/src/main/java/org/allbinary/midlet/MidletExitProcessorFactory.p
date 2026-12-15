@@ -55,7 +55,7 @@ public MidletExitProcessorFactory__s_getInstance_0() {
 public MidletExitProcessorFactory__m_getExitInstance_1__pO(this, p_midlet) {
     new l_midlet;
     l_midlet = p_midlet;
-    if ((AppletUtil__s_isAppletLoader_1__hO(l_midlet) || J2MEUtil__s_isJ2ME_0())) {
+    if ((AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet) || J2MEUtil__s_isJ2ME_0())) {
         return Processor__s_getInstance_0();
     }
     else {

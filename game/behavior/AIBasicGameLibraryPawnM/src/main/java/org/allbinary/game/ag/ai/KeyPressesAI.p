@@ -20,7 +20,7 @@ public KeyPressesAI__initFields(this) {
     return 0;
 }
 public KeyPressesAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput) {
-    new l_hashtable, l_ownerLayerInterface, l_gameInput, l_objectArray, l_size, l_index, jfirst_N71134;
+    new l_hashtable, l_ownerLayerInterface, l_gameInput, l_objectArray, l_size, l_index, jfirst_N71192;
     l_hashtable = p_hashtable;
     l_ownerLayerInterface = p_ownerLayerInterface;
     l_gameInput = p_gameInput;
@@ -33,23 +33,23 @@ public KeyPressesAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInpu
     if ((jexc != 0)) {
         return 0;
     }
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     if ((jexc != 0)) {
         return 0;
     }
     l_size = jr_alen(l_objectArray);
     {
         l_index = 0;
-        jfirst_N71134 = 1;
+        jfirst_N71192 = 1;
         for (;;) {
-            if ((!jfirst_N71134)) {
+            if ((!jfirst_N71192)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N71134 = 0;
+            jfirst_N71192 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
-            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)));
+            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)));
             if ((jexc != 0)) {
                 break;
             }
@@ -73,17 +73,17 @@ public KeyPressesAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput) {
     return 0;
 }
 public KeyPressesAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
-    new l_allBinaryLayerManager, l_index, jfirst_N71417;
+    new l_allBinaryLayerManager, l_index, jfirst_N71475;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     if (KeyPressesAI__uget_on(this)) {
         {
             l_index = 0;
-            jfirst_N71417 = 1;
+            jfirst_N71475 = 1;
             for (;;) {
-                if ((!jfirst_N71417)) {
+                if ((!jfirst_N71475)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N71417 = 0;
+                jfirst_N71475 = 0;
                 if ((!(l_index < jr_alen(KeyPressesAI__uget_keys(this))))) {
                     break;
                 }

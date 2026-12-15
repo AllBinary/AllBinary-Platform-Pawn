@@ -61,11 +61,11 @@ public BuildingLayer__init_17(this, p_remoteInfo, p_buildingPropertiesFactory, p
         return 0;
     }
     BuildingLayer__initFields(this);
-    jm_setCollidableInferface_1__hO(this, CollidableRTSBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this, CollidableRTSBehavior__new_1(1));
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()));
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()));
     if ((jexc != 0)) {
         return 0;
     }
@@ -135,7 +135,7 @@ public BuildingLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterface) {
     else {
         BuildingLayer__uset_local(this, 0);
     }
-    AdvancedRTSGameLayer__m_initVisibility_1__hO(this, l_rtsPlayerLayerInterface);
+    AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -145,7 +145,7 @@ public BuildingLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterface) {
 public BuildingLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface) {
     new l_rtsPlayerLayerInterface;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface);
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -248,7 +248,7 @@ public BuildingLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager) {
         }
     }
     else {
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         if ((jexc != 0)) {
             return 0;
         }
@@ -376,7 +376,7 @@ public BuildingLayer__m_setEfficiency_1__pI(this, p_efficiency) {
     return 0;
 }
 public BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this) {
-    new l_occupyList, l_surroundList, l_NO_DIRECTION, l_geographicMapDirectionUtil, l_pathsList, l_occupyGeographicMapCellPosition, l_surroundGeographicMapCellPosition, l_list, l_index2, jfirst_N90315, l_index, jfirst_N90408;
+    new l_occupyList, l_surroundList, l_NO_DIRECTION, l_geographicMapDirectionUtil, l_pathsList, l_occupyGeographicMapCellPosition, l_surroundGeographicMapCellPosition, l_list, l_index2, jfirst_N91561, l_index, jfirst_N91654;
     l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this));
     if ((jexc != 0)) {
         return 0;
@@ -399,12 +399,12 @@ public BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this) {
     l_list = 0;
     {
         l_index2 = ji((jm_size_0(l_occupyList) - 1));
-        jfirst_N90315 = 1;
+        jfirst_N91561 = 1;
         for (;;) {
-            if ((!jfirst_N90315)) {
+            if ((!jfirst_N91561)) {
                 l_index2 = ji((l_index2 - 1));
             }
-            jfirst_N90315 = 0;
+            jfirst_N91561 = 0;
             if ((!(l_index2 >= 0))) {
                 break;
             }
@@ -418,12 +418,12 @@ public BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this) {
             }
             {
                 l_index = ji((jm_size_0(l_surroundList) - 1));
-                jfirst_N90408 = 1;
+                jfirst_N91654 = 1;
                 for (;;) {
-                    if ((!jfirst_N90408)) {
+                    if ((!jfirst_N91654)) {
                         l_index = ji((l_index - 1));
                     }
-                    jfirst_N90408 = 0;
+                    jfirst_N91654 = 0;
                     if ((!(l_index >= 0))) {
                         break;
                     }
@@ -431,16 +431,16 @@ public BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this) {
                     if ((jexc != 0)) {
                         break;
                     }
-                    if ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION)) {
+                    if ((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION)) {
                         l_list = BasicArrayListS__new_1(1);
                         if ((jexc != 0)) {
                             break;
                         }
-                        jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition);
+                        jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition);
                         if ((jexc != 0)) {
                             break;
                         }
-                        jm_add_1__hO(l_pathsList, l_list);
+                        jm_add_1__hO__xBasicArrayList(l_pathsList, l_list);
                         if ((jexc != 0)) {
                             break;
                         }
@@ -450,7 +450,7 @@ public BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList);
+            jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList);
             if ((jexc != 0)) {
                 break;
             }
@@ -465,7 +465,7 @@ public BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this) {
 public BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geographicMapCellPosition) {
     new l_geographicMapCellPosition, l_pathsList;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    l_pathsList = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition);
+    l_pathsList = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition);
     if ((jexc != 0)) {
         return 0;
     }
@@ -487,15 +487,15 @@ public BuildingLayer__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
     if (jm_isVisible_0(this)) {
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics);
         if ((jexc != 0)) {
             return 0;
         }
-        jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
         if ((jexc != 0)) {
             return 0;
         }
-        jm_paint_1__hO(BuildingLayer__uget_healthBar(this), l_graphics);
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this), l_graphics);
         if ((jexc != 0)) {
             return 0;
         }
@@ -538,7 +538,7 @@ public BuildingLayer__m_addVisibility_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
     if ((jexc != 0)) {
         return 0;
     }
@@ -546,7 +546,7 @@ public BuildingLayer__m_addVisibility_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
     if ((jexc != 0)) {
         return 0;
     }
@@ -559,7 +559,7 @@ public BuildingLayer__m_removeVisibility_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
     if ((jexc != 0)) {
         return 0;
     }
@@ -567,7 +567,7 @@ public BuildingLayer__m_removeVisibility_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
     if ((jexc != 0)) {
         return 0;
     }

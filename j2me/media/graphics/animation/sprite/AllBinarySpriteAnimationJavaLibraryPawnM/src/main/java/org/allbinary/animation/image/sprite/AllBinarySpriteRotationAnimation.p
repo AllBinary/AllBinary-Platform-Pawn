@@ -69,11 +69,11 @@ public AllBinarySpriteRotationAnimation__m_previousRotation_0(this) {
 public AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction) {
     new l_direction, l_angle;
     l_direction = p_direction;
-    l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
+    l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc != 0)) {
         return 0;
     }
@@ -83,7 +83,7 @@ public AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this, p_dir
 public AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this, p_angle) {
     new l_angle;
     l_angle = p_angle;
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc != 0)) {
         return 0;
     }

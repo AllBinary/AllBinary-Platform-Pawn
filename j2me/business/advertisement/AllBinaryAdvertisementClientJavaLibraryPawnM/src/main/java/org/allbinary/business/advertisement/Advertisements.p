@@ -49,8 +49,8 @@ public Advertisements__new_0() {
 public Advertisements__m_addPage_1__pO(this, p_advertisementProcessorInterface) {
     new l_advertisementProcessorInterface;
     l_advertisementProcessorInterface = p_advertisementProcessorInterface;
-    if ((!jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) {
-        jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
+    if ((!jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) {
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
         if ((jexc != 0)) {
             return 0;
         }
@@ -135,8 +135,8 @@ public Advertisements__m_stopAllPage_0(this) {
 public Advertisements__m_addBanner_1__pO(this, p_advertisementProcessorInterface) {
     new l_advertisementProcessorInterface;
     l_advertisementProcessorInterface = p_advertisementProcessorInterface;
-    if ((!jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) {
-        jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
+    if ((!jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) {
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
         if ((jexc != 0)) {
             return 0;
         }

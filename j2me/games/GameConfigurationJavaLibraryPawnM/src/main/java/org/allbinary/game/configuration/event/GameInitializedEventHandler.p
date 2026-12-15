@@ -58,7 +58,7 @@ public GameInitializedEventHandler__m_process_2__pOO(this, p_eventObject, p_even
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_gameInitializedListenerInterface = (l_eventListenerInterface);
-    jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject);
+    jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

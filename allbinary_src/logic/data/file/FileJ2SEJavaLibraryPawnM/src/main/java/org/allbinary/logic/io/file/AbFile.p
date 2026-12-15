@@ -214,7 +214,7 @@ public AbFile__m_list_0(this) {
 public AbFile__m_listWithFilter_1__pO(this, p_filter) {
     new l_filter;
     l_filter = p_filter;
-    return jm_list_1__hO(AbFile__uget_file(this), l_filter);
+    return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     return 0;
     return 0;
 }
@@ -226,14 +226,14 @@ public AbFile__m_listFiles_0(this) {
 public AbFile__m_listFilesFileNameFilter_1__pO(this, p_filter) {
     new l_filter;
     l_filter = p_filter;
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+    return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     return 0;
     return 0;
 }
 public AbFile__m_listFilesFileFilter_1__pO(this, p_filter) {
     new l_filter;
     l_filter = p_filter;
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+    return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter);
     return 0;
     return 0;
 }
@@ -334,7 +334,7 @@ public AbFile__m_getUsableSpace_0(this) {
 public AbFile__m_compareTo_1__pO(this, p_pathname) {
     new l_pathname;
     l_pathname = p_pathname;
-    return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
+    return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
     return 0;
     return 0;
 }

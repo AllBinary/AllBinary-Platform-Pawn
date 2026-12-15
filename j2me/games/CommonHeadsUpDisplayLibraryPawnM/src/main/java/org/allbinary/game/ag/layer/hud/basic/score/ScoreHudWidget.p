@@ -62,7 +62,7 @@ public ScoreHudWidget__m_updateMeasurement_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

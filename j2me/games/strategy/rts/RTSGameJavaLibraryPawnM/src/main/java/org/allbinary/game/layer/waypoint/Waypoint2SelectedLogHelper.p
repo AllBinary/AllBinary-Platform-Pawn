@@ -145,7 +145,7 @@ public Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(this, p_as
     l_anotherTargetDistance = p_anotherTargetDistance;
     l_isShorterThanCurrentTargetDistance = p_isShorterThanCurrentTargetDistance;
     l_isCurrentTargetDestroyed = p_isCurrentTargetDestroyed;
-    if ((jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase) && jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))) {
+    if ((jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase) && jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))) {
         l_stringBuffer = StringMaker__new_0();
         if ((jexc != 0)) {
             return 0;
@@ -502,7 +502,7 @@ public Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this, p_
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition));
     if ((jexc != 0)) {
         return 0;
     }
@@ -702,7 +702,7 @@ public Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(this, p_associat
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list));
     if ((jexc != 0)) {
         return 0;
     }

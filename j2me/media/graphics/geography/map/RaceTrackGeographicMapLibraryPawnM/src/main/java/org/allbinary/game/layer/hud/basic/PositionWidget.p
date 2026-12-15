@@ -65,7 +65,7 @@ public PositionWidget__m_set_1__pI(this, p_position) {
 public PositionWidget__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this));
     if ((jexc != 0)) {
         return 0;
     }

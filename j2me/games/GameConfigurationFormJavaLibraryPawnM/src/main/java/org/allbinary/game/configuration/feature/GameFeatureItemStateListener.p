@@ -95,8 +95,8 @@ public GameFeatureItemStateListener__s_add_1__pO(p_gameFeature) {
     new l_gameFeature;
     GameFeatureItemStateListener__clinit();
     l_gameFeature = p_gameFeature;
-    if ((!jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) {
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
+    if ((!jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) {
+        jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
         if ((jexc != 0)) {
             return 0;
         }
@@ -128,13 +128,13 @@ public GameFeatureItemStateListener__m_itemStateChanged_1__pO(this, p_item) {
                 break;
             }
             if (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) {
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item);
                 if ((jexc != 0)) {
                     break;
                 }
             }
             else {
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item);
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item);
                 if ((jexc != 0)) {
                     break;
                 }

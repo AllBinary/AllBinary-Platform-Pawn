@@ -107,7 +107,7 @@ public AbFileSystem__m_readAsString_1__pS(this, p_fileName) {
     return 0;
 }
 public AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes) {
-    new l_fileName, l_bytes, l_closeable, l_idFile, l_size, l_e, jsave_N70595;
+    new l_fileName, l_bytes, l_closeable, l_idFile, l_size, l_e, jsave_N70581;
     l_fileName = p_fileName;
     l_bytes = p_bytes;
     l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
@@ -138,14 +138,14 @@ public AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes) {
         }
     }
     {
-        jsave_N70595 = jexc;
+        jsave_N70581 = jexc;
         jexc = 0;
-        jm_close_1__hO(this, l_closeable);
+        jm_close_1__hO__xAny(this, l_closeable);
         if ((jexc != 0)) {
             return 0;
         }
         if ((jexc == 0)) {
-            jexc = jsave_N70595;
+            jexc = jsave_N70581;
         }
     }
     if ((jexc != 0)) {

@@ -102,11 +102,11 @@ public RotationAnimation__m_setFrame_1__pI(this, p_index) {
 public RotationAnimation__m_setFrameByDirection_1__pO(this, p_direction) {
     new l_direction, l_angle;
     l_direction = p_direction;
-    l_angle = jm_getFrameAngle_1__hO(RotationAnimation__uget_directionUtil(this), l_direction);
+    l_angle = jm_getFrameAngle_1__hO__xDirection(RotationAnimation__uget_directionUtil(this), l_direction);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc != 0)) {
         return 0;
     }
@@ -116,7 +116,7 @@ public RotationAnimation__m_setFrameByDirection_1__pO(this, p_direction) {
 public RotationAnimation__m_setFrameToAngle_1__pO(this, p_angle) {
     new l_angle;
     l_angle = p_angle;
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc != 0)) {
         return 0;
     }

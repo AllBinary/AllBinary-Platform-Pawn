@@ -71,7 +71,7 @@ public AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width, 
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0);
     if ((jexc != 0)) {
         return 0;
     }
@@ -96,7 +96,7 @@ public AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_heigh
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0);
     if ((jexc != 0)) {
         return 0;
     }

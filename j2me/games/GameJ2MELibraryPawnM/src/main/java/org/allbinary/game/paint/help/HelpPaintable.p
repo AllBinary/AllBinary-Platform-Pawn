@@ -123,7 +123,7 @@ public HelpPaintable__m_setInputInfoP_1__pA(this, p_inputInfo) {
 public HelpPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics, l_halfWidth, l_size, l_index, jfirst_N71179;
     l_graphics = p_graphics;
-    jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

@@ -131,7 +131,7 @@ public ApplicationConfiguration__m_update_1__pO(this, p_gameFeature) {
         if ((jexc != 0)) {
             return 0;
         }
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((!jm_isFullscreen_0(this))) {
                 jm_setFullscreen_1__hZ(this, 1);
                 if ((jexc != 0)) {

@@ -164,7 +164,7 @@ public BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographicMa
                         if ((jexc != 0)) {
                             break;
                         }
-                        jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
+                        jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
                         if ((jexc != 0)) {
                             break;
                         }

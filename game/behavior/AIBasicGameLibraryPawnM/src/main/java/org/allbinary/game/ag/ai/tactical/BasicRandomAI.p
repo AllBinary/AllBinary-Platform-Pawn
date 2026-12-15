@@ -55,7 +55,7 @@ public BasicRandomAI__new_4(p_ownerLayerInterface, p_gameInput, p_inputProbabili
     return 0;
 }
 public BasicRandomAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
-    new l_allBinaryLayerManager, l_repeat, l_repeatLikelyhoodIntegerArray, l_likelyhoodIntegerArray, l_size, l_likelyhoodIntegerKeyArray, l_index, jfirst_N78216, l_key;
+    new l_allBinaryLayerManager, l_repeat, l_repeatLikelyhoodIntegerArray, l_likelyhoodIntegerArray, l_size, l_likelyhoodIntegerKeyArray, l_index, jfirst_N78309, l_key;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     if (jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
         BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
@@ -83,12 +83,12 @@ public BasicRandomAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
             l_likelyhoodIntegerKeyArray = 0;
             {
                 l_index = 0;
-                jfirst_N78216 = 1;
+                jfirst_N78309 = 1;
                 for (;;) {
-                    if ((!jfirst_N78216)) {
+                    if ((!jfirst_N78309)) {
                         l_index = ji((l_index + 1));
                     }
-                    jfirst_N78216 = 0;
+                    jfirst_N78309 = 0;
                     if ((!(l_index < l_size))) {
                         break;
                     }

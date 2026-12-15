@@ -87,7 +87,7 @@ public LogUtil__m_putL_1__pO(this, p_log) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+    jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
     if ((jexc != 0)) {
         return 0;
     }
@@ -126,7 +126,7 @@ public LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName
             return 0;
         }
     }
-    l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
     if ((jexc != 0)) {
         return 0;
     }

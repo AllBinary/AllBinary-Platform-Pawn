@@ -104,7 +104,7 @@ public HighScoreUtil__m_update_1__pS(this, p_name) {
     return 0;
 }
 public HighScoreUtil__m_saveHighScore_0(this) {
-    new l_size, l_highScores, l_highScoresAsString, l_index, jfirst_N80081;
+    new l_size, l_highScores, l_highScoresAsString, l_index, jfirst_N80167;
     jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jr_lit(jls_8190d211cf39cdd4)));
     if ((jexc != 0)) {
         return 0;
@@ -125,12 +125,12 @@ public HighScoreUtil__m_saveHighScore_0(this) {
     l_highScoresAsString = 0;
     {
         l_index = 0;
-        jfirst_N80081 = 1;
+        jfirst_N80167 = 1;
         for (;;) {
-            if ((!jfirst_N80081)) {
+            if ((!jfirst_N80167)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N80081 = 0;
+            jfirst_N80167 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

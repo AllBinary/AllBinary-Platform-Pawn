@@ -37,7 +37,7 @@ public CompositeSound__new_1(p_resource) {
     return 0;
 }
 public CompositeSound__m_init_0(this) {
-    jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
+    jm_setPlayerP_1__hO__xPlayerComposite(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
     if ((jexc != 0)) {
         return 0;
     }

@@ -50,7 +50,7 @@ public RTSLayerInfoPaintable__m_update_0(this) {
 public RTSLayerInfoPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

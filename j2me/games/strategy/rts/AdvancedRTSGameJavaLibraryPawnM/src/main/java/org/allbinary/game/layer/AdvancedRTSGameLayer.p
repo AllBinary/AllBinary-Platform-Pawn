@@ -70,14 +70,14 @@ public AdvancedRTSGameLayer__init_18(this, p_remoteInfo, p_parentLayer, p_advanc
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0());
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0());
     if ((jexc != 0)) {
         return 0;
     }
     AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties));
     AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties));
     AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties));
-    jm_setParentLayer_1__hO(this, l_parentLayer);
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer);
     if ((jexc != 0)) {
         return 0;
     }
@@ -98,7 +98,7 @@ public AdvancedRTSGameLayer__new_18(p_remoteInfo, p_parentLayer, p_advancedRTSPr
 public AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface) {
     new l_geographicMapInterface;
     l_geographicMapInterface = p_geographicMapInterface;
-    RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -131,11 +131,11 @@ public AdvancedRTSGameLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterf
 public AdvancedRTSGameLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface) {
     new l_rtsPlayerLayerInterface;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
-    RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface);
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface);
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -241,7 +241,7 @@ public AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_ce
     if ((jexc != 0)) {
         return 0;
     }
-    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition);
+    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition);
     if ((jexc != 0)) {
         return 0;
     }
@@ -399,7 +399,7 @@ public AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(thi
     if ((jexc != 0)) {
         return 0;
     }
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
     if ((jexc != 0)) {
         return 0;
     }

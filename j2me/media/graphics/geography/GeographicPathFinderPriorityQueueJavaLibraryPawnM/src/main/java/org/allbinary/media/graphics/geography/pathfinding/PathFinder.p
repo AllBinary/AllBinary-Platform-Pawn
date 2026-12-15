@@ -138,7 +138,7 @@ public PathFinder__m_searchTotalPath_3__pOOI(this, p_startPathFindingNodeList, p
     l_endPathFindingNodeList = p_endPathFindingNodeList;
     l_totalPaths = p_totalPaths;
     for (;;) {
-        return jm_search_2__hOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0));
+        return jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0));
         break;
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
@@ -170,13 +170,13 @@ public PathFinder__m_searchTotalPathN_4__pOOIO(this, p_startPathFindingNodeList,
         jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1)));
     }
     else if ((jgetf_step(l_multipassState) == 1)) {
-        jm_searchStart_3__hOOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState);
+        jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState);
         if ((jexc != 0)) {
             return 0;
         }
     }
     else if ((jgetf_step(l_multipassState) == 2)) {
-        return jm_searchN_3__hOOO(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState);
+        return jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState);
     }
     return jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this));
     return 0;
@@ -194,7 +194,7 @@ public PathFinder__m_search_2__pOO(this, p_startPathFindingNode, p_endPathFindin
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(l_pathList, l_list);
+    jm_add_1__hO__xBasicArrayList(l_pathList, l_list);
     if ((jexc != 0)) {
         return 0;
     }
@@ -230,7 +230,7 @@ public PathFinder__m_searchN_3__pOOO(this, p_startPathFindingNode, p_endPathFind
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(l_pathList, l_list);
+    jm_add_1__hO__xBasicArrayList(l_pathList, l_list);
     if ((jexc != 0)) {
         return 0;
     }
@@ -314,7 +314,7 @@ public PathFinder__m_findPath_2__pOO(this, p_start, p_target) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_startNode);
+    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_startNode);
     if ((jexc != 0)) {
         return 0;
     }
@@ -342,12 +342,12 @@ public PathFinder__m_findPath_2__pOO(this, p_start, p_target) {
         if ((jexc != 0)) {
             break;
         }
-        jm_add_1__hO(PathFinder__uget_closedSet(this), l_current);
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_current);
         if ((jexc != 0)) {
             break;
         }
-        if (jm_equals_1__hO(l_current, l_targetNode)) {
-            return jm_extractPath_2__hOO(this, l_start, l_current);
+        if (jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) {
+            return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current);
         }
         l_neighbor = 0;
         l_neighborInfo = 0;
@@ -379,17 +379,17 @@ public PathFinder__m_findPath_2__pOO(this, p_start, p_target) {
                             if ((jexc != 0)) {
                                 break;
                             }
-                            if (jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor)) {
+                            if (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) {
                                 continue;
                             }
                             l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor);
                             l_calculatedCost = ((jgetf_costToEndP(l_neighborInfo) + jgetf_costFromStartP(l_neighborInfo)) + jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)));
-                            if (((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) || (!jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
+                            if (((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) || (!jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
                                 jsetf_totalCostP(l_neighborInfo, l_calculatedCost);
                                 jsetf_parent(l_neighbor, l_current);
-                                if ((!jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor))) {
+                                if ((!jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))) {
                                     if (jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) {
-                                        jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor);
+                                        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor);
                                         if ((jexc != 0)) {
                                             break;
                                         }
@@ -492,7 +492,7 @@ public PathFinder__m_findPathStart_3__pOOO(this, p_start, p_target, p_multipassS
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_startNode);
+    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_startNode);
     if ((jexc != 0)) {
         return 0;
     }
@@ -531,12 +531,12 @@ public PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassSta
         if ((jexc != 0)) {
             break;
         }
-        jm_add_1__hO(PathFinder__uget_closedSet(this), l_current);
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_current);
         if ((jexc != 0)) {
             break;
         }
-        if (jm_equals_1__hO(l_current, l_targetNode)) {
-            return jm_extractPath_2__hOO(this, l_start, l_current);
+        if (jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) {
+            return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current);
         }
         l_neighbor = 0;
         l_neighborInfo = 0;
@@ -568,17 +568,17 @@ public PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassSta
                             if ((jexc != 0)) {
                                 break;
                             }
-                            if (jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor)) {
+                            if (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) {
                                 continue;
                             }
                             l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor);
                             l_calculatedCost = ((jgetf_costToEndP(l_neighborInfo) + jgetf_costFromStartP(l_neighborInfo)) + jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)));
-                            if (((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) || (!jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
+                            if (((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)) || (!jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))) {
                                 jsetf_totalCostP(l_neighborInfo, l_calculatedCost);
                                 jsetf_parent(l_neighbor, l_current);
-                                if ((!jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor))) {
+                                if ((!jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))) {
                                     if (jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) {
-                                        jm_add_1__hO(PathFinder__uget_openPriorityQueue(this), l_neighbor);
+                                        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor);
                                         if ((jexc != 0)) {
                                             break;
                                         }
@@ -629,11 +629,11 @@ public PathFinder__m_extractPath_2__pOO(this, p_start, p_current) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(l_path, l_start);
+    jm_add_1__hO__xGeographicMapCellPosition(l_path, l_start);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_reverse_1__hO(PathFinder__uget_basicArrayListUtil(this), l_path);
+    jm_reverse_1__hO__xBasicArrayList(PathFinder__uget_basicArrayListUtil(this), l_path);
     if ((jexc != 0)) {
         return 0;
     }

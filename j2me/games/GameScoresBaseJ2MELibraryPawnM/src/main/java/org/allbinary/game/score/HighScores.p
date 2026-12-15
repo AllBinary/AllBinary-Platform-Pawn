@@ -75,7 +75,7 @@ public HighScores__m_getTotal_0(this) {
 public HighScores__m_addHighScore_1__pO(this, p_newHighScore) {
     new l_newHighScore;
     l_newHighScore = p_newHighScore;
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
     if ((jexc != 0)) {
         return 0;
     }

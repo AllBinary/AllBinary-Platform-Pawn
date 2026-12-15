@@ -36,7 +36,7 @@ public GameInputMapping__init_2(this, p_name, p_gameKey) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setGameKey_1__hO(this, l_gameKey);
+    jm_setGameKey_1__hO__xGameKey(this, l_gameKey);
     if ((jexc != 0)) {
         return 0;
     }

@@ -87,7 +87,7 @@ public ImageScaleUtil__m_createImage2_7__pOODDDDZ(this, p_imageCache, p_original
     l_scaleNominatorY = p_scaleNominatorY;
     l_scaleDenominatorY = p_scaleDenominatorY;
     l_cached = p_cached;
-    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
     return 0;
     return 0;
 }
@@ -118,7 +118,7 @@ public ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this, p_imageCache, p_origina
     }
     l_scaleX = jd2f(jr_fdiv(l_scaleNominatorX, l_scaleDenominatorX));
     l_scaleY = jd2f(jr_fdiv(l_scaleNominatorY, l_scaleDenominatorY));
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jr_fmul(l_scaleX, jd2f(jr_itof(l_width)))))), jr_d2i((jd2f(jr_fmul(l_scaleY, jd2f(jr_itof(l_height)))))), l_mutable);
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jr_fmul(l_scaleX, jd2f(jr_itof(l_width)))))), jr_d2i((jd2f(jr_fmul(l_scaleY, jd2f(jr_itof(l_height)))))), l_mutable);
     if ((jexc != 0)) {
         return 0;
     }
@@ -162,7 +162,7 @@ public ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this, p_originalImage, p_originalIm
     if ((jexc != 0)) {
         return 0;
     }
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jr_fmul(l_scaleX, jd2f(jr_itof(l_width)))))), jr_d2i((jd2f(jr_fmul(l_scaleY, jd2f(jr_itof(l_height)))))), l_mutable);
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jr_fmul(l_scaleX, jd2f(jr_itof(l_width)))))), jr_d2i((jd2f(jr_fmul(l_scaleY, jd2f(jr_itof(l_height)))))), l_mutable);
     if ((jexc != 0)) {
         return 0;
     }

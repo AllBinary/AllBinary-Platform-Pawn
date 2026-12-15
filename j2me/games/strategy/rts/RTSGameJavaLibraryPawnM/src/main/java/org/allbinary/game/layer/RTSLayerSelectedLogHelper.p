@@ -97,7 +97,7 @@ public RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(th
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_pathsList));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_pathsList));
     if ((jexc != 0)) {
         return 0;
     }
@@ -127,7 +127,7 @@ public RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(this, p_associatedAdvanced
     if ((jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition));
     if ((jexc != 0)) {
         return 0;
     }
@@ -393,7 +393,8 @@ public RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(this, p_associatedAdvance
         return 0;
     }
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0(
-            ))), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(jr_lit(jls_940613ce9b30cca8))), jm_toString_1__hO(l_stringUtil, l_pathList))), this, jr_str(jr_lit(jls_eecdda2b12958550)));
+            ))), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGeographicMapCellPosition(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(jr_lit(jls_940613ce9b30cca8))), jm_toString_1__hO__xBasicArrayList(l_stringUtil, l_pathList))), 
+            this, jr_str(jr_lit(jls_eecdda2b12958550)));
     if ((jexc != 0)) {
         return 0;
     }

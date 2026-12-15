@@ -92,7 +92,7 @@ public BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y) {
                 }
             }
             else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -178,13 +178,13 @@ public BasicGraphicsPipeline__m_rotate_1__pI(this, p_angle) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_add_1__hO(l_newBasicArrayList, l_point);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
                 if ((jexc != 0)) {
                     break;
                 }
             }
             else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -250,13 +250,13 @@ public BasicGraphicsPipeline__m_mirror_1__pI(this, p_width) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_add_1__hO(l_newBasicArrayList, l_point);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
                 if ((jexc != 0)) {
                     break;
                 }
             }
             else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if ((jexc != 0)) {
                     break;
                 }

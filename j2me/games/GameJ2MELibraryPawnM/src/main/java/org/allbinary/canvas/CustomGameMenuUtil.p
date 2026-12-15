@@ -41,7 +41,7 @@ public CustomGameMenuUtil__s_add_1__pO(p_canvas) {
     if ((jexc != 0)) {
         return 0;
     }
-    if (AppletUtil__s_isAppletLoader_1__hO(l_canvas)) {
+    if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) {
     }
     else if (J2MEUtil__s_isHTML_0()) {
     }

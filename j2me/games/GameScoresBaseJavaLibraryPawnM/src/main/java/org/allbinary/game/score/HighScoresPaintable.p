@@ -87,7 +87,7 @@ public HighScoresPaintable__m_onEvent_1__pO(this, p_eventObject) {
 public HighScoresPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics, l_width, l_height, l_heading, l_topScoresWidth, l_charHeight, l_columnTwoHeading, l_columnTwoHeadingWidth, l_index, l_largestSecondColumnWidth, l_list, l_size, l_vectorIndex, l_highScore, l_nextScoreWidth;
     l_graphics = p_graphics;
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

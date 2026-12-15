@@ -81,7 +81,7 @@ public ThreadObjectUtil__m_waitObjectFor_2__pOL(this, p_anyType, p_delay) {
     new l_anyType, l_delay;
     l_anyType = p_anyType;
     l_delay = p_delay;
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay);
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay);
     if ((jexc != 0)) {
         return 0;
     }

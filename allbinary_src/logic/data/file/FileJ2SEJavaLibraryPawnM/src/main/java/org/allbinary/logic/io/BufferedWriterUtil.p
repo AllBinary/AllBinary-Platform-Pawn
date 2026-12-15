@@ -121,7 +121,7 @@ public BufferedWriterUtil__m_overwrite_2__pSS(this, p_path, p_data) {
             }
         }
     }
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     if ((jexc != 0)) {
         return 0;
     }
@@ -176,7 +176,7 @@ public BufferedWriterUtil__m_overwrite_2__pOS(this, p_abFile, p_data) {
             }
         }
     }
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     if ((jexc != 0)) {
         return 0;
     }
@@ -187,7 +187,7 @@ public BufferedWriterUtil__m_write_2__pOS(this, p_abFile, p_data) {
     new l_abFile, l_data, l_fileOut;
     l_abFile = p_abFile;
     l_data = p_data;
-    l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));
+    l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)));
     if ((jexc != 0)) {
         return 0;
     }

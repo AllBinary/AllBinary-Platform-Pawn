@@ -50,7 +50,7 @@ public ArcedMultiBeamWeaponPart__new_7(p_animationInterface, p_sourceLayerInterf
     return 0;
 }
 public ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface) {
-    new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N73847;
+    new l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N73862;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
     l_otherAngle = p_otherAngle;
@@ -62,12 +62,12 @@ public ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayer
     l_weaponLayer = 0;
     {
         l_index = 0;
-        jfirst_N73847 = 1;
+        jfirst_N73862 = 1;
         for (;;) {
-            if ((!jfirst_N73847)) {
+            if ((!jfirst_N73862)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N73847 = 0;
+            jfirst_N73862 = 0;
             if ((!(l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) {
                 break;
             }

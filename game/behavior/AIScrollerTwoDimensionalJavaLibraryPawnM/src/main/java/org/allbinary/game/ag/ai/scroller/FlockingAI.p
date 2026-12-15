@@ -48,7 +48,7 @@ public FlockingAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput) {
     return 0;
 }
 public FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
-    new l_allBinaryLayerManager, l_maxDistance, l_farAllbinaryLayer, l_groupLayerManagerListener, l_list, l_size, l_allBinaryLayer, l_ownerLayerInterface, l_index, jfirst_N80771, l_distance;
+    new l_allBinaryLayerManager, l_maxDistance, l_farAllbinaryLayer, l_groupLayerManagerListener, l_list, l_size, l_allBinaryLayer, l_ownerLayerInterface, l_index, jfirst_N80907, l_distance;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     l_maxDistance = 0;
     l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
@@ -68,12 +68,12 @@ public FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
     l_ownerLayerInterface = 0;
     {
         l_index = 0;
-        jfirst_N80771 = 1;
+        jfirst_N80907 = 1;
         for (;;) {
-            if ((!jfirst_N80771)) {
+            if ((!jfirst_N80907)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N80771 = 0;
+            jfirst_N80907 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -82,7 +82,7 @@ public FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
                 break;
             }
             if ((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0())) {
-                l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer);
+                l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer);
                 if ((jexc != 0)) {
                     break;
                 }

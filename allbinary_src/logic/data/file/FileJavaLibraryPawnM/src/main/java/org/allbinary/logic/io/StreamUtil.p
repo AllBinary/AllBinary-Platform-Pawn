@@ -111,7 +111,7 @@ public StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2, 
     {
         jsave_N69233 = jexc;
         jexc = 0;
-        jm_close_1__hO(this, l_outputStream);
+        jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
         if ((jexc != 0)) {
             return 0;
         }

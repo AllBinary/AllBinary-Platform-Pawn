@@ -438,7 +438,7 @@ public DisplayInfoSingleton__m_add_1__pS(this, p_reason) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
     if ((jexc != 0)) {
         return 0;
     }
@@ -688,7 +688,7 @@ public DisplayInfoSingleton__m_toString_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    return jm_toStringAppend_1__hO(this, l_stringBuffer);
+    return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     return 0;
     return 0;
 }

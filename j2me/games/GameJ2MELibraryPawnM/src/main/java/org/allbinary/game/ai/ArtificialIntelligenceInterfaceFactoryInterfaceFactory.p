@@ -68,7 +68,7 @@ public ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0()
 public ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this, p_hashtable) {
     new l_hashtable, l_typeInteger, l_type, l_artificialIntelligenceInterfaceFactoryInterface;
     l_hashtable = p_hashtable;
-    l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID());
+    l_typeInteger = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID());
     if ((jexc != 0)) {
         return 0;
     }
@@ -87,7 +87,7 @@ public ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFrom
 public ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this, p_artificialIntelligenceInterfaceFactoryInterface) {
     new l_artificialIntelligenceInterfaceFactoryInterface;
     l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface;
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
+    jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
     if ((jexc != 0)) {
         return 0;
     }

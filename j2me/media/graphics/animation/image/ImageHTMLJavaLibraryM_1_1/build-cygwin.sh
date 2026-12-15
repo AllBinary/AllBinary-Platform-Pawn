@@ -113,7 +113,7 @@ cd "$short_tree" || exit 1
 # Pawn integration s1 (2026-12-14, BBC BASIC/Kit/Hare/Wave check): the generator's output goes to a file and its own exit
 # status is checked (no command substitution), CR stripped
 generator="${PAWN_GENERATOR:-$generator}"
-java -Xmx2g "$generator" . jprogram.p -clinits > "$object_dir/generator.raw" 2>&1
+java -Xmx2g "$generator" . jprogram.p -clinits "-own=$(cygpath -w "$source_dir")" > "$object_dir/generator.raw" 2>&1
 gstatus=$?
 tr -d '\r' < "$object_dir/generator.raw" > "$object_dir/generator.out"
 cat "$object_dir/generator.out"
@@ -148,6 +148,49 @@ fi
 to_run="$(grep -E '^Pawn static initializers to run: [0-9]+$' "$object_dir/generator.out")"
 to_run="${to_run##* }"
 key_line="$(grep -E '^Pawn check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+
+# Pawn integration s1 (newt2, Wave s1 split precedent): a program over the generator's SPLIT_BYTES is split: jprogram.p is
+# the run program (main and what it reaches) and jpart_1.p .. jpart_P.p are check parts that together hold every function
+# of the module's own files and every generated function, the other functions they call declared as natives. The
+# generator prints "Pawn check parts: P" exactly once; there must be exactly P part files, and each must compile with
+# pawncc (exit 0, no error, no warning 200/202) before the run program is built and run.
+part_lines="$(grep -c -E '^Pawn check parts: [0-9]+' "$object_dir/generator.out")"
+if [ "$part_lines" != "1" ]; then
+    echo "Pawn check: generator check parts line missing: $artifact"
+    echo "Pawn build failed: $artifact" >&2
+    exit 1
+fi
+parts="$(grep -E '^Pawn check parts: [0-9]+' "$object_dir/generator.out")"
+parts="${parts#Pawn check parts: }"
+parts="${parts%% *}"
+part_files="$(find . -maxdepth 1 -name 'jpart_*.p' | wc -l)"
+if [ "$part_files" != "$parts" ]; then
+    echo "Pawn check: $part_files check part files, the generator wrote $parts: $artifact"
+    echo "Pawn build failed: $artifact" >&2
+    exit 1
+fi
+part=1
+while [ "$part" -le "$parts" ]; do
+    "$compiler" "${compiler_flags[@]}" "-ejpart_$part.err" "jpart_$part.p" "-ojpart_$part" > "$object_dir/pawncc_part_$part.raw" 2>&1
+    part_status=$?
+    if [ -f "jpart_$part.err" ]; then
+        cat "jpart_$part.err" >> "$object_dir/pawncc_part_$part.raw"
+    fi
+    tr -d '\r' < "$object_dir/pawncc_part_$part.raw" > "$object_dir/pawncc_part_$part.out"
+    part_problems="$(grep -c -E ' : (fatal error|error) [0-9]+:| : warning (200|202):' "$object_dir/pawncc_part_$part.out")"
+    if [ "$part_status" != "0" ] || [ "$part_problems" != "0" ] || [ ! -f "jpart_$part.amx" ]; then
+        grep -E ' : (fatal error|error) [0-9]+:| : warning (200|202):' "$object_dir/pawncc_part_$part.out" | head -100
+        cp "jpart_$part.p" "$object_dir/"
+        echo "Pawn errors: $part_problems in check part $part of $parts (pawncc exit $part_status)"
+        echo "Pawn build failed: $artifact" >&2
+        if [ "$fail_on_error" = "true" ]; then
+            exit 1
+        fi
+        exit 0
+    fi
+    echo "Pawn check part $part of $parts compiled: $artifact"
+    part=$((part + 1))
+done
 
 # pawncc: one AMX file of the whole program; the flags give 64 bit cells (-C64, Java long and double), no default include
 # file (-p: the runtime declares the natives it uses) and turn off the warnings of generated code (unused symbols, loose

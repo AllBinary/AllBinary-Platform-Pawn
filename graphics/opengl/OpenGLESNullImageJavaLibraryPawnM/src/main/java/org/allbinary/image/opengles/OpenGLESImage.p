@@ -80,7 +80,7 @@ public OpenGLESImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory) {
         return 0;
     }
     OpenGLESImage__initFields(this);
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image));
     if ((jexc != 0)) {
         return 0;
     }

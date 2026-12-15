@@ -122,19 +122,19 @@ public GeographicMapTopViewLayerBehavior__m_right_4__pAAOO(this, p_geographicMap
     return 0;
 }
 public GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray) {
-    new l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_size, l_basicTopViewGeographicMapCellTypeFactory, l_index, jfirst_N72557;
+    new l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_size, l_basicTopViewGeographicMapCellTypeFactory, l_index, jfirst_N72572;
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray;
     l_size = jr_alen(l_geographicMapInterfaceArray);
     l_basicTopViewGeographicMapCellTypeFactory = 0;
     {
         l_index = 0;
-        jfirst_N72557 = 1;
+        jfirst_N72572 = 1;
         for (;;) {
-            if ((!jfirst_N72557)) {
+            if ((!jfirst_N72572)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N72557 = 0;
+            jfirst_N72572 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -155,19 +155,19 @@ public GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this, p_geograp
     return 0;
 }
 public GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray) {
-    new l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_size, l_basicTopViewGeographicMapCellTypeFactory, l_index, jfirst_N72922;
+    new l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_size, l_basicTopViewGeographicMapCellTypeFactory, l_index, jfirst_N72937;
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray;
     l_size = jr_alen(l_geographicMapInterfaceArray);
     l_basicTopViewGeographicMapCellTypeFactory = 0;
     {
         l_index = 0;
-        jfirst_N72922 = 1;
+        jfirst_N72937 = 1;
         for (;;) {
-            if ((!jfirst_N72922)) {
+            if ((!jfirst_N72937)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N72922 = 0;
+            jfirst_N72937 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

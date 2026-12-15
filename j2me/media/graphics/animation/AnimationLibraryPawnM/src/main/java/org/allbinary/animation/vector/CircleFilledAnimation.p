@@ -27,7 +27,7 @@ public CircleFilledAnimation__init_3(this, p_width, p_height, p_basicColor) {
     CircleFilledAnimation__initFields(this);
     CircleFilledAnimation__uset_width(this, l_width);
     CircleFilledAnimation__uset_height(this, l_height);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }
@@ -73,7 +73,7 @@ public CircleFilledAnimation__m_getBasicColorP_0(this) {
 public CircleFilledAnimation__m_setBasicColorP_1__pO(this, p_basicColor) {
     new l_basicColor;
     l_basicColor = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }

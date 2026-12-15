@@ -64,7 +64,7 @@ public AdjustedImageArrayAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageArrayAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayAnimation__uget_dy(this))));
+    ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedImageArrayAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayAnimation__uget_dy(this))));
     if ((jexc != 0)) {
         return 0;
     }

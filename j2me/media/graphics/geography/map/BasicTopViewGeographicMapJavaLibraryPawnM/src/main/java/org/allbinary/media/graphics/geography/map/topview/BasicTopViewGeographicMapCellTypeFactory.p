@@ -17,7 +17,7 @@ public BasicTopViewGeographicMapCellTypeFactory__initFields(this) {
 }
 public BasicTopViewGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMap, p_maxTileId) {
     new l_tileTypeToTileIdsMap, l_maxTileId, l_commonStrings, l_basicTopViewGeographicMapStrings, l_geographicMapCellTypeFactory, l_geographicMapCellTypeArray, l_type, l_BLOCK_CELL_TYPE, l_OFF_MAP_CELL_TYPE, l_FLOOR_CELL_TYPE, l_DOOR_CELL_TYPE, l_STAIRS_UP_CELL_TYPE, l_STAIRS_DOWN_CELL_TYPE, l_OTHER_CELL_TYPE, l_keyArray, l_size;
-    new l_idsWithTypeList, l_key, l_basicPlatormGeographicMapCellType, l_index, jfirst_N69310;
+    new l_idsWithTypeList, l_key, l_basicPlatormGeographicMapCellType, l_index, jfirst_N69353;
     l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap;
     l_maxTileId = p_maxTileId;
     GeographicMapCellTypeFactory__init_0(this);
@@ -65,7 +65,7 @@ public BasicTopViewGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileId
     l_STAIRS_UP_CELL_TYPE = l_BLOCK_CELL_TYPE;
     l_STAIRS_DOWN_CELL_TYPE = l_BLOCK_CELL_TYPE;
     l_OTHER_CELL_TYPE = l_BLOCK_CELL_TYPE;
-    l_keyArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
+    l_keyArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
     if ((jexc != 0)) {
         return 0;
     }
@@ -75,12 +75,12 @@ public BasicTopViewGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileId
     l_basicPlatormGeographicMapCellType = 0;
     {
         l_index = 0;
-        jfirst_N69310 = 1;
+        jfirst_N69353 = 1;
         for (;;) {
-            if ((!jfirst_N69310)) {
+            if ((!jfirst_N69353)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N69310 = 0;
+            jfirst_N69353 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -203,7 +203,7 @@ public BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this) {
 public BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType) {
     new l_cellType;
     l_cellType = p_cellType;
-    if (jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) {
+    if (jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) {
         return 1;
     }
     return 0;

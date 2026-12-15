@@ -52,7 +52,7 @@ public WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this, p_so
     if ((jexc != 0)) {
         return 0;
     }
-    jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable);
+    jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable);
     if ((jexc != 0)) {
         return 0;
     }

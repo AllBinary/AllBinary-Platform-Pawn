@@ -133,7 +133,7 @@ public CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this, p_x
 public CollidableDestroyableDamageableLayer__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics);
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -369,7 +369,7 @@ public CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(this) {
     return 0;
 }
 public CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_stringBuffer) {
-    new l_stringBuffer, l_commonSeps, l_positionStrings, l_groupInterfaceArray, l_size, l_index, jfirst_N81261, l_pickupBehavior;
+    new l_stringBuffer, l_commonSeps, l_positionStrings, l_groupInterfaceArray, l_size, l_index, jfirst_N82082, l_pickupBehavior;
     l_stringBuffer = p_stringBuffer;
     l_commonSeps = CommonSeps__s_getInstance_0();
     if ((jexc != 0)) {
@@ -379,7 +379,7 @@ public CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_stri
     if ((jexc != 0)) {
         return 0;
     }
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     if ((jexc != 0)) {
         return 0;
     }
@@ -394,12 +394,12 @@ public CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_stri
     l_size = jr_alen(l_groupInterfaceArray);
     {
         l_index = 0;
-        jfirst_N81261 = 1;
+        jfirst_N82082 = 1;
         for (;;) {
-            if ((!jfirst_N81261)) {
+            if ((!jfirst_N82082)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N81261 = 0;
+            jfirst_N82082 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -487,7 +487,7 @@ public CollidableDestroyableDamageableLayer__m_toString_0(this) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     if ((jexc != 0)) {
         return 0;
     }

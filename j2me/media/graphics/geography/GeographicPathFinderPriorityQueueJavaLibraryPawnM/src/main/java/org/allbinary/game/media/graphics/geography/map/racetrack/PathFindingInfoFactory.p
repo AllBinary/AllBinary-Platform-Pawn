@@ -99,7 +99,7 @@ public PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_geogr
     if ((jexc != 0)) {
         return 0;
     }
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface);
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface);
     if ((jexc != 0)) {
         return 0;
     }

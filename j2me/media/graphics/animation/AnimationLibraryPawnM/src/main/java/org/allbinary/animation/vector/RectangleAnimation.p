@@ -27,7 +27,7 @@ public RectangleAnimation__init_3(this, p_width, p_height, p_basicColor) {
     RectangleAnimation__initFields(this);
     RectangleAnimation__uset_width(this, l_width);
     RectangleAnimation__uset_height(this, l_height);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }
@@ -87,7 +87,7 @@ public RectangleAnimation__m_getBasicColorP_0(this) {
 public RectangleAnimation__m_setBasicColorP_1__pO(this, p_basicColor) {
     new l_basicColor;
     l_basicColor = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }

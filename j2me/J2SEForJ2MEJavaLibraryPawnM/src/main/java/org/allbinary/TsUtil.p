@@ -125,7 +125,7 @@ public TsUtil__m_equalsNotstring_2__pOO(this, p_anyType, p_object2) {
     new l_anyType, l_object2;
     l_anyType = p_anyType;
     l_object2 = p_object2;
-    return jm_equals_1__hO(l_anyType, l_object2);
+    return jm_equals_1__hO__xAny(l_anyType, l_object2);
     return 0;
     return 0;
 }

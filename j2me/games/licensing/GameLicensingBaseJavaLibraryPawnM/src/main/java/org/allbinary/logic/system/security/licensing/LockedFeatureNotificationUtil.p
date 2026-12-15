@@ -76,7 +76,7 @@ public LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this, p_basicColor) 
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }

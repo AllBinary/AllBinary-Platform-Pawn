@@ -39,7 +39,7 @@ public NumberOnOwnGroupSequenceAIFactory__new_0() {
     return 0;
 }
 public NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput) {
-    new l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71220, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N71984;
+    new l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71278, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N72042;
     l_hashtable = p_hashtable;
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface;
     l_ownerLayerInterface = p_ownerLayerInterface;
@@ -54,23 +54,23 @@ public NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtab
     }
     {
         l_index = 0;
-        jfirst_N71220 = 1;
+        jfirst_N71278 = 1;
         for (;;) {
-            if ((!jfirst_N71220)) {
+            if ((!jfirst_N71278)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N71220 = 0;
+            jfirst_N71278 = 0;
             if ((!(l_index < jr_alen(l_integerArray)))) {
                 break;
             }
-            l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+            l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index));
             if ((jexc != 0)) {
                 break;
             }
             if ((l_integerCanBeNull == 0)) {
                 break;
             }
-            jm_add_1__hO(l_list, l_integerCanBeNull);
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull);
             if ((jexc != 0)) {
                 break;
             }
@@ -129,12 +129,12 @@ public NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtab
     }
     {
         l_index = 0;
-        jfirst_N71984 = 1;
+        jfirst_N72042 = 1;
         for (;;) {
-            if ((!jfirst_N71984)) {
+            if ((!jfirst_N72042)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N71984 = 0;
+            jfirst_N72042 = 0;
             if ((!(l_index < jr_alen(l_numberOnSameTeam)))) {
                 break;
             }

@@ -46,11 +46,11 @@ public Driver__init_3(this, p_turnSpeed, p_trackPathSelectionSkill, p_aggression
         return 0;
     }
     Driver__initFields(this);
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed);
+    jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill);
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill);
     if ((jexc != 0)) {
         return 0;
     }

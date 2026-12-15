@@ -89,7 +89,7 @@ public CompositeGroup__m_add_1__pO(this, p_groupInterface) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -99,7 +99,7 @@ public CompositeGroup__m_add_1__pO(this, p_groupInterface) {
 public CompositeGroup__m_isInGroup_1__pO(this, p_groupInterface) {
     new l_groupInterface;
     l_groupInterface = p_groupInterface;
-    if (jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface)) {
+    if (jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) {
         return 1;
     }
     else {

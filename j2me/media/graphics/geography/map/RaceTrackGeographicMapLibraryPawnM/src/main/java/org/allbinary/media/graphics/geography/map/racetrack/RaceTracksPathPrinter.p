@@ -89,7 +89,7 @@ public RaceTracksPathPrinter__m_printPaths_1__pO(this, p_list) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+            jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index));
             if ((jexc != 0)) {
                 break;
             }

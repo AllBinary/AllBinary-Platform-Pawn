@@ -130,7 +130,7 @@ public SVGAsJSONSimpleLoader__s_getInstance_0() {
     return 0;
 }
 public SVGAsJSONSimpleLoader__m_load_1__pS(this, p_svgAsJson) {
-    new l_svgAsJson, l_root, l_svgValue, l_svg, l_pointVector, l_objectArray, l_size, l_index, jfirst_N70533, l_key, l_value, l_e;
+    new l_svgAsJson, l_root, l_svgValue, l_svg, l_pointVector, l_objectArray, l_size, l_index, jfirst_N71140, l_key, l_value, l_e;
     l_svgAsJson = p_svgAsJson;
     if ((l_svgAsJson == 0)) {
         return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this);
@@ -144,7 +144,7 @@ public SVGAsJSONSimpleLoader__m_load_1__pS(this, p_svgAsJson) {
         if ((jexc != 0)) {
             break;
         }
-        l_svg = (((l_svgValue == 0)) ? (l_root) : (jm_asObject_2__hOS(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))));
+        l_svg = (((l_svgValue == 0)) ? (l_root) : (jm_asObject_2__hOS__xAny_String(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))));
         if ((jexc != 0)) {
             break;
         }
@@ -159,12 +159,12 @@ public SVGAsJSONSimpleLoader__m_load_1__pS(this, p_svgAsJson) {
         l_size = jr_alen(l_objectArray);
         {
             l_index = 0;
-            jfirst_N70533 = 1;
+            jfirst_N71140 = 1;
             for (;;) {
-                if ((!jfirst_N70533)) {
+                if ((!jfirst_N71140)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N70533 = 0;
+                jfirst_N71140 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -199,7 +199,7 @@ public SVGAsJSONSimpleLoader__m_load_1__pS(this, p_svgAsJson) {
         if ((jexc != 0)) {
             break;
         }
-        return jm_toPoints_1__hO(this, l_pointVector);
+        return jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector);
         break;
     }
     if (((jexc != 0) && (jr_catch(jcid_JSONException)))) {
@@ -217,7 +217,7 @@ public SVGAsJSONSimpleLoader__m_load_1__pS(this, p_svgAsJson) {
     return 0;
 }
 public SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this, p_pointVector, p_value, p_shapeType) {
-    new l_pointVector, l_value, l_shapeType, l_array, l_size, l_index, jfirst_N71428;
+    new l_pointVector, l_value, l_shapeType, l_array, l_size, l_index, jfirst_N72035;
     l_pointVector = p_pointVector;
     l_value = p_value;
     l_shapeType = p_shapeType;
@@ -229,12 +229,12 @@ public SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this, p_pointVector, p_value, 
         }
         {
             l_index = 0;
-            jfirst_N71428 = 1;
+            jfirst_N72035 = 1;
             for (;;) {
-                if ((!jfirst_N71428)) {
+                if ((!jfirst_N72035)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N71428 = 0;
+                jfirst_N72035 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -249,7 +249,7 @@ public SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this, p_pointVector, p_value, 
         }
     }
     else {
-        jm_addShape_3__hOOO(this, l_pointVector, l_value, l_shapeType);
+        jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(this, l_pointVector, l_value, l_shapeType);
         if ((jexc != 0)) {
             return 0;
         }
@@ -262,24 +262,24 @@ public SVGAsJSONSimpleLoader__m_addShape_3__pOOO(this, p_pointVector, p_value, p
     l_pointVector = p_pointVector;
     l_value = p_value;
     l_shapeType = p_shapeType;
-    l_shape = jm_asObject_2__hOS(this, l_value, jm_getName_0(l_shapeType));
+    l_shape = jm_asObject_2__hOS__xAny_String(this, l_value, jm_getName_0(l_shapeType));
     if ((jexc != 0)) {
         return 0;
     }
     if ((l_shapeType == jgetf_LINE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this)))) {
-        jm_addLine_2__hOO(this, l_pointVector, l_shape);
+        jm_addLine_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape);
         if ((jexc != 0)) {
             return 0;
         }
     }
     else if ((l_shapeType == jgetf_CIRCLE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this)))) {
-        jm_addCircle_2__hOO(this, l_pointVector, l_shape);
+        jm_addCircle_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape);
         if ((jexc != 0)) {
             return 0;
         }
     }
     else {
-        jm_addRectangle_2__hOO(this, l_pointVector, l_shape);
+        jm_addRectangle_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape);
         if ((jexc != 0)) {
             return 0;
         }
@@ -291,15 +291,15 @@ public SVGAsJSONSimpleLoader__m_addLine_2__pOO(this, p_pointVector, p_line) {
     new l_pointVector, l_line;
     l_pointVector = p_pointVector;
     l_line = p_line;
-    jm_addPoint_3__hOII(this, l_pointVector, jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)));
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)));
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addPoint_3__hOII(this, l_pointVector, jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this)), jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this)));
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this)));
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addSeparator_1__hO(this, l_pointVector);
+    jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector);
     if ((jexc != 0)) {
         return 0;
     }
@@ -307,29 +307,29 @@ public SVGAsJSONSimpleLoader__m_addLine_2__pOO(this, p_pointVector, p_line) {
     return 0;
 }
 public SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this, p_pointVector, p_circle) {
-    new l_pointVector, l_circle, l_cx, l_cy, l_radius, l_index, jfirst_N72520, l_angle, l_x, l_y;
+    new l_pointVector, l_circle, l_cx, l_cy, l_radius, l_index, jfirst_N73127, l_angle, l_x, l_y;
     l_pointVector = p_pointVector;
     l_circle = p_circle;
-    l_cx = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this));
+    l_cx = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this));
     if ((jexc != 0)) {
         return 0;
     }
-    l_cy = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this));
+    l_cy = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this));
     if ((jexc != 0)) {
         return 0;
     }
-    l_radius = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this));
+    l_radius = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this));
     if ((jexc != 0)) {
         return 0;
     }
     {
         l_index = 0;
-        jfirst_N72520 = 1;
+        jfirst_N73127 = 1;
         for (;;) {
-            if ((!jfirst_N72520)) {
+            if ((!jfirst_N73127)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N72520 = 0;
+            jfirst_N73127 = 0;
             if ((!(l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)))) {
                 break;
             }
@@ -342,7 +342,7 @@ public SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this, p_pointVector, p_circle) 
             if ((jexc != 0)) {
                 break;
             }
-            jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y);
+            jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y);
             if ((jexc != 0)) {
                 break;
             }
@@ -351,7 +351,7 @@ public SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this, p_pointVector, p_circle) 
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addSeparator_1__hO(this, l_pointVector);
+    jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector);
     if ((jexc != 0)) {
         return 0;
     }
@@ -362,43 +362,43 @@ public SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(this, p_pointVector, p_recta
     new l_pointVector, l_rectangle, l_x, l_y, l_width, l_height;
     l_pointVector = p_pointVector;
     l_rectangle = p_rectangle;
-    l_x = jm_readInt_3__hOSI(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0);
+    l_x = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0);
     if ((jexc != 0)) {
         return 0;
     }
-    l_y = jm_readInt_3__hOSI(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this), 0);
+    l_y = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this), 0);
     if ((jexc != 0)) {
         return 0;
     }
-    l_width = jm_readInt_2__hOS(this, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
+    l_width = jm_readInt_2__hOS__xJSONObject_String(this, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
     if ((jexc != 0)) {
         return 0;
     }
-    l_height = jm_readInt_2__hOS(this, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
+    l_height = jm_readInt_2__hOS__xJSONObject_String(this, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y);
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addPoint_3__hOII(this, l_pointVector, ji((l_x + l_width)), l_y);
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, ji((l_x + l_width)), l_y);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addPoint_3__hOII(this, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)));
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)));
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addPoint_3__hOII(this, l_pointVector, l_x, ji((l_y + l_height)));
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, ji((l_y + l_height)));
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y);
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addSeparator_1__hO(this, l_pointVector);
+    jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector);
     if ((jexc != 0)) {
         return 0;
     }
@@ -410,7 +410,7 @@ public SVGAsJSONSimpleLoader__m_addPoint_3__pOII(this, p_pointVector, p_x, p_y) 
     l_pointVector = p_pointVector;
     l_x = p_x;
     l_y = p_y;
-    jm_add_1__hA(l_pointVector, jr_ai2(jr_newArray(2), 0, l_x, l_y));
+    jm_add_1__hA__xintA(l_pointVector, jr_ai2(jr_newArray(2), 0, l_x, l_y));
     if ((jexc != 0)) {
         return 0;
     }
@@ -420,7 +420,7 @@ public SVGAsJSONSimpleLoader__m_addPoint_3__pOII(this, p_pointVector, p_x, p_y) 
 public SVGAsJSONSimpleLoader__m_addSeparator_1__pO(this, p_pointVector) {
     new l_pointVector;
     l_pointVector = p_pointVector;
-    jm_add_1__hA(l_pointVector, jr_ai2(jr_newArray(2), 0, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0), jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1)));
+    jm_add_1__hA__xintA(l_pointVector, jr_ai2(jr_newArray(2), 0, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0), jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1)));
     if ((jexc != 0)) {
         return 0;
     }
@@ -441,7 +441,7 @@ public SVGAsJSONSimpleLoader__m_readInt_2__pOS(this, p_anyType, p_key) {
             return 0;
         }
     }
-    return jm_toInt_2__hOS(this, l_value, l_key);
+    return jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
     return 0;
     return 0;
 }
@@ -456,7 +456,7 @@ public SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this, p_anyType, p_key, p_defaul
             if ((jexc != 0)) {
                 break;
             }
-            return jm_toInt_2__hOS(this, l_value, l_key);
+            return jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
         }
         break;
     }
@@ -483,7 +483,7 @@ public SVGAsJSONSimpleLoader__m_toInt_2__pOS(this, p_value, p_key) {
         return ji(Math__s_round_1(jm_doubleValue_0((l_value))));
     }
     if (jisa(jclass(l_value), jcid_String)) {
-        return ji(Math__s_round_1(Double__s_parseDouble_1__hO(l_value)));
+        return ji(Math__s_round_1(Double__s_parseDouble_1__hO__xString(l_value)));
     }
     jthrow(IllegalArgumentException__new_1(jr_concat(SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(this), l_key)));
     if ((jexc != 0)) {
@@ -507,7 +507,7 @@ public SVGAsJSONSimpleLoader__m_asObject_2__pOS(this, p_value, p_name) {
     return 0;
 }
 public SVGAsJSONSimpleLoader__m_toPoints_1__pO(this, p_pointVector) {
-    new l_pointVector, l_points, l_index, jfirst_N75150, l_point;
+    new l_pointVector, l_points, l_index, jfirst_N75757, l_point;
     l_pointVector = p_pointVector;
     if ((jm_size_0(l_pointVector) == 0)) {
         return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this);
@@ -518,12 +518,12 @@ public SVGAsJSONSimpleLoader__m_toPoints_1__pO(this, p_pointVector) {
     }
     {
         l_index = 0;
-        jfirst_N75150 = 1;
+        jfirst_N75757 = 1;
         for (;;) {
-            if ((!jfirst_N75150)) {
+            if ((!jfirst_N75757)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N75150 = 0;
+            jfirst_N75757 = 0;
             if ((!(l_index < jm_size_0(l_pointVector)))) {
                 break;
             }
@@ -545,7 +545,7 @@ public SVGAsJSONSimpleLoader__m_toPoints_1__pO(this, p_pointVector) {
     return 0;
 }
 public SVGAsJSONSimpleLoader__s_main_1__pA(p_args) {
-    new l_args, l_svgAsJson, l_points, l_stringBuilder, l_size, l_index, jfirst_N75709, l_size2, l_index2, jfirst_N75775;
+    new l_args, l_svgAsJson, l_points, l_stringBuilder, l_size, l_index, jfirst_N76316, l_size2, l_index2, jfirst_N76382;
     SVGAsJSONSimpleLoader__clinit();
     l_args = p_args;
     l_svgAsJson = jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8e8fcce9e7cbd2eb)), jr_str(jr_lit(jls_80e83e841c71d79f))), jr_str(jr_lit(jls_37b2f6ca506bc210))), jr_str(jr_lit(jls_1e56d99e35cbae2a))), jr_str(jr_lit(jls_c875c1ffdbda6307))), jr_str(jr_lit(jls_78b0b9306b44a1b1))), jr_str(jr_lit(jls_c08193e6b95c4882))), jr_str(jr_lit(jls_a6ee288b7bf56ae2))), jr_str(jr_lit(jls_c673f0ef641a7843))), jr_str(jr_lit(jls_f2edadfe0c72d3fa)));
@@ -560,12 +560,12 @@ public SVGAsJSONSimpleLoader__s_main_1__pA(p_args) {
     l_size = jr_alen(l_points);
     {
         l_index = 0;
-        jfirst_N75709 = 1;
+        jfirst_N76316 = 1;
         for (;;) {
-            if ((!jfirst_N75709)) {
+            if ((!jfirst_N76316)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N75709 = 0;
+            jfirst_N76316 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -575,12 +575,12 @@ public SVGAsJSONSimpleLoader__s_main_1__pA(p_args) {
             }
             {
                 l_index2 = 0;
-                jfirst_N75775 = 1;
+                jfirst_N76382 = 1;
                 for (;;) {
-                    if ((!jfirst_N75775)) {
+                    if ((!jfirst_N76382)) {
                         l_index2 = ji((l_index2 + 1));
                     }
-                    jfirst_N75775 = 0;
+                    jfirst_N76382 = 0;
                     if ((!(l_index2 < l_size2))) {
                         break;
                     }

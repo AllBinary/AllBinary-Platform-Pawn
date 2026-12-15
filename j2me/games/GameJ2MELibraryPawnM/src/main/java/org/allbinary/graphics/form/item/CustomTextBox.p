@@ -132,7 +132,7 @@ public CustomTextBox__m_keyPressedByDevice_2__pII(this, p_keyCode, p_deviceId) {
         if ((jexc != 0)) {
             break;
         }
-        if (jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) {
+        if (jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) {
             jm_submit_0(this);
             if ((jexc != 0)) {
                 break;
@@ -188,11 +188,11 @@ public CustomTextBox__m_paint_1__pO(this, p_graphics) {
             return 0;
         }
     }
-    jm_paintXY_3__hOII(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)));
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)));
     if ((jexc != 0)) {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -204,7 +204,7 @@ public CustomTextBox__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
     if ((jexc != 0)) {
         return 0;
     }

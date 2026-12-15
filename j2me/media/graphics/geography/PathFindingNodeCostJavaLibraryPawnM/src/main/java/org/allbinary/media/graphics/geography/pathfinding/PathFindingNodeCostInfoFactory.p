@@ -48,7 +48,7 @@ public PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this, p_geographicMapI
     l_geographicMapCellPosition = p_geographicMapCellPosition;
     l_costFromStart = p_costFromStart;
     l_costToEnd = p_costToEnd;
-    jm_getInstance_4__hOOLL(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd);
+    jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd);
     if ((jexc != 0)) {
         return 0;
     }
@@ -61,7 +61,7 @@ public PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this, p_goingToGeo
     l_geographicMapCellPosition = p_geographicMapCellPosition;
     l_costFromStart = p_costFromStart;
     l_costToEnd = p_costToEnd;
-    l_pathFindingNodeCostInfo = jm_getInstance_2__hOO(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition);
+    l_pathFindingNodeCostInfo = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition);
     if ((jexc != 0)) {
         return 0;
     }
@@ -110,7 +110,7 @@ public PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this, p_geographic
     l_geographicMapInterface = p_geographicMapInterface;
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    return jgetf_totalCostP(jm_getInstance_2__hOO(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition));
+    return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition));
     return 0;
     return 0;
 }

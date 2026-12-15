@@ -44,14 +44,14 @@ public CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collida
     if ((jexc != 0)) {
         return 0;
     }
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     if ((jexc != 0)) {
         return 0;
     }
     if ((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
     }
     else if ((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))) {
-        return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
     }
     else {
         if (((((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)) || (jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))) || (jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))) || (jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer)))) {
@@ -73,20 +73,20 @@ public CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableI
     if ((jexc != 0)) {
         return 0;
     }
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     if ((jexc != 0)) {
         return 0;
     }
     if ((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
     }
     else if ((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))) {
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         if ((jexc != 0)) {
             return 0;
         }
     }
     else {
-        jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         if ((jexc != 0)) {
             return 0;
         }

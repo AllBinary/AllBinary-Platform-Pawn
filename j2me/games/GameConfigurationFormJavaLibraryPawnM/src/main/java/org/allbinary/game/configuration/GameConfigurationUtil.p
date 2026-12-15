@@ -81,7 +81,7 @@ public GameConfigurationUtil__m_change_2__pOO(this, p_gameOptionsForm, p_gauge) 
     new l_gameOptionsForm, l_gauge, l_gameConfigurationSingleton, l_gameConfiguration;
     l_gameOptionsForm = p_gameOptionsForm;
     l_gauge = p_gauge;
-    jm_update_1__hO(this, l_gauge);
+    jm_update_1__hO__xGameConfigurationGauge(this, l_gauge);
     if ((jexc != 0)) {
         return 0;
     }
@@ -93,7 +93,7 @@ public GameConfigurationUtil__m_change_2__pOO(this, p_gameOptionsForm, p_gauge) 
     if ((jexc != 0)) {
         return 0;
     }
-    jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration);
+    jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration);
     if ((jexc != 0)) {
         return 0;
     }
@@ -151,7 +151,7 @@ public GameConfigurationUtil__m_update_1__pO(this, p_gauge) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setValue_1__hO(l_gameConfiguration, l_value);
+    jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value);
     if ((jexc != 0)) {
         return 0;
     }
@@ -205,7 +205,7 @@ public GameConfigurationUtil__m_setDefault_1__pO(this, p_gauge) {
     return 0;
 }
 public GameConfigurationUtil__m_updateChallange_2__pOO(this, p_gameOptionsForm, p_gameConfiguration) {
-    new l_gameOptionsForm, l_gameConfiguration, l_gameConfigurationSingleton, l_gameConfigurationCentral, l_size, l_index, jfirst_N79827, l_item, l_gauge, l_name, l_nextGameConfiguration;
+    new l_gameOptionsForm, l_gameConfiguration, l_gameConfigurationSingleton, l_gameConfigurationCentral, l_size, l_index, jfirst_N81035, l_item, l_gauge, l_name, l_nextGameConfiguration;
     l_gameOptionsForm = p_gameOptionsForm;
     l_gameConfiguration = p_gameConfiguration;
     l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0();
@@ -243,12 +243,12 @@ public GameConfigurationUtil__m_updateChallange_2__pOO(this, p_gameOptionsForm, 
         }
         {
             l_index = 0;
-            jfirst_N79827 = 1;
+            jfirst_N81035 = 1;
             for (;;) {
-                if ((!jfirst_N79827)) {
+                if ((!jfirst_N81035)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N79827 = 0;
+                jfirst_N81035 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }

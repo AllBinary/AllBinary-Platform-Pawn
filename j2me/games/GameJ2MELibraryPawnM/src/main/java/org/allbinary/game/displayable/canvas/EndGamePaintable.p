@@ -41,7 +41,7 @@ public EndGamePaintable__new_1(p_gameCanvas) {
 public EndGamePaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this), l_graphics);
+    jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

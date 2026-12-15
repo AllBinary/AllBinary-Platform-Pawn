@@ -60,10 +60,10 @@ public KeyValueFactory__s_getInstance_0() {
 public KeyValueFactory__m_get_1__pS(this, p_key) {
     new l_key;
     l_key = p_key;
-    if ((!jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))) {
+    if ((!jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key))) {
         return l_key;
     }
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
+    return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key);
     return 0;
     return 0;
 }

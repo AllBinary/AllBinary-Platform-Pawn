@@ -59,7 +59,7 @@ public GeologicalResourceInfoHudPaintable__new_0() {
 public GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics) {
     new l_graphics, l_font;
     l_graphics = p_graphics;
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -75,7 +75,7 @@ public GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this, p_gra
     return 0;
 }
 public GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this) {
-    new l_rtsLayer, l_list, l_total, l_index, jfirst_N77123, l_geographicMapCellPosition;
+    new l_rtsLayer, l_list, l_total, l_index, jfirst_N77138, l_geographicMapCellPosition;
     WaypointInfoHudPaintable__m_updateSelectionInfo_0(this);
     if ((jexc != 0)) {
         return 0;
@@ -88,9 +88,9 @@ public GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this) {
     l_total = 0;
     {
         l_index = jm_size_0(l_list);
-        jfirst_N77123 = 1;
+        jfirst_N77138 = 1;
         for (;;) {
-            jfirst_N77123 = 0;
+            jfirst_N77138 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -117,7 +117,7 @@ public GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this) {
 public GeologicalResourceInfoHudPaintable__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics);
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

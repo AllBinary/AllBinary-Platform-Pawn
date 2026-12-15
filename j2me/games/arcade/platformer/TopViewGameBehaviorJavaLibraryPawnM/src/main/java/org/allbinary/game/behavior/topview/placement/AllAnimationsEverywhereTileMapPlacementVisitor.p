@@ -34,7 +34,7 @@ public AllAnimationsEverywhereTileMapPlacementVisitor__new_0() {
     return 0;
 }
 public AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData) {
-    new l_lastMap, l_mapData, l_size, l_size2, l_index, jfirst_N67621, l_index2, jfirst_N67629;
+    new l_lastMap, l_mapData, l_size, l_size2, l_index, jfirst_N67648, l_index2, jfirst_N67656;
     l_lastMap = p_lastMap;
     l_mapData = p_mapData;
     l_size = jr_alen(l_mapData);
@@ -44,23 +44,23 @@ public AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this, p_la
     }
     {
         l_index = 0;
-        jfirst_N67621 = 1;
+        jfirst_N67648 = 1;
         for (;;) {
-            if ((!jfirst_N67621)) {
+            if ((!jfirst_N67648)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N67621 = 0;
+            jfirst_N67648 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
             {
                 l_index2 = 0;
-                jfirst_N67629 = 1;
+                jfirst_N67656 = 1;
                 for (;;) {
-                    if ((!jfirst_N67629)) {
+                    if ((!jfirst_N67656)) {
                         l_index2 = ji((l_index2 + 7));
                     }
-                    jfirst_N67629 = 0;
+                    jfirst_N67656 = 0;
                     if ((!(l_index2 < l_size2))) {
                         break;
                     }

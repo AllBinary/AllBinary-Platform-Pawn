@@ -14,7 +14,7 @@ public CapitalEventHandlerFactory__sset_capitalEventHandlerArray(v) {
     return 0;
 }
 public CapitalEventHandlerFactory__clinit() {
-    new l_index, jfirst_N67645;
+    new l_index, jfirst_N68855;
     if ((CapitalEventHandlerFactory__sinit != 0)) {
         return 0;
     }
@@ -23,12 +23,12 @@ public CapitalEventHandlerFactory__clinit() {
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10);
     {
         l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-        jfirst_N67645 = 1;
+        jfirst_N68855 = 1;
         for (;;) {
-            if ((!jfirst_N67645)) {
+            if ((!jfirst_N68855)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N67645 = 0;
+            jfirst_N68855 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -80,16 +80,16 @@ public CapitalEventHandlerFactory__s_getInstance_1__pO(p_groupInterface) {
     return 0;
 }
 public CapitalEventHandlerFactory__s_removeAll_0() {
-    new l_index, jfirst_N67944;
+    new l_index, jfirst_N69154;
     CapitalEventHandlerFactory__clinit();
     {
         l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-        jfirst_N67944 = 1;
+        jfirst_N69154 = 1;
         for (;;) {
-            if ((!jfirst_N67944)) {
+            if ((!jfirst_N69154)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N67944 = 0;
+            jfirst_N69154 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }

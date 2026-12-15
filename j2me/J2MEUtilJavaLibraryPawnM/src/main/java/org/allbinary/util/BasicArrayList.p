@@ -573,7 +573,7 @@ public BasicArrayList__m_isEmpty_0(this) {
 public BasicArrayList__m_contains_1__pO(this, p_anyType) {
     new l_anyType;
     l_anyType = p_anyType;
-    return (jm_indexOf_1__hO(this, l_anyType) >= 0);
+    return (jm_indexOf_1__hO__xAny(this, l_anyType) >= 0);
     return 0;
     return 0;
 }
@@ -628,7 +628,7 @@ public BasicArrayList__m_clone_0(this) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_add_1__hO(l_list, l_anyType);
+            jm_add_1__hO__xAny(l_list, l_anyType);
             if ((jexc != 0)) {
                 break;
             }

@@ -64,7 +64,7 @@ public TempExplosionWeaponLayer__m_processTick_1__pO(this, p_allBinaryLayerManag
             return 0;
         }
     }
-    SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager);
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     if ((jexc != 0)) {
         return 0;
     }

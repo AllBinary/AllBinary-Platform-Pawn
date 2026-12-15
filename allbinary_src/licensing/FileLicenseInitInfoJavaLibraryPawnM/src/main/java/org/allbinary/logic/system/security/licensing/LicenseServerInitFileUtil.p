@@ -86,7 +86,7 @@ public LicenseServerInitFileUtil__m_init_0(this) {
     return 0;
 }
 public LicenseServerInitFileUtil__m_write_0(this) {
-    new l_fileOutputStream, l_resourceUtil, l_filePath, l_inputStream, l_fileStreamFactory, l_b, l_index, l_e, jsave_N71670;
+    new l_fileOutputStream, l_resourceUtil, l_filePath, l_inputStream, l_fileStreamFactory, l_b, l_index, l_e, jsave_N72461;
     l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this);
     for (;;) {
         l_resourceUtil = ResourceUtil__s_getInstance_0();
@@ -151,14 +151,14 @@ public LicenseServerInitFileUtil__m_write_0(this) {
         }
     }
     {
-        jsave_N71670 = jexc;
+        jsave_N72461 = jexc;
         jexc = 0;
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+        jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
         if ((jexc != 0)) {
             return 0;
         }
         if ((jexc == 0)) {
-            jexc = jsave_N71670;
+            jexc = jsave_N72461;
         }
     }
     if ((jexc != 0)) {

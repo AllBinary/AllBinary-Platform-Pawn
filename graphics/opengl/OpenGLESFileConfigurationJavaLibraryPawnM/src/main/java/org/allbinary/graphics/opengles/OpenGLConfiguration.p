@@ -271,7 +271,7 @@ public OpenGLConfiguration__m_read_0(this) {
     return 0;
 }
 public OpenGLConfiguration__m_write_0(this) {
-    new l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N75077;
+    new l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N75197;
     l_closeable = NullCloseable__sget_NULL_CLOSEABLE();
     for (;;) {
         PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_eb34348b7bac344a)), jm_toString_0(this)), this, jr_str(jr_lit(jls_efb2a684e4afb7d5)));
@@ -334,14 +334,14 @@ public OpenGLConfiguration__m_write_0(this) {
         }
     }
     {
-        jsave_N75077 = jexc;
+        jsave_N75197 = jexc;
         jexc = 0;
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+        jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
         if ((jexc != 0)) {
             return 0;
         }
         if ((jexc == 0)) {
-            jexc = jsave_N75077;
+            jexc = jsave_N75197;
         }
     }
     if ((jexc != 0)) {
@@ -449,7 +449,7 @@ public OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked) 
     }
     l_modified = 0;
     if ((l_gameFeature == jgetf_OPENGL(l_openGLFeatureFactory))) {
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((!jm_isOpenGL_0(this))) {
                 jm_setOpenGL_1__hZ(this, 1);
                 if ((jexc != 0)) {
@@ -469,9 +469,9 @@ public OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked) 
         }
     }
     if (((l_gameFeature == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)) || (l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)))) {
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((l_gameFeature != jm_getType_0(this))) {
-                jm_setType_1__hO(this, l_gameFeature);
+                jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature);
                 if ((jexc != 0)) {
                     return 0;
                 }
@@ -480,9 +480,9 @@ public OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked) 
         }
     }
     if ((((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) || (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))) || (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)))) {
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((jm_getImageColor_0(this) != l_gameFeature)) {
-                jm_setImageColor_1__hO(this, l_gameFeature);
+                jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature);
                 if ((jexc != 0)) {
                     return 0;
                 }
@@ -511,9 +511,9 @@ public OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked) 
         }
     }
     if ((((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)) || (l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))) || (l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory)))) {
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((jm_getColor_0(this) != l_gameFeature)) {
-                jm_setColor_1__hO(this, l_gameFeature);
+                jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature);
                 if ((jexc != 0)) {
                     return 0;
                 }
@@ -522,8 +522,8 @@ public OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked) 
         }
     }
     if (((l_gameFeature == jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) || (l_gameFeature == jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory)))) {
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
-            jm_setVersionSelector_1__hO(this, l_gameFeature);
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
+            jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature);
             if ((jexc != 0)) {
                 return 0;
             }

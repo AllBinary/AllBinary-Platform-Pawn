@@ -83,7 +83,7 @@ public RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(this) {
 public RaceTrackAdjacentDropLayerFactory__m_add_1__pO(this, p_layerInterfaceFactoryInterface) {
     new l_layerInterfaceFactoryInterface;
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
     if ((jexc != 0)) {
         return 0;
     }

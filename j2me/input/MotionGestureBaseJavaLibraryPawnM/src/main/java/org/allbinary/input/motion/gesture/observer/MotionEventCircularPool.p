@@ -39,7 +39,7 @@ public MotionEventCircularPool__init_1(this, p_id) {
         return 0;
     }
     MotionEventCircularPool__initFields(this);
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
     if ((jexc != 0)) {
         return 0;
     }

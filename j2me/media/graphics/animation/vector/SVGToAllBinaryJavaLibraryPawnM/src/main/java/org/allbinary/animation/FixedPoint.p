@@ -57,14 +57,14 @@ public FixedPoint__s_getInstance_0() {
     return 0;
     return 0;
 }
-public FixedPoint__m_toFixed_1__pD(this, p_val) {
+public FixedPoint__m_toFixed_1__pD__xdouble(this, p_val) {
     new l_val;
     l_val = p_val;
     return jr_d2i((jr_fmul(l_val, 0x40F0000000000000)));
     return 0;
     return 0;
 }
-public FixedPoint__m_toFixed_1__pD(this, p_val) {
+public FixedPoint__m_toFixed_1__pD__xfloat(this, p_val) {
     new l_val;
     l_val = p_val;
     return jr_d2i((jd2f(jr_fmul(l_val, 0x40F0000000000000))));

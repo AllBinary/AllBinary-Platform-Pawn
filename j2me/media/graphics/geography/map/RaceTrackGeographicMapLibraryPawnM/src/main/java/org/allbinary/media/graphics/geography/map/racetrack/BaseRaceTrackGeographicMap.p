@@ -156,7 +156,7 @@ public BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this, p
 public BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this, p_cellPosition) {
     new l_cellPosition;
     l_cellPosition = p_cellPosition;
-    return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+    return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     return 0;
     return 0;
 }

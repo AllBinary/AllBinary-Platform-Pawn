@@ -55,7 +55,7 @@ public OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingStri
         if (jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) {
             return 0;
         }
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString);
         if ((jexc != 0)) {
             return 0;
         }
@@ -65,7 +65,7 @@ public OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingStri
         if ((jexc != 0)) {
             return 0;
         }
-        jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
         if ((jexc != 0)) {
             return 0;
         }
@@ -74,7 +74,7 @@ public OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingStri
     return 0;
 }
 public OnDemandLoader__m_initAll_2__pOS(this, p_imageCache, p_loadingString) {
-    new l_imageCache, l_loadingString, l_index, l_portion, l_onDemandResources, l_onDemandIndex, jfirst_N70714;
+    new l_imageCache, l_loadingString, l_index, l_portion, l_onDemandResources, l_onDemandIndex, jfirst_N70819;
     l_imageCache = p_imageCache;
     l_loadingString = p_loadingString;
     l_index = 0;
@@ -82,9 +82,9 @@ public OnDemandLoader__m_initAll_2__pOS(this, p_imageCache, p_loadingString) {
     l_onDemandResources = 0;
     {
         l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-        jfirst_N70714 = 1;
+        jfirst_N70819 = 1;
         for (;;) {
-            jfirst_N70714 = 0;
+            jfirst_N70819 = 0;
             if ((!(jr_predec(l_onDemandIndex) >= 0))) {
                 break;
             }
@@ -107,7 +107,7 @@ public OnDemandLoader__m_initAll_2__pOS(this, p_imageCache, p_loadingString) {
     return 0;
 }
 public OnDemandLoader__m_initLevel_4__pOOIS(this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString) {
-    new l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString, l_commonStrings, l_portion, l_index, l_onDemandArray, l_onDemandResources, l_onDemandIndex, jfirst_N71338;
+    new l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString, l_commonStrings, l_portion, l_index, l_onDemandArray, l_onDemandResources, l_onDemandIndex, jfirst_N71443;
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     l_imageCache = p_imageCache;
     l_level = p_level;
@@ -129,9 +129,9 @@ public OnDemandLoader__m_initLevel_4__pOOIS(this, p_layerPlacementInterfaceBasic
     l_onDemandResources = 0;
     {
         l_onDemandIndex = jr_alen(l_onDemandArray);
-        jfirst_N71338 = 1;
+        jfirst_N71443 = 1;
         for (;;) {
-            jfirst_N71338 = 0;
+            jfirst_N71443 = 0;
             if ((!(jr_predec(l_onDemandIndex) >= 0))) {
                 break;
             }

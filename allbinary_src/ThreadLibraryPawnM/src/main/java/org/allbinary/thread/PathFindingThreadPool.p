@@ -60,7 +60,7 @@ public PathFindingThreadPool__new_3(p_poolName, p_numThreads, p_priority) {
 public PathFindingThreadPool__m_runTaskWithPriority_1__pO(this, p_task) {
     new l_task;
     l_task = p_task;
-    ThreadPool__m_runTaskWithPriority_1__hO(this, l_task);
+    ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
     if ((jexc != 0)) {
         return 0;
     }
@@ -70,7 +70,7 @@ public PathFindingThreadPool__m_runTaskWithPriority_1__pO(this, p_task) {
 public PathFindingThreadPool__m_runTask_1__pO(this, p_task) {
     new l_task;
     l_task = p_task;
-    ThreadPool__m_runTask_1__hO(this, l_task);
+    ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
     if ((jexc != 0)) {
         return 0;
     }

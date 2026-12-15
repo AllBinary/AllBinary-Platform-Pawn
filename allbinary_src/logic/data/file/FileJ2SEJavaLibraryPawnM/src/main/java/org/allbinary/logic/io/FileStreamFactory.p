@@ -67,11 +67,11 @@ public FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this, p_path, p_fi
     if ((jexc != 0)) {
         return 0;
     }
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if ((jexc != 0)) {
         return 0;
     }
-    return AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+    return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     return 0;
     return 0;
 }
@@ -83,7 +83,7 @@ public FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this, p_path, p_f
     if ((jexc != 0)) {
         return 0;
     }
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if ((jexc != 0)) {
         return 0;
     }
@@ -97,7 +97,7 @@ public FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this, p_path, p_f
             return 0;
         }
     }
-    return AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+    return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     return 0;
     return 0;
 }
@@ -109,7 +109,7 @@ public FileStreamFactory__m_delete_2__pSS(this, p_path, p_fileName) {
     if ((jexc != 0)) {
         return 0;
     }
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if ((jexc != 0)) {
         return 0;
     }

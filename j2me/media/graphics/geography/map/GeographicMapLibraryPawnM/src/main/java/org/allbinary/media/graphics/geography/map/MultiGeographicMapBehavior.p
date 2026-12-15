@@ -48,7 +48,7 @@ public MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this, p_geographicMap
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
-            l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
+            l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
             if ((jexc != 0)) {
                 break;
             }

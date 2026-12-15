@@ -59,7 +59,7 @@ public FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() {
     return 0;
 }
 public FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this, p_resource, p_layer) {
-    new l_resource, l_layer, l_featureReleaseList, l_size, l_index, jfirst_N69844, l_featureInterface, l_list;
+    new l_resource, l_layer, l_featureReleaseList, l_size, l_index, jfirst_N69859, l_featureInterface, l_list;
     l_resource = p_resource;
     l_layer = p_layer;
     l_featureReleaseList = jm_getList_0(this);
@@ -72,12 +72,12 @@ public FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipLis
     }
     {
         l_index = 0;
-        jfirst_N69844 = 1;
+        jfirst_N69859 = 1;
         for (;;) {
-            if ((!jfirst_N69844)) {
+            if ((!jfirst_N69859)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N69844 = 0;
+            jfirst_N69859 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -91,7 +91,7 @@ public FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipLis
                     break;
                 }
                 if ((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))) {
-                    return jm_duplicate_2__hOO(this, l_list, l_layer);
+                    return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer);
                 }
             }
         }
@@ -107,7 +107,7 @@ public FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipLis
     return 0;
 }
 public FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this, p_list, p_layer) {
-    new l_list, l_layer, l_pointFactory, l_newList, l_size, l_index, jfirst_N70436, l_relativeRelationship;
+    new l_list, l_layer, l_pointFactory, l_newList, l_size, l_index, jfirst_N70451, l_relativeRelationship;
     l_list = p_list;
     l_layer = p_layer;
     l_pointFactory = PointFactory__s_getInstance_0();
@@ -124,12 +124,12 @@ public FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this, p_l
     }
     {
         l_index = 0;
-        jfirst_N70436 = 1;
+        jfirst_N70451 = 1;
         for (;;) {
-            if ((!jfirst_N70436)) {
+            if ((!jfirst_N70451)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N70436 = 0;
+            jfirst_N70451 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -137,7 +137,7 @@ public FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this, p_l
             if ((jexc != 0)) {
                 break;
             }
-            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+            jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
             if ((jexc != 0)) {
                 break;
             }

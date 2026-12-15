@@ -59,8 +59,8 @@ public BasicLayerProcessor__new_0() {
 public BasicLayerProcessor__m_add_1__pO(this, p_layerInterface) {
     new l_layerInterface;
     l_layerInterface = p_layerInterface;
-    if ((!jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+    if ((!jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
+        jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface);
         if ((jexc != 0)) {
             return 0;
         }

@@ -50,7 +50,7 @@ public WorkWaypoint__new_1(p_ownerLayer) {
     return 0;
 }
 public WorkWaypoint__m_visit_1__pO(this, p_unitLayer) {
-    new l_unitLayer, l_size, l_occupyList, l_outOfResources, l_geologicalGeographicMapCellPosition, l_geologicalResource, l_index, jfirst_N79331, l_maxResourceLoad, l_waypointInfoHudPaintable, l_unitWaypointBehavior, l_rtsLayer;
+    new l_unitLayer, l_size, l_occupyList, l_outOfResources, l_geologicalGeographicMapCellPosition, l_geologicalResource, l_index, jfirst_N79346, l_maxResourceLoad, l_waypointInfoHudPaintable, l_unitWaypointBehavior, l_rtsLayer;
     l_unitLayer = p_unitLayer;
     if ((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0))) {
         return 0;
@@ -69,9 +69,9 @@ public WorkWaypoint__m_visit_1__pO(this, p_unitLayer) {
         l_geologicalResource = 0;
         {
             l_index = jm_size_0(l_occupyList);
-            jfirst_N79331 = 1;
+            jfirst_N79346 = 1;
             for (;;) {
-                jfirst_N79331 = 0;
+                jfirst_N79346 = 0;
                 if ((!(jr_predec(l_index) >= 0))) {
                     break;
                 }
@@ -125,13 +125,13 @@ public WorkWaypoint__m_visit_1__pO(this, p_unitLayer) {
                     break;
                 }
                 if (jm_isDestroyed_0(l_rtsLayer)) {
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                    jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                     if ((jexc != 0)) {
                         break;
                     }
                 }
                 else {
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+                    jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer);
                     if ((jexc != 0)) {
                         break;
                     }

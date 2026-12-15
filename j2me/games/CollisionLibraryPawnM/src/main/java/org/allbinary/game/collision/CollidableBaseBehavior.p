@@ -92,7 +92,7 @@ public CollidableBaseBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collis
     new l_ownerLayer, l_collisionLayer;
     l_ownerLayer = p_ownerLayer;
     l_collisionLayer = p_collisionLayer;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
     return 0;
     return 0;
 }
@@ -100,7 +100,7 @@ public CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer,
     new l_ownerLayer, l_collidableInterfaceCompositeInterface;
     l_ownerLayer = p_ownerLayer;
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
     return 0;
     return 0;
 }

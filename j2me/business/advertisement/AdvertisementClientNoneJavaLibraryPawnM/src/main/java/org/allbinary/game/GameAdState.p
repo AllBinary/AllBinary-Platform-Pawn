@@ -49,7 +49,7 @@ public GameAdState__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent)
 public GameAdState__m_onEvent_1__pO(this, p_eventObject) {
     new l_eventObject;
     l_eventObject = p_eventObject;
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

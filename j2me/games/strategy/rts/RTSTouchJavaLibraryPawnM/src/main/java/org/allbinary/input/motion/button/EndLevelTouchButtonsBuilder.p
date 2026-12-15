@@ -61,7 +61,7 @@ public EndLevelTouchButtonsBuilder__m_getList_0(this) {
         if ((jexc != 0)) {
             break;
         }
-        jm_addList_1__hO(this, l_list);
+        jm_addList_1__hO__xBasicArrayList(this, l_list);
         if ((jexc != 0)) {
             break;
         }

@@ -65,7 +65,7 @@ public BasicPersitance__new_1(p_recordId) {
 public BasicPersitance__m_deleteRecoreStore_1__pO(this, p_abeClientInformation) {
     new l_abeClientInformation;
     l_abeClientInformation = p_abeClientInformation;
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation));
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation));
     if ((jexc != 0)) {
         return 0;
     }
@@ -94,7 +94,7 @@ public BasicPersitance__m_deleteAll_1__pO(this, p_abeClientInformation) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer));
             if ((jexc != 0)) {
                 break;
             }
@@ -120,7 +120,7 @@ public BasicPersitance__m_delete_2__pOI(this, p_abeClientInformation, p_deleteId
         if ((jexc != 0)) {
             break;
         }
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         if ((jexc != 0)) {
             break;
         }
@@ -164,7 +164,7 @@ public BasicPersitance__m_delete_2__pOI(this, p_abeClientInformation, p_deleteId
 public BasicPersitance__m_getRecordId_1__pO(this, p_abeClientInformation) {
     new l_abeClientInformation;
     l_abeClientInformation = p_abeClientInformation;
-    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
     return 0;
     return 0;
 }

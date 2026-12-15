@@ -59,7 +59,7 @@ public PlayerComposite__new_2(p_player, p_repeatTime) {
 public PlayerComposite__m_addPlayerListener_1__pO(this, p_playerListener) {
     new l_playerListener;
     l_playerListener = p_playerListener;
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     if ((jexc != 0)) {
         return 0;
     }
@@ -69,7 +69,7 @@ public PlayerComposite__m_addPlayerListener_1__pO(this, p_playerListener) {
 public PlayerComposite__m_removePlayerListener_1__pO(this, p_playerListener) {
     new l_playerListener;
     l_playerListener = p_playerListener;
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     if ((jexc != 0)) {
         return 0;
     }

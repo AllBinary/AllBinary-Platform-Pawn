@@ -68,8 +68,8 @@ public DownGameKeyEventHandlerBase__new_0() {
 public DownGameKeyEventHandlerBase__m_addListener_1__pO(this, p_playerGameInput) {
     new l_playerGameInput;
     l_playerGameInput = p_playerGameInput;
-    if ((!jm_contains_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
-        jm_add_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+    if ((!jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
+        jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
         if ((jexc != 0)) {
             return 0;
         }
@@ -92,11 +92,11 @@ public DownGameKeyEventHandlerBase__m_removeAllListeners_0(this) {
 public DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -106,11 +106,11 @@ public DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this, p
 public DownGameKeyEventHandlerBase__m_removeListener_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -133,7 +133,7 @@ public DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_onDownGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -155,7 +155,7 @@ public DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject) {
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }
@@ -167,7 +167,7 @@ public DownGameKeyEventHandlerBase__m_process_2__pOO(this, p_eventObject, p_even
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_downGameKeyEventListenerInterface = l_eventListenerInterface;
-    jm_onDownGameKeyEvent_1__hO(l_downGameKeyEventListenerInterface, l_eventObject);
+    jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_downGameKeyEventListenerInterface, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

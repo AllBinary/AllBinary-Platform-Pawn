@@ -90,7 +90,7 @@ public GLUtil__m_makeFloatBuffer3_3__pDDD(this, p_p_a, p_p_b, p_p_c) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     if ((jexc != 0)) {
         return 0;
     }
@@ -132,7 +132,7 @@ public GLUtil__m_makeFloatBuffer4_4__pDDDD(this, p_p_a, p_p_b, p_p_c, p_p_d) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     if ((jexc != 0)) {
         return 0;
     }
@@ -171,7 +171,7 @@ public GLUtil__m_makeFloatBuffer_1__pO(this, p_byteBuffer) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     if ((jexc != 0)) {
         return 0;
     }

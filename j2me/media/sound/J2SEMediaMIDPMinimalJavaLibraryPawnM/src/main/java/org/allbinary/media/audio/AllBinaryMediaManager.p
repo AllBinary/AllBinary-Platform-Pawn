@@ -129,8 +129,8 @@ public AllBinaryMediaManager__s_createPlayer_1__pS(p_resource) {
     new l_resource, l_inputStream, l_bufferedInputStream, l_e, l_logUtil, l_commonString;
     AllBinaryMediaManager__clinit();
     l_resource = p_resource;
-    if (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR())) {
-        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())));
+    if ((((l_resource != 0) && (Manager__sget_TONE_DEVICE_LOCATOR() != 0)) && jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()))) {
+        return AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())));
     }
     else if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) {
         for (;;) {

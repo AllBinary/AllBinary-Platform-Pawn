@@ -73,8 +73,8 @@ public EnumerationUtil__m_getAsArray_1__pO(this, p_enumeration) {
     if ((jexc != 0)) {
         return 0;
     }
-    while (jm_hasMoreElements_1__hO(this, l_enumeration)) {
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
+    while (jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration)) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration));
         if ((jexc != 0)) {
             break;
         }

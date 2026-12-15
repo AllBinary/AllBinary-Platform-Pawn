@@ -38,7 +38,7 @@ public LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasicCo
     if ((jexc != 0)) {
         return 0;
     }
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     if ((jexc != 0)) {
         return 0;
     }
@@ -79,7 +79,7 @@ public LoadGameForm__m_initCommands_1__pO(this, p_cmdListener) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if ((jexc != 0)) {
         return 0;
     }
@@ -97,7 +97,7 @@ public LoadGameForm__m_update_0(this) {
         return 0;
     }
     if ((jm_size_0(l_list) > 0)) {
-        jm_add_3__hOSI(this, l_list, jr_str(jr_lit(jls_27ba9018f6d7d1a5)), Choice__sget_EXCLUSIVE());
+        jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jr_lit(jls_27ba9018f6d7d1a5)), Choice__sget_EXCLUSIVE());
         if ((jexc != 0)) {
             return 0;
         }
@@ -122,7 +122,7 @@ public LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option) {
     l_list = p_list;
     l_name = p_name;
     l_option = p_option;
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
     if ((jexc != 0)) {
         return 0;
     }
@@ -140,7 +140,7 @@ public LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option) {
     return 0;
 }
 public LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option) {
-    new l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N80747, l_anyType;
+    new l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N81226, l_anyType;
     l_list = p_list;
     l_name = p_name;
     l_option = p_option;
@@ -156,12 +156,12 @@ public LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option) {
     }
     {
         l_index = 0;
-        jfirst_N80747 = 1;
+        jfirst_N81226 = 1;
         for (;;) {
-            if ((!jfirst_N80747)) {
+            if ((!jfirst_N81226)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N80747 = 0;
+            jfirst_N81226 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

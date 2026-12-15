@@ -61,7 +61,7 @@ public CountedLayerInterfaceFactoryPart__init_2(this, p_total, p_countedPickedUp
     if ((jexc != 0)) {
         return 0;
     }
-    jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory);
     if ((jexc != 0)) {
         return 0;
     }
@@ -101,7 +101,7 @@ public CountedLayerInterfaceFactoryPart__m_init_2__pIO(this, p_total, p_countedP
     new l_total, l_countedPickedUpLayerInterfaceFactory;
     l_total = p_total;
     l_countedPickedUpLayerInterfaceFactory = p_countedPickedUpLayerInterfaceFactory;
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
     if ((jexc != 0)) {
         return 0;
     }
@@ -120,7 +120,7 @@ public CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this, p_hashtabl
         if ((jexc != 0)) {
             return 0;
         }
-        return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
+        return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
     }
     else {
         jthrow(Exception__new_1(jr_str(jr_lit(jls_fd01e41b821a1360))));
@@ -151,7 +151,7 @@ public CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this, p_total) {
 public CountedLayerInterfaceFactoryPart__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

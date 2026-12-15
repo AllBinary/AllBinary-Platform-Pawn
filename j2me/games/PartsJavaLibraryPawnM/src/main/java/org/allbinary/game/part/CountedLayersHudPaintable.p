@@ -96,9 +96,9 @@ public CountedLayersHudPaintable__m_updateMeasurement_1__pO(this, p_graphics) {
     return 0;
 }
 public CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics) {
-    new l_graphics, l_lastWidth, l_widthEdge, l_size, l_count, l_y, l_countedLayerInterfaceFactory, l_pickedUpLayerInterfaceFactoryInterface, l_layerInterface, l_charArray, l_index, jfirst_N73070;
+    new l_graphics, l_lastWidth, l_widthEdge, l_size, l_count, l_y, l_countedLayerInterfaceFactory, l_pickedUpLayerInterfaceFactoryInterface, l_layerInterface, l_charArray, l_index, jfirst_N73085;
     l_graphics = p_graphics;
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -116,12 +116,12 @@ public CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics) {
     l_charArray = 0;
     {
         l_index = CountedLayersHudPaintable__uget_startIndex(this);
-        jfirst_N73070 = 1;
+        jfirst_N73085 = 1;
         for (;;) {
-            if ((!jfirst_N73070)) {
+            if ((!jfirst_N73085)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N73070 = 0;
+            jfirst_N73085 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -143,7 +143,7 @@ public CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_paint_1__hO(l_layerInterface, l_graphics);
+                jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -151,7 +151,7 @@ public CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics);
+                jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics);
                 if ((jexc != 0)) {
                     break;
                 }

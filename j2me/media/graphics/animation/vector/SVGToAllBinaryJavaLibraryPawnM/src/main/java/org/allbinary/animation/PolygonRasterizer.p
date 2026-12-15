@@ -53,7 +53,7 @@ public PolygonRasterizer__s_getInstance_0() {
     return 0;
 }
 public PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height) {
-    new l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height, l_pointCount, l_i, jfirst_N66171;
+    new l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height, l_pointCount, l_i, jfirst_N66157;
     l_svgPath = p_svgPath;
     l_pathX = p_pathX;
     l_pathY = p_pathY;
@@ -66,12 +66,12 @@ public PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_pathX, 
     }
     {
         l_i = 0;
-        jfirst_N66171 = 1;
+        jfirst_N66157 = 1;
         for (;;) {
-            if ((!jfirst_N66171)) {
+            if ((!jfirst_N66157)) {
                 l_i = ji((l_i + 1));
             }
-            jfirst_N66171 = 0;
+            jfirst_N66157 = 0;
             if ((!(l_i < jr_alen(l_pixelBuffer)))) {
                 break;
             }
@@ -93,9 +93,9 @@ public PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_pathX, 
     return 0;
 }
 public PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB) {
-    new l_polyX, l_polyY, l_numPoints, l_buffer, l_width, l_height, l_colorRGB, l_fixedPoint, l_x, l_y, l_minY, l_maxY, l_i, jfirst_N66781, l_scanlineX, l_scanY;
-    new jfirst_N67299, l_intersectCount, jfirst_N67334, l_next, l_x1, l_y1, l_x2, l_y2, l_interX, jfirst_N67936, l_j, jfirst_N67944, l_temp, jfirst_N68295, l_startX, l_endX;
-    new l_rowOffset, l_pixelX, jfirst_N68580;
+    new l_polyX, l_polyY, l_numPoints, l_buffer, l_width, l_height, l_colorRGB, l_fixedPoint, l_x, l_y, l_minY, l_maxY, l_i, jfirst_N66767, l_scanlineX, l_scanY;
+    new jfirst_N67285, l_intersectCount, jfirst_N67320, l_next, l_x1, l_y1, l_x2, l_y2, l_interX, jfirst_N67922, l_j, jfirst_N67930, l_temp, jfirst_N68281, l_startX, l_endX;
+    new l_rowOffset, l_pixelX, jfirst_N68566;
     l_polyX = p_polyX;
     l_polyY = p_polyY;
     l_numPoints = p_numPoints;
@@ -122,12 +122,12 @@ public PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_nu
     l_maxY = 0;
     {
         l_i = 0;
-        jfirst_N66781 = 1;
+        jfirst_N66767 = 1;
         for (;;) {
-            if ((!jfirst_N66781)) {
+            if ((!jfirst_N66767)) {
                 l_i = ji((l_i + 1));
             }
-            jfirst_N66781 = 0;
+            jfirst_N66767 = 0;
             if ((!(l_i < l_numPoints))) {
                 break;
             }
@@ -168,24 +168,24 @@ public PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_nu
     }
     {
         l_scanY = l_minY;
-        jfirst_N67299 = 1;
+        jfirst_N67285 = 1;
         for (;;) {
-            if ((!jfirst_N67299)) {
+            if ((!jfirst_N67285)) {
                 l_scanY = ji((l_scanY + 1));
             }
-            jfirst_N67299 = 0;
+            jfirst_N67285 = 0;
             if ((!(l_scanY <= l_maxY))) {
                 break;
             }
             l_intersectCount = 0;
             {
                 l_i = 0;
-                jfirst_N67334 = 1;
+                jfirst_N67320 = 1;
                 for (;;) {
-                    if ((!jfirst_N67334)) {
+                    if ((!jfirst_N67320)) {
                         l_i = ji((l_i + 1));
                     }
-                    jfirst_N67334 = 0;
+                    jfirst_N67320 = 0;
                     if ((!(l_i < l_numPoints))) {
                         break;
                     }
@@ -216,23 +216,23 @@ public PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_nu
             }
             {
                 l_i = 0;
-                jfirst_N67936 = 1;
+                jfirst_N67922 = 1;
                 for (;;) {
-                    if ((!jfirst_N67936)) {
+                    if ((!jfirst_N67922)) {
                         l_i = ji((l_i + 1));
                     }
-                    jfirst_N67936 = 0;
+                    jfirst_N67922 = 0;
                     if ((!(l_i < ji((l_intersectCount - 1))))) {
                         break;
                     }
                     {
                         l_j = ji((l_i + 1));
-                        jfirst_N67944 = 1;
+                        jfirst_N67930 = 1;
                         for (;;) {
-                            if ((!jfirst_N67944)) {
+                            if ((!jfirst_N67930)) {
                                 l_j = ji((l_j + 1));
                             }
-                            jfirst_N67944 = 0;
+                            jfirst_N67930 = 0;
                             if ((!(l_j < l_intersectCount))) {
                                 break;
                             }
@@ -262,12 +262,12 @@ public PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_nu
             }
             {
                 l_i = 0;
-                jfirst_N68295 = 1;
+                jfirst_N68281 = 1;
                 for (;;) {
-                    if ((!jfirst_N68295)) {
+                    if ((!jfirst_N68281)) {
                         l_i = ji((l_i + 2));
                     }
-                    jfirst_N68295 = 0;
+                    jfirst_N68281 = 0;
                     if ((!(l_i < l_intersectCount))) {
                         break;
                     }
@@ -291,12 +291,12 @@ public PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_nu
                     l_rowOffset = ji((l_scanY * l_width));
                     {
                         l_pixelX = l_startX;
-                        jfirst_N68580 = 1;
+                        jfirst_N68566 = 1;
                         for (;;) {
-                            if ((!jfirst_N68580)) {
+                            if ((!jfirst_N68566)) {
                                 l_pixelX = ji((l_pixelX + 1));
                             }
-                            jfirst_N68580 = 0;
+                            jfirst_N68566 = 0;
                             if ((!(l_pixelX <= l_endX))) {
                                 break;
                             }

@@ -60,7 +60,7 @@ public CheatGameInputProcessor__new_1(p_gameCanvas) {
     return 0;
 }
 public CheatGameInputProcessor__m_update_0(this) {
-    new l_gameLayerManager, l_list, l_size, l_index, jfirst_N83136, l_anyType, l_key, l_e;
+    new l_gameLayerManager, l_list, l_size, l_index, jfirst_N83214, l_anyType, l_key, l_e;
     for (;;) {
         l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this));
         if ((jexc != 0)) {
@@ -76,12 +76,12 @@ public CheatGameInputProcessor__m_update_0(this) {
         }
         {
             l_index = 0;
-            jfirst_N83136 = 1;
+            jfirst_N83214 = 1;
             for (;;) {
-                if ((!jfirst_N83136)) {
+                if ((!jfirst_N83214)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N83136 = 0;
+                jfirst_N83214 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -89,7 +89,7 @@ public CheatGameInputProcessor__m_update_0(this) {
                 if ((jexc != 0)) {
                     break;
                 }
-                l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+                l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
                 if ((jexc != 0)) {
                     break;
                 }

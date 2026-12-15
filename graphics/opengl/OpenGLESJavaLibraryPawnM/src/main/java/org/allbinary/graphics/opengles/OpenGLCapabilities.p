@@ -313,7 +313,7 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
         }
         if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) {
             if (OpenGLCapabilities__uget_vertexBufferObjectSupport(this)) {
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
                 if ((jexc != 0)) {
                     break;
                 }
@@ -335,7 +335,7 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
                 if ((jexc != 0)) {
                     break;
                 }
@@ -354,7 +354,7 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
             if ((jexc != 0)) {
                 break;
             }
@@ -500,7 +500,7 @@ public OpenGLCapabilities__m_isTextureSizeValid_1__pI(this, p_widthAndHeight) {
     return 0;
 }
 public OpenGLCapabilities__m_toString_0(this) {
-    new l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N79144, l_e, l_commonStrings;
+    new l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N80327, l_e, l_commonStrings;
     l_commonSeps = CommonSeps__s_getInstance_0();
     if ((jexc != 0)) {
         return 0;
@@ -590,7 +590,7 @@ public OpenGLCapabilities__m_toString_0(this) {
         if ((jexc != 0)) {
             break;
         }
-        l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
+        l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
         if ((jexc != 0)) {
             break;
         }
@@ -600,12 +600,12 @@ public OpenGLCapabilities__m_toString_0(this) {
         }
         {
             l_index = 0;
-            jfirst_N79144 = 1;
+            jfirst_N80327 = 1;
             for (;;) {
-                if ((!jfirst_N79144)) {
+                if ((!jfirst_N80327)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N79144 = 0;
+                jfirst_N80327 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }

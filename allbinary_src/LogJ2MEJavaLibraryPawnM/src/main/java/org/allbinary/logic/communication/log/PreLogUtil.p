@@ -77,7 +77,7 @@ public PreLogUtil__s_putOE_4__pSOSO(p_specialMessage, p_anyType, p_functionName,
             return 0;
         }
     }
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
     if ((jexc != 0)) {
         return 0;
     }
@@ -112,7 +112,7 @@ public PreLogUtil__s_putSE_4__pSSSO(p_specialMessage, p_className, p_functionNam
     l_className = p_className;
     l_functionName = p_functionName;
     l_exception = p_exception;
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
     if ((jexc != 0)) {
         return 0;
     }

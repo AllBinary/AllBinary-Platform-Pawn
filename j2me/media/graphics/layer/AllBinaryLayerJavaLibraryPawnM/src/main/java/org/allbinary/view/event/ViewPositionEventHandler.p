@@ -61,8 +61,8 @@ public ViewPositionEventHandler__new_0() {
 public ViewPositionEventHandler__m_addListener_1__pO(this, p_layerInterface) {
     new l_layerInterface;
     l_layerInterface = p_layerInterface;
-    if ((!jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface))) {
-        jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface);
+    if ((!jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))) {
+        jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface);
         if ((jexc != 0)) {
             return 0;
         }
@@ -85,11 +85,11 @@ public ViewPositionEventHandler__m_removeAllListeners_0(this) {
 public ViewPositionEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface) {
     new l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -97,13 +97,13 @@ public ViewPositionEventHandler__m_removeListener_1__pO(this, p_eventListenerInt
     return 0;
 }
 public ViewPositionEventHandler__m_fireEvent_1__pO(this, p_eventObject) {
-    new l_eventObject, l_index, jfirst_N69686, l_layerInterface, l_e;
+    new l_eventObject, l_index, jfirst_N69701, l_layerInterface, l_e;
     l_eventObject = p_eventObject;
     {
         l_index = jm_size_0(ViewPositionEventHandler__uget_list(this));
-        jfirst_N69686 = 1;
+        jfirst_N69701 = 1;
         for (;;) {
-            jfirst_N69686 = 0;
+            jfirst_N69701 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -112,7 +112,7 @@ public ViewPositionEventHandler__m_fireEvent_1__pO(this, p_eventObject) {
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+                jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -134,7 +134,7 @@ public ViewPositionEventHandler__m_fireEvent_1__pO(this, p_eventObject) {
     if ((jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }
@@ -146,7 +146,7 @@ public ViewPositionEventHandler__m_process_2__pOO(this, p_eventObject, p_eventLi
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_viewPositionEventListenerInterface = (l_eventListenerInterface);
-    jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject);
+    jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject);
     if ((jexc != 0)) {
         return 0;
     }

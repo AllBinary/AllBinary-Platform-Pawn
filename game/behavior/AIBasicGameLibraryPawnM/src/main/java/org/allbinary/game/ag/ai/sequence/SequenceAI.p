@@ -55,7 +55,7 @@ public SequenceAI__new_3(p_artificialIntelligenceInterfaceArray, p_ownerLayerInt
 public SequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
     new l_allBinaryLayerManager;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
+    jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
     if ((jexc != 0)) {
         return 0;
     }

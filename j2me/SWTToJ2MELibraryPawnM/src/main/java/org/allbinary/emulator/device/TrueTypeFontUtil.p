@@ -101,7 +101,7 @@ public TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_ce
                 if ((jexc != 0)) {
                     break;
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 if ((jexc != 0)) {
                     break;
                 }
@@ -116,7 +116,7 @@ public TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_ce
                 if ((jexc != 0)) {
                     break;
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 if ((jexc != 0)) {
                     break;
                 }
@@ -131,7 +131,7 @@ public TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_ce
                 if ((jexc != 0)) {
                     break;
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 if ((jexc != 0)) {
                     break;
                 }
@@ -166,7 +166,7 @@ public TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_ce
     return 0;
 }
 public TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this) {
-    new l_image, l_imageLoader, l_width, l_height, l_pixels, l_imageData, l_index, jfirst_N81788, l_row, jfirst_N81903;
+    new l_image, l_imageLoader, l_width, l_height, l_pixels, l_imageData, l_index, jfirst_N81920, l_row, jfirst_N82035;
     l_image = jm_getFontBitmap_3__hNUU(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
     if ((jexc != 0)) {
         return 0;
@@ -197,12 +197,12 @@ public TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this) {
     }
     {
         l_index = 0;
-        jfirst_N81788 = 1;
+        jfirst_N81920 = 1;
         for (;;) {
-            if ((!jfirst_N81788)) {
+            if ((!jfirst_N81920)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N81788 = 0;
+            jfirst_N81920 = 0;
             if ((!(l_index < jr_alen(l_pixels)))) {
                 break;
             }
@@ -217,12 +217,12 @@ public TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this) {
     }
     {
         l_row = 0;
-        jfirst_N81903 = 1;
+        jfirst_N82035 = 1;
         for (;;) {
-            if ((!jfirst_N81903)) {
+            if ((!jfirst_N82035)) {
                 l_row = ji((l_row + 1));
             }
-            jfirst_N81903 = 0;
+            jfirst_N82035 = 0;
             if ((!(l_row < l_height))) {
                 break;
             }
@@ -252,7 +252,7 @@ public TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this) {
 }
 public TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize, p_basicColor) {
     new l_filename, l_cellSize, l_basicColor, l_cellsPerRow2, l_cellsPerRow3, l_cellsPerRow4, l_cellsPerRow5, l_cellsPerRow6, l_cellsPerRow7, l_image, l_graphics, l_biggestHeight, l_bounds, l_x, l_y, l_index;
-    new jfirst_N82923;
+    new jfirst_N83055;
     l_filename = p_filename;
     l_cellSize = p_cellSize;
     l_basicColor = p_basicColor;
@@ -283,12 +283,12 @@ public TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize, p
     l_y = 0;
     {
         l_index = 0;
-        jfirst_N82923 = 1;
+        jfirst_N83055 = 1;
         for (;;) {
-            if ((!jfirst_N82923)) {
+            if ((!jfirst_N83055)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N82923 = 0;
+            jfirst_N83055 = 0;
             if ((!(l_index < TrueTypeFontUtil__uget_size(this)))) {
                 break;
             }
@@ -350,7 +350,7 @@ public TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize, p
     return 0;
 }
 public TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize) {
-    new l_filename, l_fontSize, l_commonStrings, l_index, jfirst_N84071, l_shortPatternIndex, l_w;
+    new l_filename, l_fontSize, l_commonStrings, l_index, jfirst_N84203, l_shortPatternIndex, l_w;
     l_filename = p_filename;
     l_fontSize = p_fontSize;
     l_commonStrings = CommonStrings__s_getInstance_0();
@@ -359,12 +359,12 @@ public TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize) {
     }
     {
         l_index = 0;
-        jfirst_N84071 = 1;
+        jfirst_N84203 = 1;
         for (;;) {
-            if ((!jfirst_N84071)) {
+            if ((!jfirst_N84203)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N84071 = 0;
+            jfirst_N84203 = 0;
             if ((!(l_index < TrueTypeFontUtil__uget_size(this)))) {
                 break;
             }

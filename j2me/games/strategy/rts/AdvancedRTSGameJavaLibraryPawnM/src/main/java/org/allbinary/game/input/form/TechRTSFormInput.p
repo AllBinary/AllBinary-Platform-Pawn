@@ -52,7 +52,7 @@ public TechRTSFormInput__new_1(p_groupInterface) {
 public TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager) {
     new l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     if ((jexc != 0)) {
         return 0;
     }
@@ -75,7 +75,7 @@ public TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLa
     l_layerManager = p_layerManager;
     l_item = p_item;
     l_itemIndex = p_itemIndex;
-    RTSFormInput__m_process_1__hO(this, l_layerManager);
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager);
     if ((jexc != 0)) {
         return 0;
     }

@@ -133,11 +133,11 @@ public OpenGLUtil__m_onSurfaceCreated_2__pOO(this, p_gl, p_loadTextures) {
     l_gl = p_gl;
     l_loadTextures = p_loadTextures;
     for (;;) {
-        jm_load_1__hO(l_loadTextures, l_gl);
+        jm_load_1__hO__xGL10(l_loadTextures, l_gl);
         if ((jexc != 0)) {
             break;
         }
-        jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl);
+        jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl);
         if ((jexc != 0)) {
             break;
         }
@@ -176,11 +176,11 @@ public OpenGLUtil__m_onSurfaceChanged_2__pOO(this, p_gl, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_update_1__hO(l_progressCanvas, l_graphics);
+    jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
+    jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
     if ((jexc != 0)) {
         return 0;
     }
@@ -188,7 +188,7 @@ public OpenGLUtil__m_onSurfaceChanged_2__pOO(this, p_gl, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_set_1__hO(this, l_gl);
+    jm_set_1__hO__xGL10(this, l_gl);
     if ((jexc != 0)) {
         return 0;
     }
@@ -198,13 +198,13 @@ public OpenGLUtil__m_onSurfaceChanged_2__pOO(this, p_gl, p_graphics) {
 public OpenGLUtil__m_addImage_1__pO(this, p_image) {
     new l_image, l_encapsulateImage;
     l_image = p_image;
-    l_encapsulateImage = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
+    l_encapsulateImage = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
     if ((jexc != 0)) {
         return 0;
     }
     if ((l_encapsulateImage != l_image)) {
         {
-            jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage);
+            jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -229,8 +229,8 @@ public OpenGLUtil__m_addRunnable_1__pO(this, p_runnable) {
     new l_runnable;
     l_runnable = p_runnable;
     {
-        if ((!jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable))) {
-            jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
+        if ((!jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable))) {
+            jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -244,7 +244,7 @@ public OpenGLUtil__m_addRunnable_1__pO(this, p_runnable) {
     return 0;
 }
 public OpenGLUtil__m_processRunnables_0(this) {
-    new l_runnable, l_size, l_index, jfirst_N88818;
+    new l_runnable, l_size, l_index, jfirst_N88931;
     {
         l_runnable = 0;
         l_size = jm_size_0(OpenGLUtil__uget_runnableList(this));
@@ -253,12 +253,12 @@ public OpenGLUtil__m_processRunnables_0(this) {
         }
         {
             l_index = 0;
-            jfirst_N88818 = 1;
+            jfirst_N88931 = 1;
             for (;;) {
-                if ((!jfirst_N88818)) {
+                if ((!jfirst_N88931)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N88818 = 0;
+                jfirst_N88931 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -284,7 +284,7 @@ public OpenGLUtil__m_processRunnables_0(this) {
     return 0;
 }
 public OpenGLUtil__m_set_1__pO(this, p_gl) {
-    new l_gl, l_size, l_image, l_index2, jfirst_N89117;
+    new l_gl, l_size, l_image, l_index2, jfirst_N89230;
     l_gl = p_gl;
     l_size = jm_size_0(OpenGLUtil__uget_list(this));
     if ((jexc != 0)) {
@@ -293,12 +293,12 @@ public OpenGLUtil__m_set_1__pO(this, p_gl) {
     l_image = 0;
     {
         l_index2 = 0;
-        jfirst_N89117 = 1;
+        jfirst_N89230 = 1;
         for (;;) {
-            if ((!jfirst_N89117)) {
+            if ((!jfirst_N89230)) {
                 l_index2 = ji((l_index2 + 1));
             }
-            jfirst_N89117 = 0;
+            jfirst_N89230 = 0;
             if ((!(l_index2 < l_size))) {
                 break;
             }
@@ -306,7 +306,7 @@ public OpenGLUtil__m_set_1__pO(this, p_gl) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_set_1__hO(l_image, l_gl);
+            jm_set_1__hO__xGL10(l_image, l_gl);
             if ((jexc != 0)) {
                 break;
             }

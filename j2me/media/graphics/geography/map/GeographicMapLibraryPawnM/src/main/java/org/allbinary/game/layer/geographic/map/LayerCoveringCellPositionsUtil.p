@@ -68,7 +68,7 @@ public LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this, p_geographicMa
     if ((jexc != 0)) {
         return 0;
     }
-    return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+    return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
     return 0;
     return 0;
 }
@@ -96,7 +96,7 @@ public LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this, p_geographicMapIn
     if ((l_rows == 0)) {
         l_rows = 1;
     }
-    return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+    return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
     return 0;
     return 0;
 }

@@ -114,7 +114,7 @@ public CompoundIndexedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y) {
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
     if ((jexc != 0)) {
         return 0;
     }
@@ -127,7 +127,7 @@ public CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x
     l_x = p_x;
     l_y = p_y;
     l_z = p_z;
-    jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
     if ((jexc != 0)) {
         return 0;
     }
@@ -214,7 +214,7 @@ public CompoundIndexedAnimation__m_set_1__pO(this, p_gl) {
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
-            jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
+            jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if ((jexc != 0)) {
                 break;
             }

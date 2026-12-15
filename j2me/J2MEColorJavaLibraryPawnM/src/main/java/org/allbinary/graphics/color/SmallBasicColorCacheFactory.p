@@ -113,7 +113,7 @@ public SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this, p_colorAsInt) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(this, l_basicColor);
+    jm_add_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }

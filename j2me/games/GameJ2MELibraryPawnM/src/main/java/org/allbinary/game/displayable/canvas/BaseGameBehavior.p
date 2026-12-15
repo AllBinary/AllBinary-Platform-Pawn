@@ -97,7 +97,7 @@ public BaseGameBehavior__m_unPause_1__pO(this, p_allBinaryGameCanvas) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas);
+        jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas);
         if ((jexc != 0)) {
             return 0;
         }
@@ -183,7 +183,7 @@ public BaseGameBehavior__m_setHighScore_6__pOOSLZZ(this, p_abeClientInformation,
     l_score = p_score;
     l_autoSubmit = p_autoSubmit;
     l_isLast = p_isLast;
-    jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast);
+    jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast);
     if ((jexc != 0)) {
         return 0;
     }

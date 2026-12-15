@@ -65,7 +65,7 @@ public CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this, p_graphics) 
     if ((jexc != 0)) {
         return 0;
     }
-    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics);
+    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -73,16 +73,16 @@ public CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this, p_graphics) 
     return 0;
 }
 public CommandCurrentSelectionForm__m_initAnimations_0(this) {
-    new l_nullAnimation, l_index, jfirst_N75324, jfirst_N75438;
+    new l_nullAnimation, l_index, jfirst_N75437, jfirst_N75551;
     l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     if ((jexc != 0)) {
         return 0;
     }
     {
         l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-        jfirst_N75324 = 1;
+        jfirst_N75437 = 1;
         for (;;) {
-            jfirst_N75324 = 0;
+            jfirst_N75437 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -97,9 +97,9 @@ public CommandCurrentSelectionForm__m_initAnimations_0(this) {
     }
     {
         l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-        jfirst_N75438 = 1;
+        jfirst_N75551 = 1;
         for (;;) {
-            jfirst_N75438 = 0;
+            jfirst_N75551 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -116,13 +116,13 @@ public CommandCurrentSelectionForm__m_initAnimations_0(this) {
     return 0;
 }
 public CommandCurrentSelectionForm__m_addAll_1__pA(this, p_items) {
-    new l_items, l_index, jfirst_N75577;
+    new l_items, l_index, jfirst_N75690;
     l_items = p_items;
     {
         l_index = jr_alen(l_items);
-        jfirst_N75577 = 1;
+        jfirst_N75690 = 1;
         for (;;) {
-            jfirst_N75577 = 0;
+            jfirst_N75690 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -189,18 +189,18 @@ public CommandCurrentSelectionForm__m_addAt_2__pIO(this, p_index, p_item) {
     return 0;
 }
 public CommandCurrentSelectionForm__m_updateAll_2__pOA(this, p_graphics, p_items) {
-    new l_graphics, l_items, l_index, jfirst_N76762;
+    new l_graphics, l_items, l_index, jfirst_N76875;
     l_graphics = p_graphics;
     l_items = p_items;
     {
         l_index = jr_alen(l_items);
-        jfirst_N76762 = 1;
+        jfirst_N76875 = 1;
         for (;;) {
-            jfirst_N76762 = 0;
+            jfirst_N76875 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
-            jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics);
+            jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics);
             if ((jexc != 0)) {
                 break;
             }
@@ -259,7 +259,7 @@ public CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         if ((jexc != 0)) {
             return 0;
         }
@@ -285,7 +285,7 @@ public CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         if ((jexc != 0)) {
             return 0;
         }
@@ -312,7 +312,7 @@ public CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
         if ((jexc != 0)) {
             return 0;
         }
@@ -338,7 +338,7 @@ public CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
         if ((jexc != 0)) {
             return 0;
         }
@@ -363,11 +363,11 @@ public CommandCurrentSelectionForm__m_getSelectedCommand_0(this) {
 public CommandCurrentSelectionForm__m_append_1__pO(this, p_item) {
     new l_item, l_result;
     l_item = p_item;
-    l_result = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item);
+    l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addAt_2__hIO(this, l_result, l_item);
+    jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item);
     if ((jexc != 0)) {
         return 0;
     }
@@ -401,7 +401,7 @@ public CommandCurrentSelectionForm__m_insert_2__pIO(this, p_itemNum, p_item) {
     new l_itemNum, l_item;
     l_itemNum = p_itemNum;
     l_item = p_item;
-    ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item);
+    ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
     if ((jexc != 0)) {
         return 0;
     }
@@ -412,7 +412,7 @@ public CommandCurrentSelectionForm__m_set_2__pIO(this, p_itemNum, p_item) {
     new l_itemNum, l_item;
     l_itemNum = p_itemNum;
     l_item = p_item;
-    ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item);
+    ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
     if ((jexc != 0)) {
         return 0;
     }
@@ -422,11 +422,11 @@ public CommandCurrentSelectionForm__m_set_2__pIO(this, p_itemNum, p_item) {
 public CommandCurrentSelectionForm__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
-    ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics);
+    ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -440,11 +440,11 @@ public CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this, p_graphics, p_in
     l_item = p_item;
     l_x = p_x;
     l_y = p_y;
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
     if ((jexc != 0)) {
         return 0;
     }
-    return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+    return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
     return 0;
     return 0;
 }
@@ -455,11 +455,11 @@ public CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this, p_grap
     l_item = p_item;
     l_x = p_x;
     l_y = p_y;
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
     if ((jexc != 0)) {
         return 0;
     }
-    return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+    return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
     return 0;
     return 0;
 }

@@ -62,7 +62,7 @@ public AssignWaypointsUtil__s_getInstance_0() {
     return 0;
 }
 public AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGameLayer) {
-    new l_unitLayer, l_ownerAdvancedRTSGameLayer, l_list, l_unitWaypointBehavior, l_index, jfirst_N79143, l_ownedWaypointLayer, l_waypointLayer, l_e, l_commonStrings;
+    new l_unitLayer, l_ownerAdvancedRTSGameLayer, l_list, l_unitWaypointBehavior, l_index, jfirst_N79158, l_ownedWaypointLayer, l_waypointLayer, l_e, l_commonStrings;
     l_unitLayer = p_unitLayer;
     l_ownerAdvancedRTSGameLayer = p_ownerAdvancedRTSGameLayer;
     for (;;) {
@@ -76,12 +76,12 @@ public AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGa
         }
         {
             l_index = ji((jm_size_0(l_list) - 1));
-            jfirst_N79143 = 1;
+            jfirst_N79158 = 1;
             for (;;) {
-                if ((!jfirst_N79143)) {
+                if ((!jfirst_N79158)) {
                     l_index = ji((l_index - 1));
                 }
-                jfirst_N79143 = 0;
+                jfirst_N79158 = 0;
                 if ((!(l_index >= 0))) {
                     break;
                 }
@@ -89,7 +89,7 @@ public AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGa
                 if ((jexc != 0)) {
                     break;
                 }
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
                 if ((jexc != 0)) {
                     break;
                 }
@@ -107,7 +107,7 @@ public AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGa
             break;
         }
         if ((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER())) {
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
             if ((jexc != 0)) {
                 break;
             }

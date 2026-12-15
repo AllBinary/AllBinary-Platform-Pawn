@@ -41,21 +41,21 @@ public ArrayAI__new_3(p_artificialIntelligenceInterface, p_ownerLayerInterface, 
     return 0;
 }
 public ArrayAI__m_processAI_1__pO(this, p_allBinaryLayerManager) {
-    new l_allBinaryLayerManager, l_size, l_index, jfirst_N70194;
+    new l_allBinaryLayerManager, l_size, l_index, jfirst_N70209;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this));
     {
         l_index = 0;
-        jfirst_N70194 = 1;
+        jfirst_N70209 = 1;
         for (;;) {
-            if ((!jfirst_N70194)) {
+            if ((!jfirst_N70209)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N70194 = 0;
+            jfirst_N70209 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
-            jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager);
+            jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager);
             if ((jexc != 0)) {
                 break;
             }

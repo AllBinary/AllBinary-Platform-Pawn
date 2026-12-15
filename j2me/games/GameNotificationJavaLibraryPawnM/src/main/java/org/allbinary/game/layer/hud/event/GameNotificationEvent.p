@@ -40,7 +40,7 @@ public GameNotificationEvent__init_5(this, p_anyType, p_string, p_seconds, p_bas
         return 0;
     }
     GameNotificationEvent__uset_seconds(this, l_seconds);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc != 0)) {
         return 0;
     }

@@ -117,7 +117,7 @@ public SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(th
 public SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this, p_rtsLayer) {
     new l_rtsLayer;
     l_rtsLayer = p_rtsLayer;
-    if (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) {
+    if (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) {
         return 1;
     }
     else {
@@ -127,16 +127,16 @@ public SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this, p_rtsLayer) {
     return 0;
 }
 public SelectedRTSLayersPlayerGameInput__m_upgrade_0(this) {
-    new l_anyChanged, l_index, jfirst_N90781, l_rtsLayer, l_capital, l_upgradeCost, l_rtsPlayerGameInput;
+    new l_anyChanged, l_index, jfirst_N90874, l_rtsLayer, l_capital, l_upgradeCost, l_rtsPlayerGameInput;
     l_anyChanged = 0;
     {
         l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1));
-        jfirst_N90781 = 1;
+        jfirst_N90874 = 1;
         for (;;) {
-            if ((!jfirst_N90781)) {
+            if ((!jfirst_N90874)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N90781 = 0;
+            jfirst_N90874 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -206,13 +206,13 @@ public SelectedRTSLayersPlayerGameInput__m_upgrade_0(this) {
     return 0;
 }
 public SelectedRTSLayersPlayerGameInput__m_downgrade_0(this) {
-    new l_anyChanged, l_index, jfirst_N91596, l_rtsLayer, l_downgradeCost, l_capital, l_rtsPlayerGameInput;
+    new l_anyChanged, l_index, jfirst_N91689, l_rtsLayer, l_downgradeCost, l_capital, l_rtsPlayerGameInput;
     l_anyChanged = 0;
     {
         l_index = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
-        jfirst_N91596 = 1;
+        jfirst_N91689 = 1;
         for (;;) {
-            jfirst_N91596 = 0;
+            jfirst_N91689 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -296,7 +296,7 @@ public SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI(this, p_key) {
     return 0;
 }
 public SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this, p_layerManager) {
-    new l_layerManager, l_size, l_key, l_index, jfirst_N92598, l_gameKeyEvent, l_e;
+    new l_layerManager, l_size, l_key, l_index, jfirst_N92691, l_gameKeyEvent, l_e;
     l_layerManager = p_layerManager;
     for (;;) {
         l_size = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this));
@@ -306,12 +306,12 @@ public SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this, p_layerManag
         l_key = 0;
         {
             l_index = 0;
-            jfirst_N92598 = 1;
+            jfirst_N92691 = 1;
             for (;;) {
-                if ((!jfirst_N92598)) {
+                if ((!jfirst_N92691)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N92598 = 0;
+                jfirst_N92691 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -383,8 +383,8 @@ public SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this, p_sel
         }
     }
     else {
-        if ((!jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) {
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+        if ((!jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) {
+            jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
             if ((jexc != 0)) {
                 return 0;
             }
@@ -419,7 +419,7 @@ public SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this, p_sel
     if ((jexc != 0)) {
         return 0;
     }
-    jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
+    jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
     if ((jexc != 0)) {
         return 0;
     }
@@ -444,7 +444,7 @@ public SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this, p_sel
         }
     }
     if ((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) {
-        jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
         if ((jexc != 0)) {
             return 0;
         }
@@ -464,7 +464,7 @@ public SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0(this) {
     return 0;
 }
 public SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this) {
-    new l_stringBuffer, l_index, jfirst_N94374, l_rtsLayer;
+    new l_stringBuffer, l_index, jfirst_N94467, l_rtsLayer;
     l_stringBuffer = StringMaker__new_0();
     if ((jexc != 0)) {
         return 0;
@@ -483,12 +483,12 @@ public SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this) {
     }
     {
         l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1));
-        jfirst_N94374 = 1;
+        jfirst_N94467 = 1;
         for (;;) {
-            if ((!jfirst_N94374)) {
+            if ((!jfirst_N94467)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N94374 = 0;
+            jfirst_N94467 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -509,7 +509,7 @@ public SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this) {
     return 0;
 }
 public SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this) {
-    new l_stringBuffer, l_index, jfirst_N94746, l_rtsLayer;
+    new l_stringBuffer, l_index, jfirst_N94839, l_rtsLayer;
     l_stringBuffer = StringMaker__new_0();
     if ((jexc != 0)) {
         return 0;
@@ -528,12 +528,12 @@ public SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this) {
     }
     {
         l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1));
-        jfirst_N94746 = 1;
+        jfirst_N94839 = 1;
         for (;;) {
-            if ((!jfirst_N94746)) {
+            if ((!jfirst_N94839)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N94746 = 0;
+            jfirst_N94839 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }
@@ -558,15 +558,15 @@ public SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this) {
     return 0;
 }
 public SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this) {
-    new l_index, jfirst_N94977, l_rtsLayer;
+    new l_index, jfirst_N95070, l_rtsLayer;
     {
         l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1));
-        jfirst_N94977 = 1;
+        jfirst_N95070 = 1;
         for (;;) {
-            if ((!jfirst_N94977)) {
+            if ((!jfirst_N95070)) {
                 l_index = ji((l_index - 1));
             }
-            jfirst_N94977 = 0;
+            jfirst_N95070 = 0;
             if ((!(l_index >= 0))) {
                 break;
             }

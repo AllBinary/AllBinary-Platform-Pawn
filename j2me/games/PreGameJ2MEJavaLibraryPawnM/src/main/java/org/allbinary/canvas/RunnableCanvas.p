@@ -114,7 +114,7 @@ public RunnableCanvas__init_3(this, p_commandListener, p_childNameList, p_hasPar
         return 0;
     }
     if ((l_commandListener != 0)) {
-        jm_initCommands_1__hO(this, l_commandListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
         if ((jexc != 0)) {
             return 0;
         }

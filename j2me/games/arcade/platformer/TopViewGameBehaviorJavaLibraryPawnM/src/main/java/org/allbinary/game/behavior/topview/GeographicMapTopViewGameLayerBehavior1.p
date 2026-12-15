@@ -73,7 +73,7 @@ public GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(this, p_veloci
             return 0;
         }
         if ((!l_hasSolidBlock)) {
-            jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)));
+            jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)));
             if ((jexc != 0)) {
                 return 0;
             }

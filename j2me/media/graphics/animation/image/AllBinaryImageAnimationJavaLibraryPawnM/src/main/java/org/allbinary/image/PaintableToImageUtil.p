@@ -60,7 +60,7 @@ public PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface, p_width, p
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(l_paintableInterface, l_graphics);
+    jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

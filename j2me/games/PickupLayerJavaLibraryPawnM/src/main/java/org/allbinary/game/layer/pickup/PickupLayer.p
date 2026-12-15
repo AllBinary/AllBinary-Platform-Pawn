@@ -49,7 +49,7 @@ public PickupLayer__init_7(this, p_name, p_remoteInfo, p_total, p_pickedUpLayerI
     if ((jexc != 0)) {
         return 0;
     }
-    jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
+    jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -107,7 +107,7 @@ public PickupLayer__m_paint_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
     if ((jexc != 0)) {
         return 0;
     }
@@ -129,7 +129,7 @@ public PickupLayer__m_paintThreed_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3);
     if ((jexc != 0)) {
         return 0;
     }
@@ -185,7 +185,7 @@ public PickupLayer__m_set_1__pO(this, p_gl) {
     new l_gl, l_openGLSurfaceChangedInterface;
     l_gl = p_gl;
     l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(this);
-    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl);
+    jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl);
     if ((jexc != 0)) {
         return 0;
     }

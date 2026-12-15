@@ -107,7 +107,7 @@ public TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this, p_aT
     return 0;
 }
 public TestingInputSingleton__m_processInputList_2__pOO(this, p_allbinaryLayerManager, p_list) {
-    new l_allbinaryLayerManager, l_list, l_key, l_gameKeyEvent, l_size, l_index, jfirst_N79115;
+    new l_allbinaryLayerManager, l_list, l_key, l_gameKeyEvent, l_size, l_index, jfirst_N79235;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_list = p_list;
     l_key = 0;
@@ -118,12 +118,12 @@ public TestingInputSingleton__m_processInputList_2__pOO(this, p_allbinaryLayerMa
     }
     {
         l_index = 0;
-        jfirst_N79115 = 1;
+        jfirst_N79235 = 1;
         for (;;) {
-            if ((!jfirst_N79115)) {
+            if ((!jfirst_N79235)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N79115 = 0;
+            jfirst_N79235 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -164,7 +164,7 @@ public TestingInputSingleton__m_processInput_1__pO(this, p_allbinaryLayerManager
 public TestingInputSingleton__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

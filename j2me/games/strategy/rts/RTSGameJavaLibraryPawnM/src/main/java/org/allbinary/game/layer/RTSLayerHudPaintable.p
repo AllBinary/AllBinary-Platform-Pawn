@@ -65,7 +65,7 @@ public RTSLayerHudPaintable__new_0() {
 public RTSLayerHudPaintable__m_updateMeasurement_1__pO(this, p_graphics) {
     new l_graphics, l_font;
     l_graphics = p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -106,21 +106,21 @@ public RTSLayerHudPaintable__m_updateSelectionInfo_0(this) {
     return 0;
 }
 public RTSLayerHudPaintable__m_paint_1__pO(this, p_graphics) {
-    new l_graphics, l_size, l_index, jfirst_N77858;
+    new l_graphics, l_size, l_index, jfirst_N77873;
     l_graphics = p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
     l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
     {
         l_index = 0;
-        jfirst_N77858 = 1;
+        jfirst_N77873 = 1;
         for (;;) {
-            if ((!jfirst_N77858)) {
+            if ((!jfirst_N77873)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N77858 = 0;
+            jfirst_N77873 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }

@@ -95,7 +95,7 @@ public MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(this, p_geog
     if ((jexc != 0)) {
         return 0;
     }
-    l_index = jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
+    l_index = jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
     if ((jexc != 0)) {
         return 0;
     }
@@ -117,7 +117,7 @@ public MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(this, p_geog
     return 0;
 }
 public MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this, p_geographicMapCellPositionEvent) {
-    new l_geographicMapCellPositionEvent, l_colorCompositeInterface, l_layerIndex, l_size, l_nextColorCompositeInterface, l_index, jfirst_N73839, l_geographicMapCellPosition, l_point, l_basicColor;
+    new l_geographicMapCellPositionEvent, l_colorCompositeInterface, l_layerIndex, l_size, l_nextColorCompositeInterface, l_index, jfirst_N73866, l_geographicMapCellPosition, l_point, l_basicColor;
     l_geographicMapCellPositionEvent = p_geographicMapCellPositionEvent;
     l_colorCompositeInterface = jm_getSource_0(l_geographicMapCellPositionEvent);
     if ((jexc != 0)) {
@@ -131,12 +131,12 @@ public MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this, p_geographic
     l_nextColorCompositeInterface = 0;
     {
         l_index = 0;
-        jfirst_N73839 = 1;
+        jfirst_N73866 = 1;
         for (;;) {
-            if ((!jfirst_N73839)) {
+            if ((!jfirst_N73866)) {
                 l_index = ji((l_index + 1));
             }
-            jfirst_N73839 = 0;
+            jfirst_N73866 = 0;
             if ((!(l_index < l_size))) {
                 break;
             }
@@ -162,7 +162,7 @@ public MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this, p_geographic
         return 0;
     }
     if ((l_layerIndex == (-1))) {
-        jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
+        jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
         if ((jexc != 0)) {
             return 0;
         }
@@ -170,11 +170,11 @@ public MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this, p_geographic
         if ((jexc != 0)) {
             return 0;
         }
-        jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor);
+        jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this), l_basicColor);
         if ((jexc != 0)) {
             return 0;
         }
-        jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point);
+        jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this), l_point);
         if ((jexc != 0)) {
             return 0;
         }
@@ -184,7 +184,7 @@ public MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this, p_geographic
         }
     }
     else {
-        jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point);
+        jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point);
         if ((jexc != 0)) {
             return 0;
         }
@@ -193,7 +193,7 @@ public MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this, p_geographic
     return 0;
 }
 public MiniMapLayer__m_paintDots_1__pO(this, p_graphics) {
-    new l_graphics, l_localPositionList, l_localBasicColorList, l_length, l_point, l_basicColor, l_index, jfirst_N74695;
+    new l_graphics, l_localPositionList, l_localBasicColorList, l_length, l_point, l_basicColor, l_index, jfirst_N74722;
     l_graphics = p_graphics;
     l_localPositionList = MiniMapLayer__uget_positionList(this);
     l_localBasicColorList = MiniMapLayer__uget_basicColorList(this);
@@ -205,9 +205,9 @@ public MiniMapLayer__m_paintDots_1__pO(this, p_graphics) {
     l_basicColor = 0;
     {
         l_index = l_length;
-        jfirst_N74695 = 1;
+        jfirst_N74722 = 1;
         for (;;) {
-            jfirst_N74695 = 0;
+            jfirst_N74722 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -223,7 +223,7 @@ public MiniMapLayer__m_paintDots_1__pO(this, p_graphics) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor);
+            jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this), l_basicColor);
             if ((jexc != 0)) {
                 break;
             }
@@ -242,11 +242,11 @@ public MiniMapLayer__m_paintDots_1__pO(this, p_graphics) {
 public MiniMapLayer__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics);
+    jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintDots_1__hO(this, l_graphics);
+    jm_paintDots_1__hO__xGraphics(this, l_graphics);
     if ((jexc != 0)) {
         return 0;
     }

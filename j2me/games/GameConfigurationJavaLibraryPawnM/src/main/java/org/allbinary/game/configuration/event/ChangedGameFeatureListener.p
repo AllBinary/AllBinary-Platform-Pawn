@@ -55,7 +55,7 @@ public ChangedGameFeatureListener__s_getInstance_0() {
 public ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this, p_gameConfiguration) {
     new l_gameConfiguration;
     l_gameConfiguration = p_gameConfiguration;
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+    return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
     return 0;
     return 0;
 }

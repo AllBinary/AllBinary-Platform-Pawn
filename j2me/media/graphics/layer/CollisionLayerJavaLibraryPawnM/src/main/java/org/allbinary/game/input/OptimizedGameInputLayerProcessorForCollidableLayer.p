@@ -40,7 +40,7 @@ public OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI(t
     l_layerInterface = p_layerInterface;
     l_index = p_index;
     l_gameInputInterface = l_layerInterface;
-    jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager);
+    jm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface, l_allBinaryLayerManager);
     if ((jexc != 0)) {
         return 0;
     }

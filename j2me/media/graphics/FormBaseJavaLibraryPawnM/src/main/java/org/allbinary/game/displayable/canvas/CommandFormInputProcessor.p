@@ -128,7 +128,7 @@ public CommandFormInputProcessor__m_processCommand_0(this) {
         }
     }
     else {
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
+        jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
         if ((jexc != 0)) {
             return 0;
         }
@@ -143,7 +143,7 @@ public CommandFormInputProcessor__m_processCommand_0(this) {
     return 0;
 }
 public CommandFormInputProcessor__m_processInputList_0(this) {
-    new l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N83522, l_e;
+    new l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N83635, l_e;
     for (;;) {
         l_motionInputsIndex = jm_processMotionInputs_0(this);
         if ((jexc != 0)) {
@@ -161,12 +161,12 @@ public CommandFormInputProcessor__m_processInputList_0(this) {
         l_gameKeyEvent = 0;
         {
             l_index = 0;
-            jfirst_N83522 = 1;
+            jfirst_N83635 = 1;
             for (;;) {
-                if ((!jfirst_N83522)) {
+                if ((!jfirst_N83635)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N83522 = 0;
+                jfirst_N83635 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -226,7 +226,7 @@ public CommandFormInputProcessor__m_processMotionInputs_0(this) {
         if ((jexc != 0)) {
             return 0;
         }
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if ((jexc != 0)) {
             return 0;
         }
@@ -255,8 +255,8 @@ public CommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestu
         if ((jexc != 0)) {
             return 0;
         }
-        if (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point)) {
-            l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point);
+        if (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) {
+            l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point);
             if ((jexc != 0)) {
                 return 0;
             }

@@ -358,7 +358,7 @@ public ProgressCanvas__m_setValue_1__pI(this, p_value) {
 public ProgressCanvas__m_paint_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -368,7 +368,7 @@ public ProgressCanvas__m_paint_1__pO(this, p_graphics) {
 public ProgressCanvas__m_paint2_1__pO(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
-    jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
     if ((jexc != 0)) {
         return 0;
     }
@@ -380,7 +380,7 @@ public ProgressCanvas__m_paint2_1__pO(this, p_graphics) {
     if ((jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0);
     if ((jexc != 0)) {
         return 0;
     }

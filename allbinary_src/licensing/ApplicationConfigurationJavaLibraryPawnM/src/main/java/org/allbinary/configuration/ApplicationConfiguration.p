@@ -199,7 +199,7 @@ public ApplicationConfiguration__m_read_0(this) {
     return 0;
 }
 public ApplicationConfiguration__m_write_0(this) {
-    new l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N73076;
+    new l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N73196;
     l_closeable = NullCloseable__sget_NULL_CLOSEABLE();
     for (;;) {
         jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_eb34348b7bac344a)), jm_toString_0(this)), this, jr_str(jr_lit(jls_efb2a684e4afb7d5)));
@@ -270,14 +270,14 @@ public ApplicationConfiguration__m_write_0(this) {
         }
     }
     {
-        jsave_N73076 = jexc;
+        jsave_N73196 = jexc;
         jexc = 0;
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+        jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
         if ((jexc != 0)) {
             return 0;
         }
         if ((jexc == 0)) {
-            jexc = jsave_N73076;
+            jexc = jsave_N73196;
         }
     }
     if ((jexc != 0)) {
@@ -294,7 +294,7 @@ public ApplicationConfiguration__m_update_1__pO(this, p_gameFeature) {
         if ((jexc != 0)) {
             return 0;
         }
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((!jm_isFullscreen_0(this))) {
                 jm_setFullscreen_1__hZ(this, 1);
                 if ((jexc != 0)) {

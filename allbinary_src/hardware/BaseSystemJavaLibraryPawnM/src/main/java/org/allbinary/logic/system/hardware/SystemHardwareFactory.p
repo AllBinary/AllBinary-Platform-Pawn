@@ -71,7 +71,7 @@ public SystemHardwareFactory__m_getInstance_1__pO(this, p_operatingSystemInterfa
     l_operatingSystemInterface = p_operatingSystemInterface;
     for (;;) {
         if ((SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0())) {
-            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
+            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
             if ((jexc != 0)) {
                 break;
             }

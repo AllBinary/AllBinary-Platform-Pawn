@@ -49,7 +49,7 @@ public LockablePaintable__m_paint_4__pOIII(this, p_graphics, p_currentIndex, p_x
     l_x = p_x;
     l_y = p_y;
     if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) && (l_currentIndex >= jm_getLockedIndex_0(this)))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y);
         if ((jexc != 0)) {
             return 0;
         }

@@ -51,7 +51,7 @@ public TouchButtonsPaintable__new_1(p_basicColor) {
     return 0;
 }
 public TouchButtonsPaintable__m_paint_1__pO(this, p_graphics) {
-    new l_graphics, l_list, l_touchButton, l_index, jfirst_N68955, jfirst_N69114;
+    new l_graphics, l_list, l_touchButton, l_index, jfirst_N68982, jfirst_N69141;
     l_graphics = p_graphics;
     l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this));
     if ((jexc != 0)) {
@@ -64,9 +64,9 @@ public TouchButtonsPaintable__m_paint_1__pO(this, p_graphics) {
     l_touchButton = 0;
     {
         l_index = jm_size_0(l_list);
-        jfirst_N68955 = 1;
+        jfirst_N68982 = 1;
         for (;;) {
-            jfirst_N68955 = 0;
+            jfirst_N68982 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -74,7 +74,7 @@ public TouchButtonsPaintable__m_paint_1__pO(this, p_graphics) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_paint_1__hO(l_touchButton, l_graphics);
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics);
             if ((jexc != 0)) {
                 break;
             }
@@ -85,9 +85,9 @@ public TouchButtonsPaintable__m_paint_1__pO(this, p_graphics) {
     }
     {
         l_index = jm_size_0(l_list);
-        jfirst_N69114 = 1;
+        jfirst_N69141 = 1;
         for (;;) {
-            jfirst_N69114 = 0;
+            jfirst_N69141 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -95,7 +95,7 @@ public TouchButtonsPaintable__m_paint_1__pO(this, p_graphics) {
             if ((jexc != 0)) {
                 break;
             }
-            jm_paintHint_1__hO(l_touchButton, l_graphics);
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics);
             if ((jexc != 0)) {
                 break;
             }

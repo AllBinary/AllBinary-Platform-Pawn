@@ -51,7 +51,7 @@ public BasicMenuInputProcessor__new_3(p_gameKeyEventList, p_playerInputId, p_gam
 public BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this, p_motionGestureEvent) {
     new l_motionGestureEvent;
     l_motionGestureEvent = p_motionGestureEvent;
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
     if ((jexc != 0)) {
         return 0;
     }

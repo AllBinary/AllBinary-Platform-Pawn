@@ -47,11 +47,11 @@ public PlayerGameInput__new_3(p_gameKeyEventList, p_removalGameKeyEventList, p_p
 public PlayerGameInput__m_onPressGameKeyEvent_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
@@ -61,7 +61,7 @@ public PlayerGameInput__m_onPressGameKeyEvent_1__pO(this, p_gameKeyEvent) {
 public PlayerGameInput__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
@@ -71,11 +71,11 @@ public PlayerGameInput__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent) {
 public PlayerGameInput__m_onDownKeyEvent_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
@@ -95,7 +95,7 @@ public PlayerGameInput__m_onDownKey_1__pO(this, p_gameKeyEvent) {
 public PlayerGameInput__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent) {
     new l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc != 0)) {
         return 0;
     }
