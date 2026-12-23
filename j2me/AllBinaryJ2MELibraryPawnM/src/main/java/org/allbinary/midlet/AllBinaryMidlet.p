@@ -92,7 +92,7 @@ public AllBinaryMidlet__new_0() {
     return this;
     return 0;
 }
-public AllBinaryMidlet__m_setDisplay_1__pO(this, p_newDisplay) {
+public AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this, p_newDisplay) {
     new l_newDisplay, l_title, l_display;
     l_newDisplay = p_newDisplay;
     l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
@@ -103,6 +103,12 @@ public AllBinaryMidlet__m_setDisplay_1__pO(this, p_newDisplay) {
         l_title = jm_getTitle_0(l_newDisplay);
         if ((jexc != 0)) {
             return 0;
+        }
+        if ((l_title == 0)) {
+            l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+            if ((jexc != 0)) {
+                return 0;
+            }
         }
         jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
         if ((jexc != 0)) {
@@ -198,7 +204,7 @@ public AllBinaryMidlet__m_destroyApp_1__pZ(this, p_unconditional) {
     return 0;
     return 0;
 }
-public AllBinaryMidlet__m_setStartStateHashtable_1__pO(this, p_hashtable) {
+public AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this, p_hashtable) {
     new l_hashtable;
     l_hashtable = p_hashtable;
     jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jr_lit(jls_9b021bdb92734e2e)));
@@ -227,7 +233,7 @@ public AllBinaryMidlet__m_getCurrentStateHashtable_0(this) {
     return 0;
     return 0;
 }
-public AllBinaryMidlet__m_commandAction_2__pOO(this, p_command, p_displayable) {
+public AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this, p_command, p_displayable) {
     new l_command, l_displayable;
     l_command = p_command;
     l_displayable = p_displayable;

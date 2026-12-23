@@ -2,12 +2,25 @@
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 // jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 new CommandCurrentSelectionForm__sinit = 0;
+new CommandCurrentSelectionForm__sv_BUTTON_GAP = 0;
+public CommandCurrentSelectionForm__sget_BUTTON_GAP() {
+    CommandCurrentSelectionForm__clinit();
+    return CommandCurrentSelectionForm__sv_BUTTON_GAP;
+    return 0;
+}
+public CommandCurrentSelectionForm__sset_BUTTON_GAP(v) {
+    CommandCurrentSelectionForm__clinit();
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = v;
+    return v;
+    return 0;
+}
 public CommandCurrentSelectionForm__clinit() {
     if ((CommandCurrentSelectionForm__sinit != 0)) {
         return 0;
     }
     CommandCurrentSelectionForm__sinit = 1;
     ScrollCurrentSelectionForm__clinit();
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = 3;
     return 0;
     return 0;
 }
@@ -20,6 +33,37 @@ public CommandCurrentSelectionForm__initFields(this) {
     if ((jexc != 0)) {
         return 0;
     }
+    return 0;
+    return 0;
+}
+public CommandCurrentSelectionForm__m_centeredLeft_1__pI(this, p_width) {
+    new l_width;
+    l_width = p_width;
+    return jidiv((ji((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width))), 2);
+    return 0;
+    return 0;
+}
+public CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this, p_index, p_item, p_dx, p_dy) {
+    new l_index, l_item, l_dx, l_dy, l_buttonWidth;
+    l_index = p_index;
+    l_item = p_item;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_buttonWidth = ji((ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))) - CommandCurrentSelectionForm__sget_BUTTON_GAP()));
+    if ((jexc != 0)) {
+        return 0;
+    }
+    return ji((ji((ji((jm_centeredLeft_1__hI(this, l_buttonWidth) - l_dx)) + CommandCurrentSelectionForm__uget_halfBorder(this))) + CommandCurrentSelectionForm__sget_BUTTON_GAP()));
+    return 0;
+    return 0;
+}
+public CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this, p_index, p_item, p_dx, p_dy) {
+    new l_index, l_item, l_dx, l_dy;
+    l_index = p_index;
+    l_item = p_item;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    return jm_centeredLeft_1__hU(this, ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))));
     return 0;
     return 0;
 }
@@ -40,7 +84,7 @@ public CommandCurrentSelectionForm__init_6(this, p_title, p_items, p_border, p_m
     if ((jexc != 0)) {
         return 0;
     }
-    jm_addAll_1__hA(this, l_items);
+    jm_addAll_1__hA__xABCustomItemA(this, l_items);
     if ((jexc != 0)) {
         return 0;
     }
@@ -58,7 +102,7 @@ public CommandCurrentSelectionForm__new_6(p_title, p_items, p_border, p_moveForS
     return this;
     return 0;
 }
-public CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this, p_graphics) {
+public CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
     jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this));
@@ -73,16 +117,16 @@ public CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this, p_graphics) 
     return 0;
 }
 public CommandCurrentSelectionForm__m_initAnimations_0(this) {
-    new l_nullAnimation, l_index, jfirst_N75437, jfirst_N75551;
+    new l_nullAnimation, l_index, jfirst_N78812, jfirst_N78926;
     l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     if ((jexc != 0)) {
         return 0;
     }
     {
         l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-        jfirst_N75437 = 1;
+        jfirst_N78812 = 1;
         for (;;) {
-            jfirst_N75437 = 0;
+            jfirst_N78812 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -97,9 +141,9 @@ public CommandCurrentSelectionForm__m_initAnimations_0(this) {
     }
     {
         l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-        jfirst_N75551 = 1;
+        jfirst_N78926 = 1;
         for (;;) {
-            jfirst_N75551 = 0;
+            jfirst_N78926 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -115,14 +159,14 @@ public CommandCurrentSelectionForm__m_initAnimations_0(this) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_addAll_1__pA(this, p_items) {
-    new l_items, l_index, jfirst_N75690;
+public CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this, p_items) {
+    new l_items, l_index, jfirst_N79065;
     l_items = p_items;
     {
         l_index = jr_alen(l_items);
-        jfirst_N75690 = 1;
+        jfirst_N79065 = 1;
         for (;;) {
-            jfirst_N75690 = 0;
+            jfirst_N79065 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -138,7 +182,7 @@ public CommandCurrentSelectionForm__m_addAll_1__pA(this, p_items) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_addAt_2__pIO(this, p_index, p_item) {
+public CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this, p_index, p_item) {
     new l_index, l_item, l_basicColorFactory, l_buttonColor, l_selectedButtonColor, l_width, l_height, l_adjustedBorder, l_offset, l_rectWidth, l_rectHeight;
     l_index = p_index;
     l_item = p_item;
@@ -156,7 +200,7 @@ public CommandCurrentSelectionForm__m_addAt_2__pIO(this, p_index, p_item) {
     if ((jexc != 0)) {
         return 0;
     }
-    l_adjustedBorder = 3;
+    l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP();
     l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))));
     l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
     l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
@@ -188,15 +232,15 @@ public CommandCurrentSelectionForm__m_addAt_2__pIO(this, p_index, p_item) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_updateAll_2__pOA(this, p_graphics, p_items) {
-    new l_graphics, l_items, l_index, jfirst_N76875;
+public CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this, p_graphics, p_items) {
+    new l_graphics, l_items, l_index, jfirst_N80262;
     l_graphics = p_graphics;
     l_items = p_items;
     {
         l_index = jr_alen(l_items);
-        jfirst_N76875 = 1;
+        jfirst_N80262 = 1;
         for (;;) {
-            jfirst_N76875 = 0;
+            jfirst_N80262 = 0;
             if ((!(jr_predec(l_index) >= 0))) {
                 break;
             }
@@ -216,7 +260,7 @@ public CommandCurrentSelectionForm__m_updateAll_2__pOA(this, p_graphics, p_items
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item) {
+public CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this, p_index, p_item) {
     new l_index, l_item, l_basicColorFactory, l_buttonColor, l_selectedButtonColor, l_width, l_height, l_adjustedBorder, l_offset, l_rectWidth, l_rectHeight, l_rectangleAdjustedAnimation;
     l_index = p_index;
     l_item = p_item;
@@ -234,7 +278,7 @@ public CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item) {
     if ((jexc != 0)) {
         return 0;
     }
-    l_adjustedBorder = 3;
+    l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP();
     l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))));
     l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
     l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
@@ -360,7 +404,7 @@ public CommandCurrentSelectionForm__m_getSelectedCommand_0(this) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_append_1__pO(this, p_item) {
+public CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(this, p_item) {
     new l_item, l_result;
     l_item = p_item;
     l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item);
@@ -397,7 +441,7 @@ public CommandCurrentSelectionForm__m_deleteAll_0(this) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_insert_2__pIO(this, p_itemNum, p_item) {
+public CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(this, p_itemNum, p_item) {
     new l_itemNum, l_item;
     l_itemNum = p_itemNum;
     l_item = p_item;
@@ -408,7 +452,7 @@ public CommandCurrentSelectionForm__m_insert_2__pIO(this, p_itemNum, p_item) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_set_2__pIO(this, p_itemNum, p_item) {
+public CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(this, p_itemNum, p_item) {
     new l_itemNum, l_item;
     l_itemNum = p_itemNum;
     l_item = p_item;
@@ -419,7 +463,7 @@ public CommandCurrentSelectionForm__m_set_2__pIO(this, p_itemNum, p_item) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_paint_1__pO(this, p_graphics) {
+public CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics) {
     new l_graphics;
     l_graphics = p_graphics;
     jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
@@ -433,7 +477,7 @@ public CommandCurrentSelectionForm__m_paint_1__pO(this, p_graphics) {
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this, p_graphics, p_index, p_item, p_x, p_y) {
+public CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_x, p_y) {
     new l_graphics, l_index, l_item, l_x, l_y;
     l_graphics = p_graphics;
     l_index = p_index;
@@ -448,7 +492,7 @@ public CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this, p_graphics, p_in
     return 0;
     return 0;
 }
-public CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this, p_graphics, p_index, p_item, p_x, p_y) {
+public CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_x, p_y) {
     new l_graphics, l_index, l_item, l_x, l_y;
     l_graphics = p_graphics;
     l_index = p_index;

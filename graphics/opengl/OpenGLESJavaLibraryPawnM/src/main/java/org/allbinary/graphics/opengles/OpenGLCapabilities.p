@@ -159,8 +159,8 @@ public OpenGLCapabilities__m_requireInitialization_0(this) {
     return 0;
     return 0;
 }
-public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
-    new l_gl, l_METHOD_NAME, l_features, l_openGLFeatureFactory, l_openGLImageSpecificFactory, l_stringBuffer, l_GL_SHADING_LANGUAGE_VERSION, l_startIndex, l_e, l_commonStrings, l_stringUtil, l_maxTextureSizeArray;
+public OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this, p_gl) {
+    new l_gl, l_METHOD_NAME, l_features, l_openGLFeatureFactory, l_openGLImageSpecificFactory, l_stringBuffer, l_GL_SHADING_LANGUAGE_VERSION, l_fixedES, l_startIndex, l_e, l_commonStrings, l_stringUtil, l_maxTextureSizeArray;
     l_gl = p_gl;
     l_METHOD_NAME = jr_str(jr_lit(jls_7dfba30ff7a805c1));
     for (;;) {
@@ -185,7 +185,11 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
             break;
         }
         l_GL_SHADING_LANGUAGE_VERSION = 35724;
-        OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION));
+        l_fixedES = ((OpenGLCapabilities__uget_glVersionString(this) != 0) && (((jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_e46cdbc6a13ba540))) || jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_fd52ca6cf759c88c)))) || jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_513eab06add22c9e))))));
+        if ((jexc != 0)) {
+            break;
+        }
+        OpenGLCapabilities__uset_glShaderVersionString(this, ((l_fixedES) ? (0) : (jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))));
         if ((jexc != 0)) {
             break;
         }
@@ -271,6 +275,18 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
         }
         else if ((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_40d0fdf6805052b3))) >= 0)) {
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this));
+        }
+        else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_77be9435cb4daf36)))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this));
+        }
+        else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_fb30af6ba7e58ded)))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this));
+        }
+        else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_5f4251cae7b9a1ac)))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this));
+        }
+        else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_1db36e4e58e91821)))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this));
         }
         else {
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this));
@@ -363,7 +379,7 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
         if ((jexc != 0)) {
             break;
         }
-        jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0);
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0);
         if ((jexc != 0)) {
             break;
         }
@@ -392,7 +408,7 @@ public OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl) {
     return 0;
     return 0;
 }
-public OpenGLCapabilities__m_isExtension_1__pO(this, p_gameFeature) {
+public OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this, p_gameFeature) {
     new l_gameFeature, l_index;
     l_gameFeature = p_gameFeature;
     l_index = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature));
@@ -500,7 +516,7 @@ public OpenGLCapabilities__m_isTextureSizeValid_1__pI(this, p_widthAndHeight) {
     return 0;
 }
 public OpenGLCapabilities__m_toString_0(this) {
-    new l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N80327, l_e, l_commonStrings;
+    new l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N77966, l_e, l_commonStrings;
     l_commonSeps = CommonSeps__s_getInstance_0();
     if ((jexc != 0)) {
         return 0;
@@ -600,12 +616,12 @@ public OpenGLCapabilities__m_toString_0(this) {
         }
         {
             l_index = 0;
-            jfirst_N80327 = 1;
+            jfirst_N77966 = 1;
             for (;;) {
-                if ((!jfirst_N80327)) {
+                if ((!jfirst_N77966)) {
                     l_index = ji((l_index + 1));
                 }
-                jfirst_N80327 = 0;
+                jfirst_N77966 = 0;
                 if ((!(l_index < l_size))) {
                     break;
                 }
@@ -643,6 +659,7 @@ public OpenGLCapabilities__m_toString_0(this) {
     return 0;
     return 0;
 }
+// jstr jls_1db36e4e58e91821 79 112 101 110 71 76 32 69 83 32 51 46 50
 // jstr jls_3eac68ac7312d1c4 86 66 79 32 105 109 112 108 101 109 101 110 116 97 116 105 111 110 32 119 97 115 32 100 101 116 101 99 116 101 100 44 32 98 117 116 32 100 105 115 97 98 108 101 100 32 102 111
 // jmore jls_3eac68ac7312d1c4 114 32 110 111 119
 // jstr jls_40d0fdf6805052b3 32 49 46 49
@@ -650,14 +667,17 @@ public OpenGLCapabilities__m_toString_0(this) {
 // jstr jls_488df53765636748 112 105 120 101 108 102 108 105 110 103 101 114
 // jstr jls_4ace502d8f52d8dd 71 76 95 69 88 84 95 103 112 117 95 115 104 97 100 101 114 52
 // jstr jls_4afadba848dd3fda 80 114 111 98 97 98 108 121 32 102 111 114 32
+// jstr jls_513eab06add22c9e 79 112 101 110 71 76 32 69 83 32 49 46
 // jstr jls_55c82b601deae028 51 46 48
 // jstr jls_5806b2f68e8bfeb4 80 114 111 98 97 98 108 121 32 78 111 116 32 102 111 114 32
 // jstr jls_5a3a3b2e0b77fb69 71 76 95 65 82 66 95 115 104 97 100 105 110 103 95 108 97 110 103 117 97 103 101 95 49 48 48
 // jstr jls_5b068a95442c7d55 51 46 49
+// jstr jls_5f4251cae7b9a1ac 79 112 101 110 71 76 32 69 83 32 51 46 49
 // jstr jls_6c35e0f75bc02b90 32 73 115 32 65 99 99 101 108 101 114 97 116 101 100 58 32
 // jstr jls_7239569d64c8522b 32 71 76 95 83 72 65 68 73 78 71 95 76 65 78 71 85 65 71 69 95 86 69 82 83 73 79 78 58 32
 // jstr jls_7478a5f7e9d71dd7 86 66 79 58 63
 // jstr jls_777d45bbbcdf50d4 49 46 49
+// jstr jls_77be9435cb4daf36 79 112 101 110 71 76 32 69 83 32 50 46 48
 // jstr jls_7d010443693eec25 124 124
 // jstr jls_7dfba30ff7a805c1 105 110 105 116 71 76 67 97 112 97 98 105 108 105 116 105 101 115
 // jstr jls_82f5ff3fde141d54 32 86 66 79 32 83 117 112 112 111 114 116 58 32
@@ -674,6 +694,9 @@ public OpenGLCapabilities__m_toString_0(this) {
 // jstr jls_d58a4cfaebf57f80 79 112 101 110 71 76 32 105 115 32 111 110 32 98 117 116 32
 // jstr jls_d6104af2d6a23fc7 32 105 115 32 110 111 116 32 111 110
 // jstr jls_de23ce8e646892d3 71 76 95 86 69 82 83 73 79 78 58 32
+// jstr jls_e46cdbc6a13ba540 79 112 101 110 71 76 32 69 83 45 67 77 32 49 46
 // jstr jls_e4c2e8edac362aca 49 46 48
+// jstr jls_fb30af6ba7e58ded 79 112 101 110 71 76 32 69 83 32 51 46 48
 // jstr jls_fd1f8ca572bba2d9 32 77 97 120 32 84 101 120 116 117 114 101 32 83 105 122 101 58 32
+// jstr jls_fd52ca6cf759c88c 79 112 101 110 71 76 32 69 83 45 67 76 32 49 46
 

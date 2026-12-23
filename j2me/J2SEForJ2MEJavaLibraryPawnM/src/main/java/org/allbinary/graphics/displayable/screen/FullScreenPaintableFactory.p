@@ -25,7 +25,7 @@ public FullScreenPaintableFactory__clinit() {
     return 0;
 }
 public FullScreenPaintableFactory__initFields(this) {
-    FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0());
+    FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0());
     if ((jexc != 0)) {
         return 0;
     }
